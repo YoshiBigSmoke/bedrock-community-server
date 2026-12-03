@@ -1,0 +1,315 @@
+{
+ "slug": "bony162backpacks",
+ "nombre": "BONY162's Backpacks",
+ "autor": "BONY162",
+ "categoria": "viaje",
+ "lema": "Un cofre en tu espalda: llévalo, colócalo y mejóralo con esmeraldas",
+ "resumen": "Agrega 10 mochilas que se cargan en la segunda mano y se ven en tu espalda. Las colocas en el suelo y funcionan como cofre que te puedes llevar a todos lados. Con esmeraldas les compras mejoras: más páginas, imán, candado, tumba al morir, auto-tótem y más.",
+ "empezar": [
+  "Craftea la básica: 7 cuero + 1 cuerda (arriba al centro) + 1 cofre (al centro).",
+  "Póntela en la segunda mano (el espacio del escudo en tu inventario). Ya se ve en tu espalda.",
+  "Para usarla como cofre: con la mochila en la mano toca un bloque y se coloca encima; tócala para abrirla.",
+  "Para llevártela otra vez: pégale y se te pone sola en la segunda mano, con todo lo que tenga adentro.",
+  "Para mejorarla: agachado + tocar la mochila colocada, o tocar el aire con la mochila en la mano. Se abre el menú \"Backpack Upgrades\".",
+  "Junta esmeraldas: la primera mejora que vale la pena es el Candado (5 esmeraldas) y luego la Tumba (10)."
+ ],
+ "items": [
+  {
+   "id": "bn:backpack1_placer",
+   "nombre": "Backpack",
+   "que_hace": "La mochila básica (café). Mochila (se lleva en la segunda mano y se coloca como cofre). Igual que todas: 25 espacios por página, hasta 3 páginas con mejoras. Es la única que se puede pintar: tócala colocada con cualquier tinte (16 colores).",
+   "como_conseguir": "Mesa: 7 cuero + 1 cuerda (arriba al centro) + 1 cofre (al centro).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "LSL",
+     "LCL",
+     "LLL"
+    ],
+    "clave": {
+     "L": "minecraft:leather",
+     "S": "minecraft:string",
+     "C": "minecraft:chest"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bn:backpack1_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bn:backpack2_placer",
+   "nombre": "Backpack 2",
+   "que_hace": "Mochila del desierto, con forma de vasija de arenisca. Mochila (se lleva en la segunda mano y se coloca como cofre). Igual que todas: 25 espacios por página, hasta 3 páginas con mejoras.",
+   "como_conseguir": "Mesa: 6 arenisca + 1 cofre + 1 tinte rojo + 1 plantilla de adorno Duna (sale en los cofres de la pirámide del desierto).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "STS",
+     "SCS",
+     "SRS"
+    ],
+    "clave": {
+     "S": "minecraft:sandstone",
+     "T": "minecraft:dune_armor_trim_smithing_template",
+     "C": "minecraft:chest",
+     "R": "minecraft:red_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bn:backpack2_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bn:backpack3_placer",
+   "nombre": "Backpack 3",
+   "que_hace": "Mochila de madera de abeto con flores rosas y bambú. Mochila (se lleva en la segunda mano y se coloca como cofre). Igual que todas: 25 espacios por página, hasta 3 páginas con mejoras.",
+   "como_conseguir": "Mesa: 4 tablones de abeto + 1 cofre + 1 bambú + 2 tintes rosas + 1 fragmento de cerámica \"Hoja\" (blade, arqueología).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "PBP",
+     "SCS",
+     "SDS"
+    ],
+    "clave": {
+     "P": "minecraft:pink_dye",
+     "B": "minecraft:bamboo",
+     "S": "minecraft:spruce_planks",
+     "C": "minecraft:chest",
+     "D": "minecraft:blade_pottery_sherd"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bn:backpack3_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bn:backpack4_placer",
+   "nombre": "Backpack 4",
+   "que_hace": "Mochila a cuadros verde con negro. Mochila (se lleva en la segunda mano y se coloca como cofre). Igual que todas: 25 espacios por página, hasta 3 páginas con mejoras.",
+   "como_conseguir": "Mesa: 2 tintes verdes + plantilla de adorno Explorador (wayfinder, ruinas de senderos) + 2 tintes negros + 1 cofre + 2 troncos de roble oscuro + 1 carbón vegetal.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "GTG",
+     "BCB",
+     "LOL"
+    ],
+    "clave": {
+     "G": "minecraft:green_dye",
+     "T": "minecraft:wayfinder_armor_trim_smithing_template",
+     "B": "minecraft:black_dye",
+     "C": "minecraft:chest",
+     "L": "minecraft:dark_oak_log",
+     "O": "minecraft:charcoal"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bn:backpack4_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bn:backpack5_placer",
+   "nombre": "Backpack 5",
+   "que_hace": "Mochila gris con detalles rojos y azules. Mochila (se lleva en la segunda mano y se coloca como cofre). Igual que todas: 25 espacios por página, hasta 3 páginas con mejoras.",
+   "como_conseguir": "Mesa: 3 lanas rojas + 2 lanas azules + 1 cofre + 2 lanas gris claro + 1 fragmento de cerámica \"Premio\" (prize, arqueología).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "RRR",
+     "BCB",
+     "LSL"
+    ],
+    "clave": {
+     "R": "minecraft:red_wool",
+     "B": "minecraft:blue_wool",
+     "C": "minecraft:chest",
+     "L": "minecraft:light_gray_wool",
+     "S": "minecraft:prize_pottery_sherd"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bn:backpack5_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bn:backpack6_placer",
+   "nombre": "Labubu Backpack",
+   "que_hace": "Mochila en forma de Labubu (conejito con dientes). Mochila (se lleva en la segunda mano y se coloca como cofre). Igual que todas: 25 espacios por página, hasta 3 páginas con mejoras.",
+   "como_conseguir": "Mesa: 2 lanas azul claro + 3 lanas blancas + 1 cofre + 2 cuero + 1 fragmento de cerámica \"Amigo\" (friend, arqueología).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "EWE",
+     "WCW",
+     "LSL"
+    ],
+    "clave": {
+     "E": "minecraft:light_blue_wool",
+     "W": "minecraft:white_wool",
+     "C": "minecraft:chest",
+     "L": "minecraft:leather",
+     "S": "minecraft:friend_pottery_sherd"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bn:backpack6_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bn:backpack7_placer",
+   "nombre": "Walnut Backpack",
+   "que_hace": "Mochila en forma de nuez con carita. Mochila (se lleva en la segunda mano y se coloca como cofre). Igual que todas: 25 espacios por página, hasta 3 páginas con mejoras.",
+   "como_conseguir": "Mesa: 5 ladrillos de lodo + 1 cofre + 2 cuero + 1 plantilla de adorno Guardián (ward, ciudad antigua).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "MMM",
+     "MCM",
+     "LWL"
+    ],
+    "clave": {
+     "M": "minecraft:mud_bricks",
+     "C": "minecraft:chest",
+     "L": "minecraft:leather",
+     "W": "minecraft:ward_armor_trim_smithing_template"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bn:backpack7_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bn:backpack8_placer",
+   "nombre": "Burger Backpack",
+   "que_hace": "Mochila en forma de hamburguesa. Mochila (se lleva en la segunda mano y se coloca como cofre). Igual que todas: 25 espacios por página, hasta 3 páginas con mejoras.",
+   "como_conseguir": "Mesa: 1 pan + 1 lana roja + 1 cofre + 1 lana café + 2 cuero + 1 fragmento de cerámica \"Abundancia\" (plenty, arqueología).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " B ",
+     "TCP",
+     "LSL"
+    ],
+    "clave": {
+     "B": "minecraft:bread",
+     "T": "minecraft:red_wool",
+     "C": "minecraft:chest",
+     "P": "minecraft:brown_wool",
+     "L": "minecraft:leather",
+     "S": "minecraft:plenty_pottery_sherd"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bn:backpack8_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bn:backpack9_placer",
+   "nombre": "MHA Backpack 1",
+   "que_hace": "Mochila estilo My Hero Academia (azul, roja y con cuernos dorados). Mochila (se lleva en la segunda mano y se coloca como cofre). Igual que todas: 25 espacios por página, hasta 3 páginas con mejoras.",
+   "como_conseguir": "Mesa: 2 lanas amarillas + 1 lana roja + 2 lanas azules + 1 cofre + 2 lingotes de oro + 1 fragmento de cerámica \"Brazos arriba\" (arms up, arqueología).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "YRY",
+     "BCB",
+     "GSG"
+    ],
+    "clave": {
+     "Y": "minecraft:yellow_wool",
+     "R": "minecraft:red_wool",
+     "B": "minecraft:blue_wool",
+     "C": "minecraft:chest",
+     "G": "minecraft:gold_ingot",
+     "S": "minecraft:arms_up_pottery_sherd"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bn:backpack9_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bn:backpack10_placer",
+   "nombre": "Backpack 10",
+   "que_hace": "Mochila tipo baúl de madera roja con herrajes. Mochila (se lleva en la segunda mano y se coloca como cofre). Igual que todas: 25 espacios por página, hasta 3 páginas con mejoras.",
+   "como_conseguir": "Mesa: 2 cuero + 1 lingote de hierro + 4 troncos de abeto + 1 cofre + 1 fragmento de cerámica \"Refugio\" (shelter, arqueología).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "LIL",
+     "SCS",
+     "SPS"
+    ],
+    "clave": {
+     "L": "minecraft:leather",
+     "I": "minecraft:iron_ingot",
+     "S": "minecraft:spruce_log",
+     "C": "minecraft:chest",
+     "P": "minecraft:shelter_pottery_sherd"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bn:backpack10_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bp_bn:esbckpck_bk_pg1",
+   "nombre": "BONY162's Mochilas v1.6",
+   "que_hace": "Libro guía del autor en español, 9 páginas (cómo ponértela, mejoras, colores y recetas). Tócalo para pasar de página y agachado + tocar para regresar. Existe uno igual en inglés (\"BONY162's Backpacks\").",
+   "como_conseguir": "En este server no te los regalan al entrar; esta guía tiene todo lo que dicen.",
+   "receta": null
+  }
+ ],
+ "mecanicas": [
+  "La mochila se lleva en la segunda mano. Lo de adentro solo se ve con la mochila colocada en el suelo (funciona como un cofre). Al pegarle, te la pones con todo adentro; si ya traías otra en la segunda mano, la nueva cae al suelo como item.",
+  "Cada página tiene 25 espacios (las 2 últimas casillas son botones/flechas). Con mejoras llega a 3 páginas (75 espacios); cambias de página con las flechas de adentro.",
+  "Las mejoras son de ESA mochila (no tuyas) y se compran en el menú de mejoras. Costos en esta versión: Página 2 = 5 esmeraldas, Página 3 = 10 esmeraldas, Imán = 5, Candado = 5, Auto-ordenar = 5, Filtro de vacío = 10, Auto-tótem = 15, Tumba = 10, Luces dinámicas = 32 polvo de piedra luminosa.",
+  "Imán: con la mochila en la mano o en la segunda mano, jala hacia ti todo lo que esté tirado a 7 bloques o menos (le llega a tu inventario normal, no a la mochila). Se prende y apaga en el menú.",
+  "Candado: solo el dueño (quien la colocó por primera vez) la puede abrir o recoger; a los demás les sale \"This backpack is locked by its owner\". Se puede abrir y cerrar desde el menú.",
+  "Auto-ordenar: botón en el menú que acomoda la página actual por nombre (A-Z) o por cantidad. Solo funciona con la mochila colocada.",
+  "Filtro de vacío: haces una lista con el item que traes en la mano (\"Add Held Item\"); todo lo que coincida se BORRA en cuanto entra a la mochila. Útil para basura como tierra o piedra.",
+  "Auto-tótem: si te van a matar y la mochila (en mano o segunda mano) tiene tótems adentro, gasta uno y te salva como un tótem normal (regeneración, absorción y resistencia al fuego).",
+  "Al morir con la mochila en la segunda mano, la mochila se queda colocada donde moriste con sus cosas adentro (aunque no tenga la Tumba).",
+  "Tumba: además mete en la mochila todo tu inventario y lo que se tiró a 4 bloques (la armadura puesta no) y te llega un papel \"Backpack Recovery Note\" con las coordenadas; tenlo en la mano para ver el punto en la barra localizadora.",
+  "Luces dinámicas: la mochila ilumina al máximo a tu alrededor mientras la traes en la mano o segunda mano. Se prende y apaga en el menú.",
+  "Colores: solo la mochila básica se pinta, tocándola colocada con un tinte (16 colores)."
+ ],
+ "tips": [
+  "Empieza con la básica (solo cuero, cuerda y cofre). Las otras 9 son de lujo: piden fragmentos de cerámica (arqueología con cepillo) o plantillas de adorno.",
+  "Tumba + la estrella \"Volver a donde moriste\" del server = regresas y todo te está esperando guardado en la mochila.",
+  "Mete 2 o 3 tótems a la mochila con Auto-tótem: es como traer un tótem extra sin ocupar la mano.",
+  "Usa el Filtro de vacío con la tierra, roca o grava que te salen minando y la mochila nunca se te llena de basura.",
+  "Apaga el Imán cuando estés en tu base o cerca de tus granjas para que no te jale todo.",
+  "Pon Candado antes de dejarla colocada en cualquier lado que no sea tu casa."
+ ],
+ "ojo": [
+  "La guía del juego dice que el Imán cuesta un lingote de netherita y el Candado un fragmento de eco (así salía en versiones viejas). En esta versión TODAS las mejoras se pagan con esmeraldas y las Luces con polvo de piedra luminosa.",
+  "Sin Candado cualquiera puede abrir tu mochila colocada o pegarle y llevársela con todo.",
+  "El Imán jala TODO lo tirado a 7 bloques, también lo de otros jugadores (por ejemplo si alguien muere junto a ti). Apágalo cerca de los demás para no agarrar lo ajeno.",
+  "Si tocas un bloque con la mochila en la mano, la mochila se coloca ahí (no se abre la puerta o el cofre que tocaste).",
+  "Lo que entra a la mochila con el Filtro de vacío se borra para siempre.",
+  "Las mochilas colocadas son entidades, no bloques: no confirmé si las daña la lava, el fuego o una explosión. Mejor no dejarlas junto a lava."
+ ],
+ "conteo": "10 mochilas, 8 tipos de mejora (almacenamiento con 2 niveles: hasta 3 páginas) y 2 libros guía (español e inglés)."
+}

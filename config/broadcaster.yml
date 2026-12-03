@@ -1,0 +1,49 @@
+# broadcaster.yml — config de MCXboxBroadcast (la pestaña Amigos de las consolas). Lo copia `scripts/zeni.sh amigos`
+# a data/broadcaster/config.yml cada vez (lo que se edite allá se pierde). Sin secretos: los tokens de la
+# cuenta van en data/broadcaster/cache/ y nunca en git. Formato: el config.yml que genera el build 162.
+#
+# El bot es una cuenta de Microsoft APARTE, solo para esto (29-oct): el README del broadcaster recomienda no usar
+# la cuenta principal porque imita funciones de un cliente (riesgo de ban). Por eso:
+#   - auto-friend: acepta solo a quien lo agregue (si no, cada amigo esperaría a que alguien lo acepte a mano).
+#     El server lo sigue protegiendo la allow-list: ser amigo del bot no deja entrar a nadie que no esté ahí.
+#   - expiry apagado: el broadcaster borra de amigos a TODOS los que no entren en N días (SessionManager.java del
+#     broadcaster) y un amigo borrado deja de ver el server. NUNCA prenderlo si el bot fuera una cuenta personal.
+# Cambiar de cuenta: borrar data/broadcaster/cache/ en el VPS y volver a correr `scripts/zeni.sh amigos`.
+
+session:
+  # A dónde manda a las consolas: el server en la misma máquina (los dos con network_mode: host)
+  remote-address: auto
+  remote-port: auto
+  # segundos; Xbox no deja menos de 20
+  update-interval: 30
+  # Le pregunta al server su nombre y cuántos hay; si falla, usa session-info
+  query-server: true
+  config-fallback: true
+  session-info:
+    host-name: ProyectinesCraft
+    world-name: ProyectinesCraft
+    game-mode: Survival
+    players: 0
+    max-players: 10
+  hide-old-sessions: true
+  # Las consolas entran por IPv4 (el IPv6 en las casas da problemas)
+  allow-ipv6: false
+
+friend-sync:
+  update-interval: 60
+  auto-friend: true
+  initial-invite: true
+  expiry:
+    enabled: false
+    days: 15
+    check: 1800
+
+notifications:
+  enabled: false
+  webhook-url: ''
+
+debug-mode: false
+suppress-session-update-message: true
+
+# No cambiar (versión del formato del broadcaster)
+config-version: 9

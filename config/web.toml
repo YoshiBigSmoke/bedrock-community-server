@@ -1,0 +1,29 @@
+# web.toml — lo que la página (proyectinescraft.vercel.app) necesita y no sale de otro archivo.
+# Lo lee scripts/web.py → web/proyectinescraft/datos/temporada.json ("servidor").
+
+[servidor]
+nombre = "ProyectinesCraft"
+direccion = "<SERVER_IP>"       # IP pública del VPS (o un dominio)
+puerto = 19132                 # = server-port de config/server.properties
+# La dirección NO va en la página antes de este día (hora de CDMX). Era el viernes 30 (el estreno); Fernando
+# la abrió un día antes, el 29-oct. Antes de esta fecha la página dice "se revela el ...".
+publicar_desde = 2026-10-29
+
+[consolas]
+# MCXboxBroadcast (scripts/zeni.sh amigos): el gamertag de la cuenta bot. Con él, la guía pone primero "agrégalo
+# de amigo y entra desde la pestaña Amigos" y el DNS queda de plan B. Vacío = solo el DNS.
+bot = "<BOT_GAMERTAG>"      # gamertag de la cuenta bot (Xbox lo corta a 15 letras)
+# BedrockConnect: el DNS que se pone en Xbox / PlayStation / Switch (son los DNS públicos de BedrockConnect;
+# ver su README). 29-oct: uno de ellos contestaba REFUSED a todo lo que no es un servidor destacado (google.com,
+# xboxlive.com): la consola lo daba por muerto, se pasaba al secundario (8.8.8.8) y caía al Hive REAL. El que
+# resuelve todo y sí desvía el Hive va de principal en TODAS las consolas, y de secundario el otro de
+# BedrockConnect (sin 8.8.8.8).
+dns = "<BEDROCKCONNECT_DNS_1>"
+dns2 = "<BEDROCKCONNECT_DNS_2>"
+dns_playstation = "<BEDROCKCONNECT_DNS_1>"
+
+[temporada]
+# La página calcula la semana por fecha (igual que scripts/temporada.py), pero el server salió con la semana 1
+# ya abierta (ZC_SEMANA=1 en el VPS desde el 25-oct). La página muestra la mayor entre esta y la de la fecha:
+# el lunes 2-nov la fecha ya da 1 y el 9-nov da 2 sola, así que no hay que acordarse de quitarla.
+semana_abierta = 1

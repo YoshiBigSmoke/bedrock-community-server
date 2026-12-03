@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#140f22">
+<title>Guía · ProyectinesCraft</title>
+<meta name="description" content="Todo lo que se puede hacer en ProyectinesCraft: cada addon, recetas, bosses, estructuras y lo básico del server.">
+<meta property="og:title" content="La guía de ProyectinesCraft">
+<meta property="og:description" content="Cada addon explicado: recetas, bosses, estructuras y trucos.">
+<meta property="og:image" content="https://proyectinescraft.vercel.app/og.png">
+<link rel="icon" type="image/png" href="../favicon.png">
+<!-- se piden desde el principio, en paralelo (antes esperaban a que cargara todo lo demás) -->
+<link rel="preload" href="../fuentes/mplus-rounded-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fuentes/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../datos/temporada.json" as="fetch" crossorigin>
+<link rel="preload" href="datos/indice.json" as="fetch" crossorigin>
+<link rel="preload" href="datos/basico.json" as="fetch" crossorigin>
+<link rel="preload" href="datos/server.json" as="fetch" crossorigin>
+<link rel="preload" href="datos/buscar.json" as="fetch" crossorigin>
+<link rel="preload" href="datos/recetario/minecraft.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="../estilos.css">
+<style>
+  .contenedor { max-width: 860px; margin-inline: auto; padding: 0 16px 24px; display: grid; gap: 36px; }
+  .contenedor > *, .detalle > *, .cabecera > *, .apartado > *, .cosa > *, .addon > * { min-width: 0; }
+  .detalle, .cosa, .addon { overflow-wrap: anywhere; }
+  .intro { padding-top: 36px; display: grid; gap: 14px; }
+  .intro h1 { font-size: clamp(2.2rem, 9vw, 3.6rem); line-height: 1;
+    background: linear-gradient(180deg, var(--texto) 30%, var(--sakura) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .buscador { position: relative; }
+  .buscador input {
+    font: inherit; font-size: 1.05rem; width: 100%; padding: 14px 16px 14px 44px; color: var(--texto);
+    background: var(--superficie); border: 2px solid var(--borde); border-radius: 10px;
+  }
+  .buscador input:focus { border-color: var(--sakura); outline: none; }
+  .buscador::before { content: "🔎"; position: absolute; left: 14px; top: 50%; transform: translateY(-50%); }
+  .hallazgos { display: grid; gap: 4px; }
+  .hallazgo { display: grid; grid-template-columns: 30px 1fr auto; gap: 10px; align-items: center; padding: 8px 10px;
+    border-radius: var(--radio); text-decoration: none; color: var(--texto); background: var(--superficie); }
+  .hallazgo:hover { background: var(--superficie-2); }
+  .hallazgo small { color: var(--tenue); font-size: 0.8rem; }
+
+  /* categorías pegadas arriba */
+  .cats { position: sticky; top: 52px; z-index: 50; margin: 0 -16px; padding: 10px 16px; display: flex; gap: 6px; overflow-x: auto;
+    background: rgba(20,15,34,.92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); scrollbar-width: none; }
+  .cats::-webkit-scrollbar { display: none; }
+  .cats a { flex: none; font-weight: 800; font-size: 0.88rem; text-decoration: none; color: var(--suave); padding: 6px 12px;
+    border-radius: 999px; background: var(--superficie); border: 1px solid var(--borde); white-space: nowrap; }
+  .cats a:hover { color: var(--texto); }
+
+  .categoria { display: grid; gap: 14px; scroll-margin-top: 110px; }
+  .categoria > h2 { display: flex; align-items: center; gap: 12px; }
+  .categoria > h2 .ico { font-size: 1.6rem; }
+
+  /* cuadros (lo básico y los temas) */
+  .mosaico { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+  .baldosa { display: grid; gap: 6px; align-content: start; padding: 14px; min-height: 96px; border-radius: 10px; text-decoration: none;
+    color: var(--texto); background: var(--superficie); border: 1px solid var(--borde); transition: transform .15s, border-color .15s;
+    -webkit-tap-highlight-color: transparent; }
+  .baldosa:hover, .baldosa:active { border-color: var(--sakura); transform: translateY(-2px); }
+  .baldosa .ico { font-size: 1.7rem; line-height: 1; }
+  .baldosa b { font-size: 0.95rem; line-height: 1.25; }
+  .baldosa .quienes { font-size: 0.78rem; color: var(--suave); line-height: 1.35; }
+  .baldosa .n { font-family: var(--pixel); font-size: 0.62rem; letter-spacing: .04em; color: var(--oro); text-transform: uppercase; }
+  .baldosa .n.ya { color: var(--verde); }
+  .temas .baldosa { background: linear-gradient(160deg, var(--superficie-2), var(--superficie)); }
+  .contenido-basico { display: grid; gap: 16px; }
+  .ico-grande { font-size: 2.6rem; line-height: 1; }
+  .pasar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .pasar a { display: grid; gap: 2px; font-weight: 800; text-decoration: none; padding: 12px 14px; border-radius: 8px;
+    background: var(--superficie); border: 1px solid var(--borde); color: var(--texto); font-size: 0.92rem; }
+  .pasar a.sig { text-align: right; }
+  .pasar small { color: var(--tenue); font-weight: 400; font-size: 0.75rem; }
+  .titulo-tema { font-size: clamp(1.8rem, 7vw, 2.6rem); display: flex; gap: 12px; align-items: center; }
+  .cats a[aria-current="page"] { color: var(--noche); background: var(--sakura); border-color: var(--sakura); }
+
+  /* secciones de un addon: se pliegan */
+  details.apartado { border-top: 1px solid var(--borde); padding-top: 14px; scroll-margin-top: 104px; }
+  details.apartado > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    -webkit-tap-highlight-color: transparent; }
+  details.apartado > summary::-webkit-details-marker { display: none; }
+  details.apartado > summary h2 { font-size: 1.35rem; display: flex; gap: 10px; align-items: baseline; }
+  details.apartado > summary h2 small { font-family: var(--pixel); font-size: 0.7rem; color: var(--tenue); font-weight: 400; }
+  details.apartado > summary .flecha { font-family: var(--pixel); font-size: 1.2rem; color: var(--tenue); transition: transform .15s; }
+  details.apartado[open] > summary .flecha { transform: rotate(90deg); color: var(--sakura); }
+  .cuerpo-apartado { display: grid; gap: 12px; margin-top: 12px; }
+  .saltos { position: sticky; top: 52px; z-index: 40; display: flex; gap: 6px; overflow-x: auto; margin: 0 -16px; padding: 8px 16px;
+    background: rgba(20,15,34,.93); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); scrollbar-width: none; }
+  .saltos::-webkit-scrollbar { display: none; }
+  .saltos button { flex: none; font: inherit; font-size: 0.82rem; font-weight: 800; cursor: pointer; color: var(--suave);
+    background: var(--superficie); border: 1px solid var(--borde); border-radius: 999px; padding: 5px 12px; }
+
+  @media (max-width: 699px) {
+    .contenedor { gap: 26px; }
+    .intro { padding-top: 18px; gap: 10px; }
+    .intro h1 { font-size: 2.4rem; }
+    .mosaico { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .baldosa { padding: 12px; min-height: 88px; }
+    .baldosa b { font-size: 0.9rem; }
+    .temas .baldosa .quienes { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .detalle { gap: 18px; padding-top: 12px; }
+    .cabecera { padding: 16px; gap: 8px; }
+    .cabecera .lema { font-size: 1rem; }
+    .cats, .saltos { top: 46px; }
+    .addons { grid-template-columns: 1fr; gap: 8px; }
+    .addon { padding: 14px; }
+  }
+
+  /* tarjetas de addons */
+  .addons { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+  .addon { display: grid; gap: 8px; align-content: start; padding: 16px; border-radius: 8px; text-decoration: none; color: var(--texto);
+    background: var(--superficie); border: 1px solid var(--borde); transition: transform .15s, border-color .15s; }
+  .addon:hover { transform: translateY(-2px); border-color: var(--sakura); }
+  .addon strong { font-family: var(--display); font-weight: 400; font-size: 1.15rem; line-height: 1.15; }
+  .addon .lema { color: var(--suave); font-size: 0.92rem; }
+
+  /* ---------- la página de un addon ---------- */
+  .detalle { display: grid; gap: 28px; padding-top: 20px; }
+  .volver { justify-self: start; font-weight: 800; text-decoration: none; color: var(--suave); }
+  .volver:hover { color: var(--texto); }
+  .cabecera { display: grid; gap: 12px; padding: 22px; border-radius: 12px; border: 1px solid var(--borde);
+    background: radial-gradient(130% 120% at 100% 0%, #3b2357 0%, var(--superficie) 55%); }
+  .cabecera .fila { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .cabecera h1 { font-size: clamp(1.9rem, 7vw, 2.8rem); line-height: 1.05; }
+  .cabecera .lema { font-size: 1.15rem; font-weight: 700; color: var(--sakura); }
+  ol.pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; counter-reset: paso; }
+  ol.pasos li { counter-increment: paso; display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; }
+  ol.pasos li::before { content: counter(paso); font-family: var(--pixel); display: grid; place-items: center; height: 30px; border-radius: 6px;
+    background: var(--sakura); color: var(--noche); font-size: 0.95rem; }
+  ul.lista { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; align-content: start; }
+  ul.lista li { display: grid; grid-template-columns: 14px 1fr; gap: 10px; }
+  ul.lista li::before { content: ""; width: 8px; height: 8px; margin-top: 8px; background: var(--cian); }
+  ul.lista.ojo li::before { background: var(--rojo); }
+  ul.lista.tips li::before { background: var(--oro); }
+  .cosas { display: grid; gap: 10px; }
+  .cosa { background: var(--superficie); border: 1px solid var(--borde); border-radius: 8px; padding: 14px 16px; display: grid; gap: 8px; align-content: start; scroll-margin-top: 70px; }
+  .cosa .titulo { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+  .cosa .titulo b { font-size: 1.05rem; }
+  .cosa .id { font-family: var(--pixel); font-size: 0.62rem; color: var(--tenue); }
+  .cosa .como { font-size: 0.92rem; color: var(--suave); }
+  .cosa .como b { color: var(--texto); }
+  .boss { border-color: rgba(255,77,109,.5); }
+  .vida { display: flex; align-items: center; gap: 8px; font-family: var(--pixel); font-size: 0.75rem; color: var(--rojo); }
+  .vida .barra-vida { flex: 1; max-width: 220px; height: 8px; border-radius: 4px; background: var(--superficie-3); overflow: hidden; }
+  .vida .barra-vida span { display: block; height: 100%; background: linear-gradient(90deg, #ff4d6d, #ff9a3d); }
+  .grupos { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+  .mas { font: inherit; font-weight: 800; cursor: pointer; justify-self: start; color: var(--cian); background: none; border: 1px solid var(--borde); border-radius: 999px; padding: 6px 14px; }
+  .filtro-lista { font: inherit; width: 100%; padding: 9px 12px; color: var(--texto); background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); }
+
+  /* ---------- recetas: la mesa de crafteo como se ve en el juego ---------- */
+  .ico-mc { display: inline-block; flex: none; vertical-align: middle; background-repeat: no-repeat;
+    image-rendering: pixelated; image-rendering: crisp-edges; }
+  .ico-mc.sin { display: inline-grid; place-items: center; background: var(--superficie-3); border-radius: 4px; color: var(--suave); font-weight: 800; }
+  .recetas { display: grid; gap: 16px; }
+  details.receta > summary { cursor: pointer; font-weight: 800; font-size: 0.9rem; color: var(--cian); list-style: none; }
+  details.receta > summary::-webkit-details-marker { display: none; }
+  details.receta > summary::before { content: "▸ "; }
+  details.receta[open] > summary::before { content: "▾ "; }
+  details.receta > .recetas { margin-top: 12px; }
+  .mc { display: grid; gap: 8px; justify-items: start; max-width: 100%; }
+  .mc-cab { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-weight: 800; font-size: 0.9rem; color: var(--suave); }
+  .mc-de { font-weight: 400; font-size: 0.78rem; color: var(--oro); }
+  .mc-gui { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; max-width: 100%; padding: 12px 14px; background: #c6c6c6;
+    border-radius: 3px; box-shadow: inset 3px 3px 0 #ffffff, inset -3px -3px 0 #555555, 0 0 0 2px #111; }
+  .mc-rejilla { display: grid; grid-template-columns: repeat(3, auto); }
+  .mc-slot { --s: 44px; width: var(--s); height: var(--s); display: grid; place-items: center; position: relative; text-decoration: none;
+    background: #8b8b8b; box-shadow: inset 2px 2px 0 #373737, inset -2px -2px 0 #ffffff; -webkit-tap-highlight-color: transparent; }
+  a.mc-slot:hover { background: #9d9d9d; }
+  .mc-slot.grande { --s: 60px; }
+  .mc-slot .cant { position: absolute; right: 3px; bottom: 0; font-family: var(--pixel); font-size: 14px; color: #fff; text-shadow: 2px 2px 0 #3f3f3f; }
+  .mc-flecha { width: 33px; height: 24px; background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 16' shape-rendering='crispEdges'><path fill='%238b8b8b' d='M0 6h12V1h2v1h1v1h1v1h1v1h1v1h1v1h1v2h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v-5H0z'/></svg>") center / contain no-repeat; image-rendering: pixelated; }
+  .mc-fuego { width: 26px; height: 26px; background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14' shape-rendering='crispEdges'><path fill='%23e25822' d='M6 0h2v2h1v2h2v2h1v4h-1v2h-1v1H4v-1H3v-2H2V6h1V5h1V3h1V1h1z'/><path fill='%23ffb000' d='M6 5h2v2h1v3H8v1H6v-1H5V7h1z'/><path fill='%23fff4a0' d='M7 8h1v2H6V9h1z'/></svg>") center / contain no-repeat; image-rendering: pixelated; }
+  .mc-horno { display: grid; justify-items: center; gap: 4px; }
+  .mc-mas { font-family: var(--pixel); font-size: 20px; color: #4a4a4a; }
+  .mc-necesitas { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; font-size: 0.86rem; }
+  .mc-ing { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border-radius: 999px; text-decoration: none;
+    background: var(--superficie-2); border: 1px solid var(--borde); color: var(--texto); }
+  .mc-ing:hover { border-color: var(--sakura); }
+  @media (max-width: 699px) {
+    .mc-slot { --s: 38px; } .mc-slot.grande { --s: 50px; }
+    .mc-gui { gap: 8px; padding: 10px; } .mc-flecha { width: 24px; height: 18px; }
+  }
+
+  /* ---------- el menú de la brújula, como un formulario de Bedrock ---------- */
+  .mc-form { max-width: 440px; display: grid; gap: 8px; padding: 12px; background: #c6c6c6; border-radius: 3px;
+    box-shadow: inset 3px 3px 0 #ffffff, inset -3px -3px 0 #555555, 0 0 0 2px #111; }
+  .mc-form-titulo { text-align: center; font-family: var(--pixel); font-size: 1.05rem; text-shadow: 2px 2px 0 rgba(0,0,0,.25); }
+  .mc-form-texto { text-align: center; font-size: 0.9rem; margin-bottom: 4px; }
+  .mc-boton { width: 100%; display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; text-align: left; cursor: pointer;
+    padding: 7px 10px; font: inherit; color: #4c4c4c; background: #dcdcdc; border: 0; border-radius: 2px;
+    box-shadow: inset 2px 2px 0 #ffffff, inset -2px -3px 0 #9a9a9a, 0 0 0 2px #2b2b2b; -webkit-tap-highlight-color: transparent; }
+  .mc-boton:hover, .mc-boton[aria-expanded="true"] { background: #c4ccff; }
+  .mc-boton-txt { display: grid; line-height: 1.25; }
+  .mc-boton-txt small { font-size: 0.82rem; }
+  .mc-explica { margin: 8px 2px 4px; padding: 10px 12px; border-radius: 4px; background: var(--superficie); color: var(--texto);
+    border-left: 4px solid var(--sakura); display: grid; gap: 6px; font-size: 0.92rem; }
+  .mc-nombre { font-size: 1.05rem; }
+
+  /* ---------- cómo entrar ---------- */
+  .datos-server { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+  .datos-server > div { display: grid; gap: 4px; padding: 10px 12px; border-radius: 8px; background: var(--superficie); border: 1px solid var(--borde); }
+  .datos-server > div:first-child { grid-column: 1 / -1; }
+  .copiable { white-space: nowrap; font-family: var(--pixel); font-size: 0.95rem; color: var(--cian); background: var(--superficie-2); border: 1px dashed var(--borde);
+    border-radius: 6px; padding: 4px 8px; cursor: pointer; justify-self: start; }
+  .copiable[data-ok]::after { content: " ✓ copiado"; color: var(--verde); font-family: var(--cuerpo); font-size: 0.75rem; }
+  .pestanas { display: flex; gap: 6px; flex-wrap: wrap; }
+  .pestanas button { font: inherit; font-weight: 800; font-size: 0.9rem; cursor: pointer; padding: 8px 14px; border-radius: 999px;
+    color: var(--suave); background: var(--superficie); border: 1px solid var(--borde); }
+  .pestanas button[aria-selected="true"] { color: var(--noche); background: var(--sakura); border-color: var(--sakura); }
+
+  /* ---------- la tienda ---------- */
+  .tienda-cat { display: grid; gap: 2px; padding: 10px 12px; }
+  .tienda-cab { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+  .fila-tienda { display: grid; grid-template-columns: 32px 1fr auto; gap: 10px; align-items: center; padding: 4px 4px; border-radius: 6px;
+    color: var(--texto); text-decoration: none; font-size: 0.9rem; line-height: 1.25; }
+  .fila-tienda:hover { background: var(--superficie-2); }
+  .pines { font-family: var(--pixel); font-size: 0.8rem; color: var(--oro); white-space: nowrap; font-weight: 400; }
+  .vender { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); display: grid; gap: 2px 12px; }
+
+  /* ---------- la página de un item ---------- */
+  .item-cab { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 16px; }
+  .item-grande { width: 88px; height: 88px; display: grid; place-items: center; background: #8b8b8b; border-radius: 2px;
+    box-shadow: inset 3px 3px 0 #373737, inset -3px -3px 0 #ffffff; }
+  .item-txt { display: grid; gap: 6px; }
+  .apartado-simple { display: grid; gap: 12px; }
+  .apartado-simple > h2 { font-size: 1.35rem; }
+  .rejilla-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 8px; }
+  .item-mini { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; text-decoration: none; font-size: 0.88rem;
+    line-height: 1.25; color: var(--texto); background: var(--superficie); border: 1px solid var(--borde); }
+  .item-mini:hover { border-color: var(--sakura); }
+  .aviso-suave { padding: 12px 14px; border-radius: 8px; background: var(--superficie-2); border-left: 4px solid var(--cian); }
+  .boton-texto { font: inherit; font-weight: 800; color: var(--suave); background: none; border: 0; padding: 0; cursor: pointer; justify-self: start; }
+  .titulo.con-ico { align-items: center; }
+  .ico-txt { font-size: 1.2rem; text-align: center; }
+  .mc-baldosa .ico-mc { margin-bottom: 2px; }
+  .categoria > h2 .ico .ico-mc { vertical-align: -4px; }
+  @media (max-width: 699px) { .rejilla-items { grid-template-columns: 1fr 1fr; } .item-grande { width: 76px; height: 76px; } }
+
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--borde); vertical-align: top; }
+  th { font-family: var(--pixel); font-size: 0.65rem; letter-spacing: .06em; text-transform: uppercase; color: var(--tenue); font-weight: 400; }
+  .tabla-scroll { overflow-x: auto; }
+  .tienda { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+  .tienda .tarjeta { padding: 12px 14px; display: grid; gap: 6px; }
+  .tienda .precio { display: flex; justify-content: space-between; gap: 10px; font-size: 0.9rem; }
+  .tienda .precio b { font-family: var(--pixel); color: var(--oro); font-weight: 400; white-space: nowrap; }
+  .conteo { font-size: 0.9rem; color: var(--suave); padding: 14px 16px; border-radius: 8px; border: 1px dashed var(--borde); }
+  .cargando { padding: 40px 0; text-align: center; color: var(--suave); }
+</style>
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="../"><img src="../favicon.png" alt=""><span>ProyectinesCraft</span></a>
+  <nav><a href="../">Inicio</a><a href="../mapa/">Mapa</a><a href="./" aria-current="page">Guía</a></nav>
+</header>
+
+<main class="contenedor" id="vista"><p class="cargando">Cargando la guía…</p></main>
+
+<nav class="tabs" aria-label="Secciones">
+  <a href="../"><span class="ico" aria-hidden="true">🏠</span>Inicio</a>
+  <a href="../mapa/"><span class="ico" aria-hidden="true">🗺️</span>Mapa</a>
+  <a href="./" aria-current="page"><span class="ico" aria-hidden="true">📖</span>Guía</a>
+</nav>
+
+<footer class="pie">
+  <span class="etiqueta">ProyectinesCraft · Temporada 1</span>
+  <p>Los addons son de sus autores; aquí solo explicamos cómo se usan en nuestro server.</p>
+</footer>
+
+<script src="../comun.js"></script>
+<script src="recetario.js"></script>
+<script>
+(async () => {
+  const { el } = ZC;
+  const vista = document.getElementById("vista");
+  const [t, indice, basico, server] = await Promise.all([
+    ZC.temporada("../"),
+    fetch("datos/indice.json").then((r) => r.json()),
+    fetch("datos/basico.json").then((r) => r.json()),
+    fetch("datos/server.json").then((r) => r.json()).catch(() => ({ recetas: [], lucky: {} })),
+  ]);
+  await Promise.all([RC.cargarIndice(), RC.cargarMinecraft()]);     // íconos, nombres y grupos de las recetas
+  const mcCats = await RC.categorias();
+  const actual = ZC.semanaActual(t);
+  const cats = Object.fromEntries(indice.categorias.map((c) => [c.id, c]));
+  const porSlug = Object.fromEntries(indice.addons.map((a) => [a.slug, a]));
+  // el ícono de un addon: su item; si no trae items (estructuras, mecánicas), un emoji
+  const iconoDe = (a, tam) => RC.cuantos(a.slug) ? RC.iconoAddon(a.slug, a.icono, tam)
+    : el("span", { class: "ico-emoji", style: { fontSize: Math.round(tam * 0.8) + "px", lineHeight: "1" } }, a.estructuras ? "🏛️" : (cats[a.categoria]?.icono || "🧩"));
+  const cacheAddon = {};
+  const cargarAddon = (slug) => (cacheAddon[slug] ??= fetch(`datos/addons/${slug}.json`).then((r) => r.json()));
+  const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+
+  // Texto con códigos de color de Minecraft (§a, §l, §r...) → como se ve en el juego
+  const MC_COLOR = { 0: "#000000", 1: "#0000AA", 2: "#00AA00", 3: "#00AAAA", 4: "#AA0000", 5: "#AA00AA", 6: "#FFAA00", 7: "#AAAAAA",
+    8: "#555555", 9: "#5555FF", a: "#55FF55", b: "#55FFFF", c: "#FF5555", d: "#FF55FF", e: "#FFFF55", f: "#FFFFFF" };
+  function mcTexto(s) {
+    const frag = document.createDocumentFragment();
+    let color = null, negritas = false;
+    for (const parte of String(s).split(/(§.)/)) {
+      if (/^§.$/.test(parte)) {
+        const c = parte[1].toLowerCase();
+        if (MC_COLOR[c]) { color = MC_COLOR[c]; } else if (c === "l") negritas = true; else if (c === "r") { color = null; negritas = false; }
+        continue;
+      }
+      if (!parte) continue;
+      frag.append(el("span", { style: { color: color || "", fontWeight: negritas ? "800" : "" } }, parte));
+    }
+    return frag;
+  }
+
+  // **negritas** → <b>, sin interpretar nada más como HTML
+  function rico(texto) {
+    const frag = document.createDocumentFragment();
+    String(texto).split(/(\*\*[^*]+\*\*)/g).forEach((parte) => {
+      if (parte.startsWith("**") && parte.endsWith("**")) frag.append(el("b", {}, parte.slice(2, -2)));
+      else if (parte) frag.append(parte);
+    });
+    return frag;
+  }
+  function insignia(semana, corta) {
+    if (!semana) return null;
+    if (semana <= actual) return el("span", { class: "insignia abierta" }, el("span", { class: "punto" }), `semana ${semana} · abierto`);
+    const faltan = ZC.diasPara(t, semana);
+    const cuando = corta ? (faltan < 7 ? `en ${faltan} ${faltan === 1 ? "día" : "días"}` : ZC.bonita(ZC.abreSemana(t, semana), false)) : ZC.cuandoAbre(t, semana);
+    return el("span", { class: "insignia pronto" }, `semana ${semana} · ${cuando}`);
+  }
+
+  // ======================================================== la portada de la guía: buscador + cuadros
+  const usadas = indice.categorias.filter((c) => indice.addons.some((a) => a.categoria === c.id));
+  const delTema = (id) => indice.addons.filter((a) => a.categoria === id);
+
+  function portada() {
+    document.title = "Guía · ProyectinesCraft";
+    const buscar = el("input", { type: "search", placeholder: "¿Qué buscas? (ej. cama, pico, fierro, lich…)", "aria-label": "Buscar en la guía" });
+    const hallazgos = el("div", { class: "hallazgos" });
+    buscar.addEventListener("input", () => buscarEnTodo(buscar.value, hallazgos));
+    vista.replaceChildren(
+      el("header", { class: "intro" },
+        el("span", { class: "etiqueta" }, `${indice.addons.length} addons · todo lo que puedes hacer`),
+        el("h1", {}, "La guía"),
+        el("p", { class: "suave" }, "Para qué sirve cada cosa, cómo empezar, recetas y bosses."),
+        el("div", { class: "buscador" }, buscar), hallazgos),
+      el("section", { class: "categoria", id: "basico" },
+        el("h2", {}, el("span", { class: "ico" }, "🌸"), "El server"),
+        el("p", { class: "suave" }, "Cómo funciona todo: la brújula, la tienda, minijuegos, misiones, eventos y más."),
+        el("div", { class: "mosaico" }, basico.secciones.map((s) =>
+          el("a", { class: "baldosa", href: `#b-${s.id}` }, el("span", { class: "ico" }, s.icono), el("b", {}, s.titulo))))),
+      el("section", { class: "categoria", id: "minecraft" },
+        el("h2", {}, el("span", { class: "ico" }, RC.icono("minecraft:grass_block", 32)), "Minecraft"),
+        el("p", { class: "suave" }, "Todas las recetas del juego, con la mesa de crafteo como la ves en el juego."),
+        el("div", { class: "mosaico" }, mcCats.map((c) =>
+          el("a", { class: "baldosa mc-baldosa", href: `#mc-${c.id}` }, RC.icono(c.icono, 32), el("b", {}, c.nombre))))),
+      el("section", { class: "categoria", id: "items-addons" },
+        el("h2", {}, el("span", { class: "ico" }, RC.icono("dungeons:diamond_dust", 32)), "Items de los addons"),
+        el("p", { class: "suave" }, "Todo lo que trae cada addon, con su imagen, su receta o dónde sale."),
+        el("div", { class: "mosaico" }, indice.addons.map((a) => {
+          const n = RC.cuantos(a.slug);
+          const que = n ? `${n} items` : a.estructuras ? `${a.estructuras} estructuras` : "una mecánica";
+          return el("a", { class: "baldosa mc-baldosa", href: `#ad-${a.slug}` }, iconoDe(a, 32),
+            el("b", {}, a.nombre), el("span", { class: "n" + (a.semana <= actual ? " ya" : "") }, `${que} · semana ${a.semana}`));
+        }))),
+      el("section", { class: "categoria", id: "temas" },
+        el("h2", {}, el("span", { class: "ico" }, "🧩"), "Cómo se usa cada addon"),
+        el("div", { class: "mosaico temas" }, usadas.map((c) => {
+          const lista = delTema(c.id);
+          const abiertos = lista.filter((a) => a.semana && a.semana <= actual).length;
+          return el("a", { class: "baldosa tema", href: `#cat-${c.id}` },
+            el("span", { class: "ico" }, c.icono), el("b", {}, c.nombre),
+            el("span", { class: "quienes" }, lista.map((a) => a.nombre).join(" · ")),
+            el("span", { class: "n" + (abiertos ? " ya" : "") }, abiertos ? `${abiertos} de ${lista.length} abiertos`
+              : `${lista.length} ${lista.length === 1 ? "addon" : "addons"} · desde semana ${Math.min(...lista.map((a) => a.semana || 9))}`));
+        }))));
+  }
+
+  // Una sección de "Lo básico" en su propia página, con anterior / siguiente
+  function paginaBasico(id) {
+    const i = basico.secciones.findIndex((s) => s.id === id);
+    const s = basico.secciones[i];
+    const ant = basico.secciones[i - 1], sig = basico.secciones[i + 1];
+    document.title = `${s.titulo} · Guía · ProyectinesCraft`;
+    vista.replaceChildren(el("div", { class: "detalle" },
+      el("a", { class: "volver", href: "#basico" }, "← La guía"),
+      el("header", { class: "cabecera" }, el("span", { class: "ico-grande" }, s.icono), el("h1", {}, s.titulo), el("p", { class: "lema" }, s.corto)),
+      el("div", { class: "contenido-basico" }, s.bloques.map(bloqueBasico)),
+      el("nav", { class: "pasar", "aria-label": "Más de lo básico" },
+        ant ? el("a", { href: `#b-${ant.id}` }, el("small", {}, "← anterior"), `${ant.icono} ${ant.titulo}`) : el("span"),
+        sig ? el("a", { class: "sig", href: `#b-${sig.id}` }, el("small", {}, "siguiente →"), `${sig.icono} ${sig.titulo}`) : null)));
+    window.scrollTo(0, 0);
+  }
+
+  // Un tema: sus addons, y arriba los demás temas para saltar
+  function paginaCategoria(id) {
+    const c = cats[id];
+    document.title = `${c.nombre} · Guía · ProyectinesCraft`;
+    const nav = el("nav", { class: "cats", "aria-label": "Temas" }, usadas.map((x) =>
+      el("a", { href: `#cat-${x.id}`, "aria-current": x.id === id ? "page" : null }, `${x.icono} ${x.nombre}`)));
+    vista.replaceChildren(el("div", { class: "detalle" },
+      el("a", { class: "volver", href: "#temas" }, "← La guía"), nav,
+      el("h1", { class: "titulo-tema" }, el("span", { class: "ico" }, c.icono), c.nombre),
+      el("div", { class: "addons" }, delTema(id).map((a) =>
+        el("a", { class: "addon", href: `#${a.slug}` },
+          el("div", {}, insignia(a.semana, true)), el("strong", {}, a.nombre), el("span", { class: "lema" }, a.lema))))));
+    window.scrollTo(0, 0);
+    const activo = nav.querySelector('[aria-current="page"]');
+    if (activo) nav.scrollLeft = activo.offsetLeft - 16;
+  }
+
+  function bloqueBasico(b) {
+    const moneda = t.economia.moneda;
+    switch (b.tipo) {
+      case "p": return el("p", {}, rico(b.texto));
+      case "pasos": return el("ol", { class: "pasos" }, b.items.map((x) => el("li", {}, el("span", {}, rico(x)))));
+      case "lista": return el("div", { style: { display: "grid", gap: "8px" } }, b.titulo ? el("h3", {}, b.titulo) : null,
+        el("ul", { class: "lista" }, b.items.map((x) => el("li", {}, el("span", {}, rico(x))))));
+      case "ojo": return el("div", { class: "aviso-ojo" }, rico(b.texto));
+      case "tabla": return el("div", { class: "tabla-scroll" }, el("table", {},
+        el("thead", {}, el("tr", {}, b.columnas.map((c) => el("th", {}, c)))),
+        el("tbody", {}, b.filas.map((f) => el("tr", {}, f.map((c, i) => el("td", {}, i === 0 ? el("b", {}, c) : c)))))));
+      case "tienda": {
+        const e = t.economia;
+        const fila = (i, extra) => el("a", { class: "fila-tienda", href: `#item/${encodeURIComponent(i.id)}` }, RC.icono(i.id, 32),
+          el("span", {}, i.nombre, extra), el("b", { class: "pines" }, `${i.precio} Ⓟ`));
+        return el("div", { style: { display: "grid", gap: "14px" } },
+          el("p", {}, `Empiezas con `, el("b", {}, `${e.saldo_inicial} ${moneda}`), ` y cada día que entras te caen `, el("b", {}, `${e.bono_diario}`),
+            `. Tu saldo sale arriba de la barra de items. En la brújula → `, el("b", {}, "Tienda"), ` puedes:`),
+          el("h3", {}, "🛒 Comprar"),
+          el("div", { class: "tienda" }, e.tienda.map((c) => el("div", { class: "tarjeta tienda-cat" },
+            el("div", { class: "tienda-cab" }, el("b", {}, c.nombre),
+              c.semana > actual ? el("span", { class: "insignia pronto" }, `semana ${c.semana}`) : null),
+            c.items.map((i) => fila(i, i.semana > c.semana && i.semana > actual ? el("small", { class: "tenue" }, ` · semana ${i.semana}`) : null))))),
+          el("h3", {}, "💰 Vender"),
+          el("p", { class: "suave" }, "La tienda te compra esto (precio por cada uno). Vende todo lo de un tipo de un jalón:"),
+          el("div", { class: "tarjeta tienda-cat vender" }, t.vender.map((i) => fila(i))),
+          el("p", { class: "tenue" }, "Lo que compras llega a tu inventario del survival, y lo que vendes sale de ahí. Las categorías de los addons aparecen cuando abre su semana."));
+      }
+      case "entrar": {
+        // La dirección sale de config/web.toml y SOLO a partir del estreno (scripts/web.py no la escribe antes)
+        const sv = t.servidor || {};
+        b = { ...sv };
+        // Para copiar la IP y el puerto con un toque
+        // texto=true: con la letra normal (un gamertag en la letra de pixel sale todo en mayúsculas)
+        const copiable = (txt, texto) => el("button", { type: "button", class: "copiable", title: "Copiar", style: texto ? { fontFamily: "var(--cuerpo)" } : null,
+          onclick: (e) => navigator.clipboard?.writeText(String(txt)).then(() => { e.currentTarget.dataset.ok = "1"; }) }, String(txt));
+        const fecha = b.revela ? ZC.bonita(Date.UTC(...b.revela.split("-").map((x, i) => (i === 1 ? x - 1 : +x)))) : "";
+        const datos = b.ip
+          ? el("div", { class: "datos-server" },
+              el("div", {}, el("span", { class: "etiqueta" }, "Dirección"), copiable(b.ip)),
+              el("div", {}, el("span", { class: "etiqueta" }, "Puerto"), copiable(b.puerto)),
+              el("div", {}, el("span", { class: "etiqueta" }, "Nombre"), el("b", {}, b.nombre)))
+          : el("div", { class: "aviso-suave revela" }, "🎉 La dirección del server se publica aquí el ", el("b", {}, fecha),
+              ", el día del estreno. Mientras, ve preparando tu consola con los pasos de abajo.");
+        // Cada pestaña se arma con funciones: un mismo elemento (un botón copiable) no puede estar en dos listas a la vez
+        const B = (x) => el("b", {}, x);
+        const paso = (...x) => el("li", {}, el("span", {}, ...x));
+        const dirYPuerto = () => (b.ip ? ["la dirección ", copiable(b.ip), " y el puerto ", copiable(b.puerto)] : ["la dirección y el puerto de arriba"]);
+        const dns = (primario) => ["DNS principal ", copiable(primario), " y DNS secundario ", copiable(b.dns2), "."];
+        const apagar = (como) => paso(B("Apágala por completo"), " (", como, ") y vuelve a prenderla. Si no, sigue usando el DNS de antes.");
+        // Las consolas no dejan poner una IP: entran por BedrockConnect, un DNS que cambia un servidor destacado por un
+        // menú donde sí se pone. Revisado el 29-oct: el que sirve es The Hive (Cubecraft NO lo redirige); qué DNS
+        // va y por qué: config/web.toml [consolas].
+        const enMinecraft = () => [
+          paso("Abre Minecraft → ", B("Jugar"), " → pestaña ", B("Servidores"), " → entra a ", B("The Hive"), ". ",
+            B("Cubecraft no sirve"), " para esto."),
+          paso("En vez del Hive sale un menú (se llama BedrockConnect). Toca ", B("Connect to a Server"), " (o ", B("Add Server"), ") y pon ",
+            ...dirYPuerto(), ". Si sale ", B("Add to server list"), ", actívalo: la próxima vez ya aparece en ese menú."),
+          paso("Si sale el aviso de ", B("servidor de terceros"), " o te pregunta ", B("si confías en el servidor"), ", dale que sí."),
+        ];
+        const mal = (titulo, ...x) => el("li", {}, el("span", {}, B(titulo), " ", ...x));
+        const gamertag = () => mal("Dice «no estás en la lista»:", "tu gamertag tiene que estar escrito igualito en la lista del server. ",
+          "Pásaselo a Fernando tal cual sale en tu perfil (mayúsculas, espacios y números).");
+        const deConsola = () => [
+          mal("Te mete al Hive de verdad (no sale el menú):", "la consola no está usando el DNS. Revisa los números, apágala por completo y prueba otra vez. ",
+            "Para saber si es tu módem: conecta la consola al internet de tu cel (compartir datos), pon el DNS ahí también y prueba."),
+          mal("Sale el menú pero no conecta:", "espera 2 minutos (el server se pudo estar reiniciando) y vuelve a intentar. ",
+            "Si sigue, mándale a Fernando una foto del error."),
+          gamertag(),
+        ];
+        const pestanas = [
+          { id: "cel", nombre: "📱 Cel y PC",
+            pasos: () => [
+              paso("Abre Minecraft → ", B("Jugar"), " → pestaña ", B("Servidores"), "."),
+              paso("Hasta abajo: ", B("Añadir servidor"), ". Pon el nombre, ", ...dirYPuerto(), " y guarda."),
+              paso("Tócalo para entrar. Si te pregunta ", B("si confías en el servidor"), ", dale que sí (lo pregunta la versión nueva). ",
+                "La próxima vez ya sale en tu lista.")],
+            // Visto el 29-oct: con la hora del dispositivo mal (una PC con otra zona horaria), Microsoft no deja entrar
+            problemas: () => [
+              mal("Sale el error «Terracotta» o no conecta:", "actualiza Minecraft, revisa que ", B("la fecha y la hora"),
+                " de tu cel o PC estén en automático (con la zona horaria correcta) y vuelve a abrir el juego."),
+              gamertag()] },
+          { id: "xbox", nombre: "🟩 Xbox",
+            pasos: () => [
+              paso("Botón Xbox → ", B("Perfil y sistema"), " → ", B("Configuración"), " → ", B("General"), " → ", B("Configuración de red"), "."),
+              paso(B("Configuración avanzada"), " → ", B("Configuración de DNS"), " → ", B("Manual"), ". ", ...dns(b.dns),
+                " Regresa con ", B("B"), ": se guarda solo."),
+              apagar("deja apretado 10 segundos el botón de prender de la consola, hasta que se apague toda"),
+              ...enMinecraft()],
+            problemas: () => [
+              ...deConsola(),
+              mal("Ni el Hive normal te deja entrar:", "en Xbox, jugar en línea pide ", B("Game Pass Core"), " (o Ultimate)."),
+              mal("Si tu módem usa IPv6:", "la Xbox a veces se brinca el DNS. Prueba con el internet de tu cel; si así sí sale el menú, avísale a Fernando.")] },
+          { id: "ps5", nombre: "🟦 PS5",
+            pasos: () => [
+              paso(B("Configuración"), " (el engrane de arriba a la derecha) → ", B("Red"), " → ", B("Configuración"), " → ",
+                B("Configurar conexión a Internet"), "."),
+              paso("Ponte encima de tu red (la que dice ", B("Conectado"), "). ", B("No le piques ✕"), ": aprieta ", B("OPTIONS"),
+                " (☰, el botón de tres rayitas) → ", B("Configuración avanzada"), "."),
+              paso(B("Configuración de DNS"), " → ", B("Manual"), ". ", ...dns(b.dns_ps || b.dns), " → ", B("Aceptar"), "."),
+              apagar("botón PS → ⏻ → Apagar la PS5; el modo de reposo no cuenta"),
+              ...enMinecraft()],
+            problemas: () => [
+              mal("No sale «Configuración avanzada»:", "le picaste ✕ a la red. Ponte encima de ella y aprieta OPTIONS (☰)."),
+              mal("Dice que no hay internet después de poner el DNS:", "revisa que el principal sea ", copiable(b.dns_ps || b.dns),
+                " y el secundario ", copiable(b.dns2), "."),
+              ...deConsola()] },
+          { id: "ps4", nombre: "🟦 PS4",
+            pasos: () => [
+              paso(B("Configuración"), " → ", B("Red"), " → ", B("Configurar conexión a Internet"), " → ", B("Usar Wi-Fi"), " (o ", B("Usar un cable LAN"), ")."),
+              paso("Elige ", B("Personalizada"), " (no «Fácil»). Si es Wi-Fi, elige tu red y pon la contraseña."),
+              paso(B("Configuración de dirección IP"), ": Automática → ", B("Nombre de host DHCP"), ": No especificar → ",
+                B("Configuración de DNS"), ": ", B("Manual"), "."),
+              paso(...dns(b.dns_ps || b.dns), " → ", B("Siguiente"), " → ", B("Configuración de MTU"), ": Automática → ", B("Servidor proxy"), ": No usar."),
+              apagar("botón PS → Encendido → Apagar la PS4; el modo de reposo no cuenta"),
+              ...enMinecraft()],
+            problemas: () => [
+              mal("No te pregunta por el DNS:", "elegiste «Fácil». Vuelve a empezar y elige ", B("Personalizada"), "."),
+              mal("Dice que no hay internet después de poner el DNS:", "revisa que el principal sea ", copiable(b.dns_ps || b.dns),
+                " y el secundario ", copiable(b.dns2), "."),
+              ...deConsola()] },
+          { id: "switch", nombre: "🟥 Switch",
+            pasos: () => [
+              paso(B("Configuración de la consola"), " → ", B("Internet"), " → ", B("Configuración de Internet"), " → elige tu red → ",
+                B("Cambiar configuración"), "."),
+              paso(B("Configuración de DNS"), " → ", B("Manual"), ". ", ...dns(b.dns), " → ", B("Guardar"), "."),
+              apagar("deja apretado el botón de prender → Opciones de energía → Apagar"),
+              ...enMinecraft()],
+            problemas: () => [
+              mal("Te pide tres números por grupo:", "el secundario va como ", B("008.008.008.008"), "."),
+              mal("Ni el Hive normal te deja entrar:", "en Switch, jugar en línea pide ", B("Nintendo Switch Online"), "."),
+              ...deConsola()] },
+        ];
+        // El link puede traer la pestaña (#b-entrar/xbox): así a cada quien se le manda la suya
+        const pedida = location.hash.split("/")[1];
+        let elegida = pestanas.find((p) => p.id === pedida) || pestanas[0];
+        // Con el bot de MCXboxBroadcast (config/web.toml → bot) las consolas entran desde la pestaña Amigos, sin
+        // DNS: eso va primero y el DNS queda de plan B (29-oct: una Xbox con IPv6 ignoraba el DNS y caía al Hive real)
+        const amigos = (id) => [
+          id === "xbox"
+            ? paso("Botón Xbox → ", B("Personas"), " → ", B("Buscar a alguien"), " → escribe ", copiable(b.bot, true), " → ", B("Agregar amigo"), ".")
+            : paso("Abre Minecraft → ", B("Jugar"), " → pestaña ", B("Amigos"), " → ", B("Agregar amigo"), " → busca ", copiable(b.bot, true),
+              " → ", B("Agregar"), "."),
+          paso("Espera un minuto: el bot ", B("te acepta solo"), " y te manda una invitación."),
+          paso("En Minecraft → ", B("Jugar"), " → pestaña ", B("Amigos"), ": sale ", B(b.nombre || "ProyectinesCraft"),
+            " en los juegos a los que te puedes unir → ", B("Unirse"), ". (O acepta la invitación que te llegó.)"),
+        ];
+        const cuerpo = el("div");
+        const pintar = () => cuerpo.replaceChildren(el("div", { style: { display: "grid", gap: "14px" } },
+          ...(b.bot && elegida.id !== "cel"
+            ? [el("h3", {}, "La forma fácil: por la pestaña Amigos"),
+               el("ol", { class: "pasos" }, amigos(elegida.id)),
+               el("h3", {}, "Plan B, si no te sale en Amigos: por DNS")]
+            : []),
+          el("ol", { class: "pasos" }, elegida.pasos()),
+          el("h3", {}, "¿No funciona?"),
+          el("ul", { class: "lista" }, elegida.problemas())));
+        const botones = el("div", { class: "pestanas", role: "tablist" }, pestanas.map((p) =>
+          el("button", { type: "button", role: "tab", "aria-selected": String(p === elegida),
+            onclick: (e) => {
+              elegida = p;
+              botones.querySelectorAll("button").forEach((x) => x.setAttribute("aria-selected", String(x === e.currentTarget)));
+              history.replaceState(null, "", `#b-entrar/${p.id}`);
+              pintar();
+            } }, p.nombre)));
+        pintar();
+        return el("div", { style: { display: "grid", gap: "14px" } }, datos,
+          el("p", { class: "suave" }, "¿Desde dónde juegas?"), botones, cuerpo);
+      }
+      case "brujula": {
+        const caja = el("div", { class: "mc-form", role: "list" },
+          el("div", { class: "mc-form-titulo" }, mcTexto("§d§lProyectinesCraft")),
+          el("div", { class: "mc-form-texto" }, mcTexto("§7¿A dónde vamos?")));
+        for (const btn of t.brujula || []) {
+          const [l1, l2] = btn.texto.split("\n");
+          const detalle = el("div", { class: "mc-explica", hidden: true },
+            el("p", {}, b.explica?.[btn.clave] || ""),
+            b.ir?.[btn.clave] ? el("a", { href: b.ir[btn.clave] }, "Ver más →") : null);
+          const boton = el("button", { type: "button", class: "mc-boton", "aria-expanded": "false",
+            onclick: () => { detalle.hidden = !detalle.hidden; boton.setAttribute("aria-expanded", String(!detalle.hidden)); } },
+            RC.icono(btn.icono, 32), el("span", { class: "mc-boton-txt" }, el("span", {}, mcTexto(l1)), l2 ? el("small", {}, mcTexto(l2)) : null));
+          caja.append(el("div", { role: "listitem" }, boton, detalle));
+        }
+        return caja;
+      }
+      case "minijuegos": {
+        const mj = t.minijuegos || { juegos: [] };
+        return el("div", { style: { display: "grid", gap: "12px" } },
+          el("div", { class: "grupos" }, mj.juegos.map((j) => el("article", { class: "cosa" },
+            el("div", { class: "titulo" }, el("b", { class: "mc-nombre" }, mcTexto(j.nombre))),
+            el("p", {}, j.descripcion),
+            el("p", { class: "como" }, el("b", {}, "Jugadores: "), j.max <= 1 ? "solo tú (contra el reloj)" : `de ${j.min} a ${j.max}`,
+              j.minutos ? ` · ${j.minutos} min` : ""),
+            el("p", { class: "como" }, el("b", {}, "Premio: "), `${j.premio} ${moneda}`,
+              j.premio_record ? ` · ${j.premio_record} si rompes el récord` : "")))),
+          mj.por_dia ? el("p", { class: "tenue" }, `Cada juego paga hasta ${mj.por_dia} veces al día a cada quien (para que no se farmee); después se juega igual, sin Pines. La práctica nunca paga.`) : null);
+      }
+      case "items_server": {
+        const c = t.camas || {}, m = t.muerte || {};
+        const cambia = (s) => String(s).replace("{maximo}", c.maximo ?? 3).replace("{espera}", `${Math.round((c.llavero_espera_segundos ?? 120) / 60)} min`)
+          .replace("{sin_dano}", c.llavero_sin_dano_segundos ?? 10).replace("{precio_regreso}", m.precio ?? 50);
+        const enTienda = (id) => t.economia.tienda.flatMap((cat) => cat.items).filter((i) => i.id === id);
+        return el("div", { class: "cosas" }, b.items.map((x) => {
+          const precios = enTienda(x.id);
+          return el("article", { class: "cosa" },
+            el("div", { class: "titulo con-ico" }, el("a", { href: `#item/${encodeURIComponent(x.id)}` }, RC.icono(x.id, 40)),
+              el("b", {}, x.nombre || RC.nombre(x.id))),
+            el("p", {}, rico(cambia(x.texto))),
+            precios.length ? el("p", { class: "como" }, el("b", {}, "En la tienda: "), precios.map((i) => `${i.nombre} por ${i.precio} ${moneda}`).join(" · ")) : null,
+            recetasItem({ id: x.id }, true));
+        }));
+      }
+      case "misiones": {
+        const m = t.misiones;
+        const PARA = { casual: "Casual", minero: "Minero / aventurero", constructor: "Constructor" };
+        return el("div", { style: { display: "grid", gap: "12px" } },
+          el("h3", {}, "Diarias (te toca una de cada tipo)"),
+          el("div", { class: "tabla-scroll" }, el("table", {}, el("thead", {}, el("tr", {}, el("th", {}, "Tipo"), el("th", {}, "Misión"), el("th", {}, moneda))),
+            el("tbody", {}, Object.entries(m.diarias).flatMap(([para, lista]) => lista.map((x) =>
+              el("tr", {}, el("td", {}, PARA[para] || para), el("td", {}, x.texto, x.desde > 1 ? el("span", { class: "tenue" }, ` (desde la semana ${x.desde})`) : null), el("td", {}, String(x.premio)))))))),
+          el("h3", {}, "La del server (entre todos)"),
+          el("div", { class: "tabla-scroll" }, el("table", {}, el("thead", {}, el("tr", {}, el("th", {}, "Semana"), el("th", {}, "Misión"), el("th", {}, moneda))),
+            el("tbody", {}, m.server.map((x) => el("tr", {}, el("td", {}, String(x.semana)), el("td", {}, el("b", {}, x.texto), el("br"), el("span", { class: "suave" }, x.pista)), el("td", {}, String(x.premio))))))));
+      }
+      case "muerte": {
+        const m = t.muerte, c = t.camas || {};
+        return el("ol", { class: "pasos" },
+          el("li", {}, el("span", {}, "Tus cosas se quedan tiradas donde moriste.")),
+          c.maximo ? el("li", {}, el("span", {}, "Te sale un menú para escoger en cuál de tus camas aparecer (", el("b", {}, `${c.precio ?? 5} ${moneda}`),
+            "), o quedarte donde reapareciste, gratis. El server recuerda tus últimas ", String(c.maximo), " camas.")) : null,
+          el("li", {}, el("span", {}, "Al reaparecer te llega una ", el("b", {}, "estrella brillante"), " («Volver a donde moriste»).")),
+          el("li", {}, el("span", {}, "Tócala: te pregunta y te lleva a tus cosas por ", el("b", {}, `${m.precio ?? 50} ${moneda}`), `. Llegas con ${m.inmune_segundos ?? 5} segundos de inmunidad (tú tampoco puedes pegarle a nadie).`)),
+          el("li", {}, el("span", {}, "Sirve una vez. Si moriste en lava te deja en la orilla; si caíste al vacío, eso sí se pierde.")),
+          el("li", {}, el("span", {}, "¿No la quieres? Tócala y dile que no: se quita y te deja el lugar libre en el inventario.")));
+      }
+      case "semanas": return el("div", { class: "tabla-scroll" }, el("table", {},
+        el("thead", {}, el("tr", {}, el("th", {}, "Semana"), el("th", {}, "Mundo"), el("th", {}, "Nether"), el("th", {}, "Abre"))),
+        el("tbody", {}, t.semanas.map((s) => el("tr", {}, el("td", {}, el("b", {}, `${s.n}. ${s.nombre}`)), el("td", {}, `-${s.borde} a ${s.borde}`),
+          el("td", {}, `±${s.borde_nether}`), el("td", {}, s.n <= actual ? "abierta" : ZC.bonita(ZC.abreSemana(t, s.n))))))));
+      case "crafteos":
+        if (!server.recetas.length) return el("p", { class: "suave" }, "Por ahora no hay crafteos propios.");
+        return el("div", { class: "cosas" }, server.recetas.map((r) => el("article", { class: "cosa" },
+          el("div", { class: "titulo" }, el("b", {}, r.nombre), el("span", { class: "id" }, r.id)),
+          r.tienda ? el("p", { class: "como" }, el("b", {}, "También en la tienda: "), r.tienda.map((x) => `${x.nombre} por ${x.precio} ${moneda}`).join(" · ")) : null,
+          el("div", { class: "recetas" }, RC.receta(RC.desdeGuia(r.receta))))));
+      case "lucky": {
+        const suertes = (server.lucky.suertes || []);
+        const ahora = suertes.filter((s) => s.desde <= actual);
+        const total = ahora.reduce((a, s) => a + s.peso, 0) || 1;
+        const lucky = server.recetas.find((r) => r.id === "zenicraft:lucky_block");
+        const lluvia = t.eventos.find((e) => e.tipo === "lluvia_lucky");
+        const como = [];
+        if (lucky) como.push(el("li", {}, el("span", {}, el("b", {}, "Craftéalo: "), "8 lingotes de oro alrededor de un soltador (la receta está en «Items del server»).")));
+        if (lucky?.tienda) como.push(el("li", {}, el("span", {}, el("b", {}, "Cómpralo: "), lucky.tienda.map((x) => `${x.nombre} por ${x.precio} ${moneda}`).join(" · "), " (brújula → Tienda).")));
+        if (lluvia) como.push(el("li", {}, el("span", {}, el("b", {}, "Lluvia de lucky blocks: "), `${lluvia.cuando.join(" y ")}, a todos los conectados les caen ${lluvia.cantidad}.`)));
+        const GRUPO = { buenas: ["😃 Buenas", "var(--verde)"], malas: ["😈 Malas", "var(--rojo)"], chistosas: ["🤪 Chistosas", "var(--oro)"] };
+        return el("div", { style: { display: "grid", gap: "14px" } },
+          el("h3", {}, "Cómo conseguirlos"), el("ul", { class: "lista" }, como),
+          el("h3", {}, "Qué puede salir"),
+          el("div", { class: "grupos" }, Object.entries(GRUPO).map(([g, [titulo, color]]) => {
+            const lista = suertes.filter((s) => s.tipo === g);
+            if (!lista.length) return null;
+            const pct = Math.round(lista.filter((s) => s.desde <= actual).reduce((a, s) => a + s.peso, 0) / total * 100);
+            return el("article", { class: "cosa", style: { borderColor: color } },
+              el("div", { class: "titulo" }, el("b", {}, titulo), el("span", { class: "insignia" }, `${pct}%`)),
+              el("ul", { class: "lista" }, lista.map((s) => el("li", {}, el("span", {}, s.texto, " ",
+                s.desde > actual ? el("span", { class: "tenue" }, `(desde la semana ${s.desde})`) : el("span", { class: "tenue" }, `${Math.max(1, Math.round(s.peso / total * 100))}%`))))));
+          })),
+          el("p", { class: "tenue" }, "Los % son más o menos: cuando abre una semana nueva entran suertes nuevas."));
+      }
+      case "rol": {
+        const r = t.rol || {}, ro = r.rocola || {}, b = r.bodas || {};
+        return el("div", { style: { display: "grid", gap: "12px" } },
+          el("h3", {}, "🎵 La rocola"),
+          el("ul", { class: "lista" },
+            el("li", {}, el("span", {}, "Agáchate y toca un ", el("b", {}, "tocadiscos con la mano vacía"), ": sale la lista de canciones del server.")),
+            el("li", {}, el("span", {}, `Cada canción cuesta `, el("b", {}, `${ro.precio ?? 20} ${moneda}`), ` y la oyen todos los que estén a unos ${ro.rango ?? 40} bloques. Pararla es gratis.`)),
+            el("li", {}, el("span", {}, "Con un disco en la mano el tocadiscos funciona normal.")),
+            el("li", {}, el("span", {}, "¿Quieres otra canción? Pídesela a Fernando."))),
+          r.canciones?.length ? el("p", { class: "suave" }, "Ahorita suenan: ", r.canciones.join(" · ")) : null,
+          el("h3", {}, "💍 Bodas"),
+          el("ul", { class: "lista" },
+            el("li", {}, el("span", {}, "Brújula → ", el("b", {}, "Bodas"), " → le propones a alguien que esté conectado.")),
+            el("li", {}, el("span", {}, `El anillo cuesta `, el("b", {}, `${b.anillo ?? 100} ${moneda}`), `, pero solo se cobra si dice que sí. Si te rechaza… se entera todo el server.`)),
+            el("li", {}, el("span", {}, `Ya casados: `, el("b", {}, "«Ir con mi pareja»"), ` te deja junto a tu pareja en el survival (${b.ir_con_pareja ?? 10} ${moneda}, cada ${b.espera_minutos ?? 5} min). Y abajo de tu nombre sale con quién te casaste.`)),
+            el("li", {}, el("span", {}, `Divorciarse cuesta ${b.divorcio ?? 200} ${moneda} (y también se anuncia).`))),
+          el("p", { class: "tenue" }, "¿Prefieres casarte con alguien de una aldea Phoenix? También se puede: mira su sección en Vida y rol."));
+      }
+      case "eventos":
+        return el("ul", { class: "lista" }, t.eventos.map((e) => {
+          const { nombre, que } = ZC.evento(e, moneda);
+          return el("li", {}, el("span", {}, el("b", {}, `${nombre} (desde la semana ${e.semana})`), " · ",
+            e.cuando ? e.cuando.join(" y ") : `se vota ${e.votacion.join(" y ")}`, el("br"), el("span", { class: "suave" }, que)));
+        }));
+    }
+    return null;
+  }
+
+  // ======================================================== buscar: TODO (Minecraft, addons, lo básico, bosses...)
+  // El buscador de verdad está en recetario.js: entiende faltas de ortografía, plurales, nombres en inglés
+  // y cómo le dice la banda a las cosas (datos/sinonimos.json).
+  const fijas = [
+    ...indice.addons.map((a) => ({ tipo: "addon", titulo: a.nombre, sub: a.lema, ico: cats[a.categoria]?.icono, href: `#${a.slug}`, texto: `${a.nombre} ${a.lema}`, largo: a.nombre.length })),
+    ...basico.secciones.map((s) => ({ tipo: "seccion", titulo: s.titulo, sub: "Lo básico", ico: s.icono, href: `#b-${s.id}`, texto: `${s.titulo} ${s.corto}`, largo: s.titulo.length })),
+  ];
+  const EMOJI = { boss: "👑", mob: "👾", estructura: "🏛️" };
+  let turno = 0;
+  async function buscarEnTodo(q, caja) {
+    const mio = ++turno;
+    if (RC.normalizar(q).length < 2) { caja.replaceChildren(); return; }
+    const res = await RC.buscar(q, fijas);
+    if (mio !== turno) return;                      // ya escribieron otra cosa
+    if (!res.length) { caja.replaceChildren(el("p", { class: "suave" }, `No encontré «${q}». Prueba con otra palabra o como se llama en inglés.`)); return; }
+    caja.replaceChildren(...res.map((r) => el("a", { class: "hallazgo", href: r.href },
+      r.tipo === "item" ? RC.icono(r.id, 28) : el("span", { class: "ico-txt" }, r.ico || EMOJI[r.tipo] || "🔹"),
+      el("span", {}, r.titulo),
+      el("small", {}, r.sub || (porSlug[r.a]?.nombre ?? (r.a === "minecraft" ? "Minecraft" : ""))))));
+  }
+  const ancla = (x) => "x-" + norm(x.id || x.nombre).replace(/[^a-z0-9]+/g, "-");
+
+  // ======================================================== la página de un addon
+  // La receta: primero la de verdad (de los archivos del addon, recetario.js); si no está, la de la guía escrita a mano
+  function recetasItem(x, abierto) {
+    const caja = el("div", { class: "recetas" });
+    const d = el("details", { class: "receta", open: abierto || null }, el("summary", {}, "Ver cómo se hace"), caja);
+    d.hidden = true;
+    RC.recetasDe(x.id).then((rs) => {
+      const lista = rs.length ? rs : [RC.desdeGuia(x.receta)].filter(Boolean);
+      if (!lista.length) return;
+      caja.append(...lista.slice(0, 4).map(RC.receta));
+      d.hidden = false;
+    });
+    return d;
+  }
+
+  // una receta que ya sale abierta (en "Lo básico" solo hay pocas y son el punto de la sección)
+  function abierta(d) { if (d) d.open = true; return d; }
+
+  function tarjetaCosa(x) {
+    if (typeof x === "string") return el("div", { class: "cosa" }, el("p", {}, rico(x)));
+    const conIcono = x.id && RC.item(x.id);
+    return el("article", { class: "cosa", id: ancla(x) },
+      el("div", { class: "titulo con-ico" }, conIcono ? el("a", { href: `#item/${encodeURIComponent(x.id)}`, title: "Ver todo de este item" }, RC.icono(x.id, 32)) : null,
+        el("b", {}, x.nombre || x.id)),
+      x.que_hace ? el("p", {}, rico(x.que_hace)) : null,
+      x.como_conseguir ? el("p", { class: "como" }, el("b", {}, "Cómo se consigue: "), rico(x.como_conseguir)) : null,
+      x.id ? recetasItem(x) : null);
+  }
+  function tarjetaMob(x) {
+    if (typeof x === "string") return el("div", { class: "cosa" }, el("p", {}, rico(x)));
+    const vida = typeof x.vida === "number" ? x.vida : null;
+    return el("article", { class: "cosa" + (x.es_boss ? " boss" : ""), id: ancla(x) },
+      el("div", { class: "titulo" }, x.es_boss ? el("span", { class: "insignia", style: { background: "rgba(255,77,109,.18)", color: "#ff7a90" } }, "👑 boss") : null,
+        el("b", {}, x.nombre || x.id), x.id ? el("span", { class: "id" }, x.id) : null),
+      vida ? el("div", { class: "vida" }, `❤ ${vida}`, el("span", { class: "barra-vida" }, el("span", { style: { width: Math.min(100, vida / 10) + "%" } }))) : null,
+      x.donde ? el("p", { class: "como" }, el("b", {}, "Dónde: "), rico(x.donde)) : null,
+      (x.como_aparece || x.como_despierta) ? el("p", { class: "como" }, el("b", {}, x.como_despierta ? "Cómo despierta: " : "Cómo aparece: "), rico(x.como_aparece || x.como_despierta)) : null,
+      x.que_hace ? el("p", {}, rico(x.que_hace)) : null,
+      x.suelta ? el("p", { class: "como" }, el("b", {}, "Suelta: "), rico(x.suelta)) : null);
+  }
+  function tarjetaEstructura(x) {
+    if (typeof x === "string") return el("div", { class: "cosa" }, el("p", {}, rico(x)));
+    return el("article", { class: "cosa", id: ancla(x) },
+      el("div", { class: "titulo" }, el("b", {}, x.nombre || x.id), x.familia ? el("span", { class: "chip" }, x.familia) : null, x.rareza ? el("span", { class: "tenue" }, String(x.rareza).split(" (")[0].split(";")[0]) : null),
+      x.donde ? el("p", { class: "como" }, el("b", {}, "Dónde: "), rico(x.donde)) : null,
+      x.que_tiene ? el("p", {}, rico(x.que_tiene)) : null,
+      Array.isArray(x.botin_destacado) && x.botin_destacado.length ? el("p", { class: "como" }, el("b", {}, "Botín: "), x.botin_destacado.join(", ")) : null);
+  }
+  function tarjetaGrupo(g) {
+    if (typeof g === "string") return el("div", { class: "cosa" }, el("p", {}, rico(g)));
+    return el("article", { class: "cosa" },
+      el("div", { class: "titulo" }, el("b", {}, g.nombre), g.cuantos ? el("span", { class: "insignia" }, `${g.cuantos}`) : null),
+      Array.isArray(g.ejemplos) && g.ejemplos.length ? el("div", { class: "chips" }, g.ejemplos.slice(0, 10).map((e) => el("span", { class: "chip" }, e))) : null,
+      g.como_conseguir ? el("p", { class: "como" }, el("b", {}, "Cómo: "), rico(g.como_conseguir)) : null);
+  }
+  function tarjetaEvento(e) {
+    if (typeof e === "string") return el("div", { class: "cosa" }, el("p", {}, rico(e)));
+    return el("article", { class: "cosa" }, el("div", { class: "titulo" }, el("b", {}, e.nombre)),
+      e.cuando ? el("p", { class: "como" }, el("b", {}, "Cuándo: "), rico(e.cuando)) : null,
+      e.que_pasa ? el("p", {}, rico(e.que_pasa)) : null,
+      e.recompensa ? el("p", { class: "como" }, el("b", {}, "Premio: "), rico(e.recompensa)) : null);
+  }
+
+  // Una lista larga (Trek trae 124 estructuras) se muestra corta, con buscador y "ver todas"
+  function listaLarga(cosas, pintarUna, nombre) {
+    const caja = el("div", { class: "cosas" });
+    const LIM = 8;
+    if (cosas.length <= LIM + 2) { caja.append(...cosas.map(pintarUna)); return caja; }
+    const lista = el("div", { class: "cosas" });
+    const filtro = el("input", { class: "filtro-lista", type: "search", placeholder: `Filtrar ${cosas.length} ${nombre}…` });
+    const mas = el("button", { type: "button", class: "mas" });
+    let todas = false;
+    const repintar = () => {
+      const q = norm(filtro.value);
+      const hallados = cosas.filter((x) => !q || norm(typeof x === "string" ? x : `${x.nombre} ${x.id} ${x.familia || ""} ${x.donde || ""}`).includes(q));
+      const ver = todas || q ? hallados : hallados.slice(0, LIM);
+      lista.replaceChildren(...ver.map(pintarUna));
+      mas.hidden = !!q || todas || hallados.length <= LIM;
+      mas.textContent = `Ver ${hallados.length - LIM} más`;
+    };
+    filtro.addEventListener("input", repintar);
+    mas.addEventListener("click", () => { todas = true; repintar(); });
+    repintar();
+    caja.append(filtro, lista, mas);
+    return caja;
+  }
+
+  const semanaDe = Object.fromEntries(indice.addons.map((a) => [a.slug, a.semana]));
+  RC.setFuentes(Object.fromEntries(indice.addons.map((a) => [a.slug, a.nombre])));
+
+  async function paginaCatalogo(slug) {
+    const meta = porSlug[slug];
+    vista.replaceChildren(el("p", { class: "cargando" }, "Cargando…"));
+    const [cat, guiaAddon] = await Promise.all([RC.catalogo(slug), cargarAddon(slug)]);
+    document.title = `Items de ${meta.nombre} · Guía · ProyectinesCraft`;
+    const sinItems = !cat.craftea.length && !cat.otros.length;
+    const estructuras = (guiaAddon.estructuras || []).filter((x) => typeof x === "object");
+    let contenido;
+    if (!sinItems) contenido = [el("p", { class: "suave" }, "Todo lo que trae. Toca cualquiera para ver su receta en la mesa de crafteo o dónde sale."),
+      RC.rejillaConFiltro([["Se craftean", cat.craftea], ["Se encuentran o se ganan", cat.otros]])];
+    else if (estructuras.length) contenido = [
+      el("div", { class: "aviso-suave" }, "Este addon no trae items: trae ", el("b", {}, `${estructuras.length} estructuras`),
+        " que aparecen solas en el mundo (solo en terreno nuevo). Búscalas en el ", el("a", { href: "../mapa/" }, "mapa"), "."),
+      listaLarga(estructuras, tarjetaEstructura, "estructuras")];
+    else contenido = [
+      el("div", { class: "aviso-suave" }, "Este addon no trae items: cambia cómo se juega."),
+      guiaAddon.resumen ? el("p", {}, rico(guiaAddon.resumen)) : null,
+      Array.isArray(guiaAddon.empezar) ? el("ol", { class: "pasos" }, guiaAddon.empezar.map((x) => el("li", {}, el("span", {}, rico(x))))) : null];
+    const nav = el("nav", { class: "cats", "aria-label": "Addons" }, indice.addons.map((a) =>
+      el("a", { href: `#ad-${a.slug}`, "aria-current": a.slug === slug ? "page" : null }, iconoDe(a, 18), " ", a.nombre)));
+    vista.replaceChildren(el("div", { class: "detalle" },
+      el("a", { class: "volver", href: "#items-addons" }, "← La guía"), nav,
+      el("h1", { class: "titulo-tema" }, iconoDe(meta, 48), meta.nombre),
+      el("div", { class: "fila", style: { display: "flex", gap: "8px", flexWrap: "wrap", alignItems: "center" } }, insignia(meta.semana),
+        el("a", { class: "chip", href: `#${slug}` }, "📖 Cómo se usa este addon")),
+      contenido));
+    window.scrollTo(0, 0);
+    const activo = nav.querySelector('[aria-current="page"]');
+    if (activo) nav.scrollLeft = activo.offsetLeft - 16;
+  }
+
+  async function paginaAddon(slug, ancl) {
+    const meta = porSlug[slug];
+    if (!meta) return portada();
+    vista.replaceChildren(el("p", { class: "cargando" }, "Cargando…"));
+    const [d, todo] = await Promise.all([cargarAddon(slug), RC.catalogo(slug)]);
+    document.title = `${meta.nombre} · Guía · ProyectinesCraft`;
+    const cat = cats[meta.categoria] || {};
+    // En el cel las secciones vienen cerradas (menos "Para empezar"): se abren tocando su título
+    const cel = window.matchMedia("(max-width: 699px)").matches;
+    const apartado = (titulo, contenido, extra, abierto) => contenido ? el("details", { class: "apartado", open: abierto || !cel },
+      el("summary", {}, el("h2", {}, titulo, extra ? el("small", {}, extra) : null), el("span", { class: "flecha", "aria-hidden": "true" }, "›")),
+      el("div", { class: "cuerpo-apartado" }, contenido)) : null;
+    const lista = (arr, clase) => Array.isArray(arr) && arr.length ? el("ul", { class: "lista " + (clase || "") }, arr.map((x) => el("li", {}, el("span", {}, rico(x))))) : null;
+    const cosas = [...(d.items || []), ...(d.bloques || [])];
+    const tieneMapa = ["trek-structures", "underground-expansion", "alylicas-dungeons-addon-2-2", "phoenixfamily", "bosses-of-mass-destruction-unofficial-port", "simple-waystone", "kaleidoscope-cookery-unofficial"].includes(slug);
+    const secciones = [
+      apartado("Para empezar", Array.isArray(d.empezar) && d.empezar.length ? el("ol", { class: "pasos" }, d.empezar.map((x) => el("li", {}, el("span", {}, rico(x))))) : null, "", true),
+      apartado("Cómo avanzar", Array.isArray(d.progresion) && d.progresion.length ? el("ol", { class: "pasos" }, d.progresion.map((x) => el("li", {}, el("span", {}, rico(x))))) : null, "", true),
+      apartado("Lo que trae", Array.isArray(d.grupos) && d.grupos.length ? el("div", { class: "grupos" }, d.grupos.map(tarjetaGrupo)) : null),
+      apartado("Items y bloques", cosas.length ? listaLarga(cosas, tarjetaCosa, "cosas") : null, cosas.length ? String(cosas.length) : ""),
+      apartado("Mobs y bosses", Array.isArray(d.mobs) && d.mobs.length ? listaLarga([...d.mobs].sort((a, b) => (b.es_boss ? 1 : 0) - (a.es_boss ? 1 : 0)), tarjetaMob, "mobs") : null, d.mobs?.length ? String(d.mobs.length) : ""),
+      apartado("Estructuras", Array.isArray(d.estructuras) && d.estructuras.length ? listaLarga(d.estructuras, tarjetaEstructura, "estructuras") : null, d.estructuras?.length ? String(d.estructuras.length) : ""),
+      apartado("Eventos", Array.isArray(d.eventos) && d.eventos.length ? el("div", { class: "cosas" }, d.eventos.map(tarjetaEvento)) : null),
+      apartado("Todo lo que trae", todo.craftea.length + todo.otros.length ? RC.rejillaConFiltro([["Se craftean", todo.craftea], ["Se encuentran o se ganan", todo.otros]]) : null,
+        String(todo.craftea.length + todo.otros.length)),
+      apartado("Cómo funciona", lista(d.mecanicas)),
+      apartado("Trucos", lista(d.tips, "tips")),
+      apartado("⚠️ Ojo", Array.isArray(d.ojo) && d.ojo.length ? el("div", { class: "aviso-ojo" }, lista(d.ojo, "ojo")) : null, "", !cel ? true : null),
+    ].filter(Boolean);
+    // botones para saltar a cada sección (pegados arriba)
+    const saltos = el("nav", { class: "saltos", "aria-label": "Secciones" }, secciones.map((s) =>
+      el("button", { type: "button", onclick: () => { s.open = true; s.scrollIntoView({ block: "start", behavior: "smooth" }); } },
+        s.querySelector("h2").firstChild.textContent)));
+    vista.replaceChildren(el("div", { class: "detalle" },
+      el("a", { class: "volver", href: `#cat-${meta.categoria}` }, `← ${cat.icono || ""} ${cat.nombre || "La guía"}`),
+      el("header", { class: "cabecera" },
+        el("div", { class: "fila" }, el("span", { class: "chip" }, `${cat.icono || ""} ${cat.nombre || ""}`), insignia(meta.semana)),
+        el("h1", {}, d.nombre),
+        d.lema ? el("p", { class: "lema" }, d.lema) : null,
+        d.resumen ? el("p", {}, rico(d.resumen)) : null,
+        d.autor ? el("p", { class: "tenue" }, `Hecho por ${d.autor}`) : null,
+        tieneMapa ? el("a", { class: "boton secundario", href: "../mapa/", style: { justifySelf: "start" } }, "🗺️ Ver dónde hay en el mapa") : null),
+      secciones.length > 2 ? saltos : null,
+      secciones,
+      d.conteo ? el("p", { class: "conteo" }, el("b", {}, "Qué trae: "), d.conteo) : null,
+      el("a", { class: "volver", href: `#cat-${meta.categoria}` }, `← ${cat.icono || ""} ${cat.nombre || "La guía"}`)));
+    if (ancl) {
+      const destino = document.getElementById(ancl);
+      if (destino) {
+        const sec = destino.closest("details");
+        if (sec) sec.open = true;
+        destino.scrollIntoView({ block: "start" }); destino.style.borderColor = "var(--sakura)"; return;
+      }
+      // si estaba escondida en una lista larga: la buscamos con el filtro
+      const filtro = vista.querySelector(".filtro-lista");
+      if (filtro) {
+        filtro.closest("details").open = true;
+        filtro.value = ancl.replace(/^x-/, "").replace(/-/g, " "); filtro.dispatchEvent(new Event("input"));
+        filtro.scrollIntoView({ block: "start" }); return;
+      }
+    }
+    window.scrollTo(0, 0);
+  }
+
+  // ======================================================== rutas: #slug, #slug/ancla, #cat-x, #b-x[/pestaña], #basico, #temas,
+  //                                                          #item/<id>, #mc-<categoría>, #ad-<addon>
+  function ruta() {
+    const h = decodeURIComponent(location.hash.slice(1));
+    const [slug, ancl] = h.split("/");
+    if (porSlug[slug]) return paginaAddon(slug, ancl);
+    // #b-entrar/xbox: la parte de después de la diagonal la lee la propia sección (qué pestaña abrir)
+    if (slug.startsWith("b-") && basico.secciones.some((s) => `b-${s.id}` === slug)) return paginaBasico(slug.slice(2));
+    if (h.startsWith("cat-") && cats[h.slice(4)]) return paginaCategoria(h.slice(4));
+    if (h.startsWith("item/")) return RC.paginaItem(h.slice(5), vista, semanaDe, porSlug);
+    if (h.startsWith("mc-")) return RC.paginaCategoria(h.slice(3), vista);
+    if (h.startsWith("ad-") && porSlug[h.slice(3)]) return paginaCatalogo(h.slice(3));
+    portada();
+    const destino = h && document.getElementById(h);
+    if (destino) destino.scrollIntoView({ block: "start" });
+    else window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", ruta);
+  ruta();
+})();
+</script>
+</body>
+</html>

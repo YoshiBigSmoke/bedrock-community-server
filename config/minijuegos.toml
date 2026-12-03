@@ -1,0 +1,65 @@
+# minijuegos.toml — LOS MINIJUEGOS de ProyectinesCraft (plugin zenicraft-minijuegos).
+#
+# Aquí se declara QUÉ juegos hay, cuántos juegan, cuánto dura y los premios. CÓMO se juega cada
+# uno vive en plugins/zenicraft-minijuegos/src/endstone_zenicraft_minijuegos/juegos/.
+# Viaja dentro de la wheel: para cambiar algo, edita aquí → scripts/zeni.sh reiniciar.
+#
+# Cómo se juega (para todos): brújula del spawn → Minijuegos → eliges juego.
+#   · Parkour (solo): entras directo; compites contra los tiempos de los demás.
+#   · De 2 o más: te anotas en la fila. Cuando hay `min` anotados empieza una cuenta regresiva (en el
+#     spawn, los demás todavía se pueden anotar) y viajan todos a la arena.
+#     ¿Estás solo? "Jugar solo (práctica)": sin premios. En el Sumo, tu rival es un husk.
+# Mientras juegas, tu inventario del survival sigue guardado (como en el spawn) y nadie muere de
+# verdad: el golpe que te mataría te elimina y regresas a la plaza. Para salir: el tinte rojo.
+#
+# LAS ARENAS se construyen solas cada vez que prende el server, en una zona lejana FUERA del borde
+# (nadie llega caminando). Si cambias la `semilla` del parkour sale otra pista (con récords nuevos).
+
+[zona]
+# Esquina de la zona: múltiplo de 16 (esquina de chunk). Es un cuadrado de 160 x 160 = 100 chunks,
+# el máximo de un tickingarea: se mantiene cargado para poder resetear las arenas.
+x = 20000
+z = 20000
+y = 230                  # altura de las arenas: arriba de las montañas (el terreno de abajo se limpia)
+
+[premios]
+# Para que no se farmeen (dos amigos turnándose para ganar): cuántas veces al día (hora de CDMX)
+# paga cada juego a cada jugador. Después se juega igual, pero sin Pines. La práctica nunca paga.
+por_dia = 3
+
+[parkour]
+nombre = "§a§lParkour"
+descripcion = "Llega a la meta lo más rápido que puedas. 3 checkpoints; si te caes, vuelves al último."
+semilla = 2026           # la pista sale de aquí: misma semilla = misma pista
+tramos = 4               # cada tramo termina en un checkpoint de oro (el último, en la meta de diamante)
+saltos_por_tramo = 8
+premio = 40              # la primera vez del día que lo terminas
+premio_record = 100      # si rompes el récord del server
+
+[sumo]
+nombre = "§6§lSumo"
+descripcion = "1 contra 1 en una plataforma: tira a tu rival. Gana el primero en llevarse 2 rondas."
+min = 2
+max = 2
+rondas_para_ganar = 2
+segundos_ronda = 60      # si nadie cae, la ronda se repite
+premio = 60
+
+[tntrun]
+nombre = "§c§lTNT Run"
+descripcion = "El piso desaparece donde pisas. Hay 3 pisos. Gana el último que quede arriba."
+min = 2
+max = 8
+lado = 25                # tamaño de cada piso
+premio = 50
+
+[guerra]
+nombre = "§e§lLucky Block Wars"
+descripcion = "Cada quien en su isla con lucky blocks. Ármate, haz puentes y elimina a los demás."
+min = 2
+max = 8
+minutos = 8              # al acabarse el tiempo, empate entre los que sigan vivos
+lucky_por_isla = 6
+lucky_centro = 12
+tablones = 32            # para hacer puentes
+premio = 100

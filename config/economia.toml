@@ -1,0 +1,407 @@
+# economia.toml — la economía de ProyectinesCraft (Pines). FUENTE DE VERDAD.
+#
+# La lee el plugin zenicraft-economia (viaja dentro de su wheel; para cambiar algo:
+# edita aquí → scripts/deploy.sh).
+#
+# Regla anti-trampa: el precio de COMPRA es siempre mayor que el de VENTA del mismo item
+# (si no, se haría dinero infinito comprando y revendiendo). Los números son de arranque:
+# ajústalos con calma viendo cómo juega la banda.
+
+[economia]
+moneda = "Pines"
+simbolo = "Ⓟ"                    # se muestra en el marcador lateral y en la tienda
+saldo_inicial = 100              # con cuánto empiezas la primera vez
+bono_diario = 50                 # lo primero que entras cada día (hora de CDMX)
+zona = "America/Mexico_City"     # para contar "un bono por día"
+
+# ============================================================
+#  TIENDA — COMPRAR.  Categorías; cada item es un "bundle" (id + cantidad + precio).
+#  Comprar da el item a tu inventario de SURVIVAL (lo ves al saltar al pozo).
+#  `cantidad` = cuántas unidades da el bundle.  `max_stack` solo para los que no apilan a 64.
+# ============================================================
+
+[[tienda.categoria]]
+nombre = "§a§lÚtiles"
+icono = "textures/items/bread"
+[[tienda.categoria.item]]
+id = "minecraft:torch"
+nombre = "Antorchas ×16"
+precio = 10
+cantidad = 16
+icono = "textures/blocks/torch_on"
+[[tienda.categoria.item]]
+id = "minecraft:bread"
+nombre = "Pan ×8"
+precio = 15
+cantidad = 8
+icono = "textures/items/bread"
+[[tienda.categoria.item]]
+id = "minecraft:white_bed"
+nombre = "Cama"
+precio = 25
+cantidad = 1
+max_stack = 1
+[[tienda.categoria.item]]
+id = "minecraft:bucket"
+nombre = "Cubeta"
+precio = 15
+cantidad = 1
+max_stack = 16
+[[tienda.categoria.item]]
+id = "minecraft:cobblestone"
+nombre = "Piedra ×64"
+precio = 10
+cantidad = 64
+
+[[tienda.categoria.item]]
+# Item propio (packs/zenicraft_bp/items/llavero_camas.json): tocarlo → viajar a una de tus camas o con
+# un amigo (si acepta). No se gasta; 2 min de espera entre viajes (hub config.toml [camas]). Lo usa hogar.py.
+# El id se quedó "llavero_camas" (así se llamaba antes): cambiarlo borraría los que ya compraron.
+id = "zenicraft:llavero_camas"
+nombre = "Llavero de viaje (a tus camas o con un amigo)"
+precio = 300
+cantidad = 1
+max_stack = 1
+icono = "textures/items/bed_red"
+
+[[tienda.categoria]]
+nombre = "§e§lMateriales"
+icono = "textures/items/iron_ingot"
+[[tienda.categoria.item]]
+id = "minecraft:coal"
+nombre = "Carbón ×16"
+precio = 20
+cantidad = 16
+icono = "textures/items/coal"
+[[tienda.categoria.item]]
+id = "minecraft:iron_ingot"
+nombre = "Lingote de hierro"
+precio = 20
+cantidad = 1
+icono = "textures/items/iron_ingot"
+[[tienda.categoria.item]]
+id = "minecraft:gold_ingot"
+nombre = "Lingote de oro"
+precio = 25
+cantidad = 1
+icono = "textures/items/gold_ingot"
+[[tienda.categoria.item]]
+id = "minecraft:oak_log"
+nombre = "Troncos de roble ×16"
+precio = 20
+cantidad = 16
+[[tienda.categoria.item]]
+id = "minecraft:experience_bottle"
+nombre = "Botellas de experiencia ×16"
+precio = 200
+cantidad = 16
+
+# Lucky blocks (config/lucky.toml): en promedio salen ~140 Pines en cosas (a precio de tienda) y casi
+# nada regresa como Pines → saca dinero de circulación. También se craftean: 8 oro + 1 soltador (dropper).
+[[tienda.categoria]]
+nombre = "§e§lLucky Blocks"
+icono = "textures/blocks/lucky_block"
+[[tienda.categoria.item]]
+id = "zenicraft:lucky_block"
+nombre = "Lucky Block"
+precio = 150
+cantidad = 1
+icono = "textures/blocks/lucky_block"
+[[tienda.categoria.item]]
+id = "zenicraft:lucky_block"
+nombre = "Lucky Block ×5"
+precio = 700
+cantidad = 5
+icono = "textures/blocks/lucky_block"
+
+[[tienda.categoria]]
+nombre = "§c§lPoder §r§8(caro, se gasta)"
+icono = "textures/items/diamond"
+[[tienda.categoria.item]]
+id = "minecraft:diamond"
+nombre = "Diamante"
+precio = 180
+cantidad = 1
+icono = "textures/items/diamond"
+[[tienda.categoria.item]]
+id = "minecraft:diamond_block"
+nombre = "Bloque de diamante"
+precio = 1600
+cantidad = 1
+[[tienda.categoria.item]]
+id = "minecraft:netherite_ingot"
+nombre = "Lingote de netherita"
+precio = 2800
+cantidad = 1
+icono = "textures/items/netherite_ingot"
+[[tienda.categoria.item]]
+id = "minecraft:enchanted_golden_apple"
+nombre = "Manzana dorada encantada"
+precio = 1200
+cantidad = 1
+max_stack = 1
+icono = "textures/items/apple_golden"
+[[tienda.categoria.item]]
+id = "minecraft:totem_of_undying"
+nombre = "Tótem de la inmortalidad"
+precio = 700
+cantidad = 1
+max_stack = 1
+icono = "textures/items/totem"
+[[tienda.categoria.item]]
+id = "minecraft:elytra"
+nombre = "Élitra (alas)"
+precio = 4500
+cantidad = 1
+max_stack = 1
+icono = "textures/items/elytra"
+[[tienda.categoria.item]]
+id = "minecraft:anvil"
+nombre = "Yunque"
+precio = 150
+cantidad = 1
+max_stack = 1
+
+# --- Addons (solo se muestran cuando su semana está abierta) ---
+
+[[tienda.categoria]]
+nombre = "§d§lMuebles §r§8(sem. 1)"
+icono = "textures/items/bed_red"
+semana = 1
+[[tienda.categoria.item]]
+id = "ff:fridge_white"
+nombre = "Refrigerador blanco"
+precio = 150
+cantidad = 1
+semana = 1
+[[tienda.categoria.item]]
+id = "ff:feldspar_lamp"
+nombre = "Lámpara"
+precio = 40
+cantidad = 1
+semana = 1
+[[tienda.categoria.item]]
+id = "ff:bathroom_sink"
+nombre = "Lavabo"
+precio = 60
+cantidad = 1
+semana = 1
+
+[[tienda.categoria]]
+nombre = "§6§lCocina §r§8(sem. 1)"
+icono = "textures/items/bread"
+semana = 1
+[[tienda.categoria.item]]
+id = "kaleidoscope_cookery:braised_beef_with_potatoes"
+nombre = "Res con papas"
+precio = 30
+cantidad = 1
+semana = 1
+[[tienda.categoria.item]]
+id = "kaleidoscope_cookery:beef_meatball_soup"
+nombre = "Sopa de albóndigas"
+precio = 25
+cantidad = 1
+semana = 1
+[[tienda.categoria.item]]
+id = "kaleidoscope_cookery:diamond_kitchen_knife"
+nombre = "Cuchillo de diamante"
+precio = 120
+cantidad = 1
+max_stack = 1
+semana = 1
+
+[[tienda.categoria]]
+nombre = "§b§lHerramientas §r§8(sem. 1)"
+icono = "textures/items/diamond_pickaxe"
+semana = 1
+[[tienda.categoria.item]]
+id = "capy:diamond_hammer"
+nombre = "Martillo de diamante (3x3)"
+precio = 800
+cantidad = 1
+max_stack = 1
+semana = 1
+icono = "textures/items/diamond_pickaxe"
+[[tienda.categoria.item]]
+id = "capy:netherite_hammer"
+nombre = "Martillo de netherita (3x3)"
+precio = 2800
+cantidad = 1
+max_stack = 1
+semana = 1
+icono = "textures/items/netherite_pickaxe"
+
+[[tienda.categoria]]
+nombre = "§c§lArmas legendarias §r§8(sem. 3)"
+icono = "textures/items/netherite_sword"
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:broadsword"
+nombre = "Mandoble"
+precio = 1500
+cantidad = 1
+max_stack = 1
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:alylicleaver"
+nombre = "Guadaña Alylica"
+precio = 2000
+cantidad = 1
+max_stack = 1
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:bonehead_hammer"
+nombre = "Martillo cabeza de hueso"
+precio = 1800
+cantidad = 1
+max_stack = 1
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:battlestaff_of_terror"
+nombre = "Bastón del terror"
+precio = 2500
+cantidad = 1
+max_stack = 1
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:ancient_bow"
+nombre = "Arco ancestral"
+precio = 1200
+cantidad = 1
+max_stack = 1
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:auto_crossbow"
+nombre = "Ballesta automática"
+precio = 1600
+cantidad = 1
+max_stack = 1
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:bow_of_lost_souls"
+nombre = "Arco de las almas perdidas"
+precio = 2200
+cantidad = 1
+max_stack = 1
+semana = 3
+
+[[tienda.categoria]]
+nombre = "§9§lArmaduras §r§8(sem. 3)"
+icono = "textures/items/diamond_chestplate"
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:battle_helmet"
+nombre = "Casco de batalla"
+precio = 800
+cantidad = 1
+max_stack = 1
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:battle_chestplate"
+nombre = "Peto de batalla"
+precio = 1500
+cantidad = 1
+max_stack = 1
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:battle_leggings"
+nombre = "Pantalón de batalla"
+precio = 1200
+cantidad = 1
+max_stack = 1
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:battle_boots"
+nombre = "Botas de batalla"
+precio = 800
+cantidad = 1
+max_stack = 1
+semana = 3
+
+[[tienda.categoria]]
+nombre = "§5§lArtefactos §r§8(sem. 3)"
+icono = "textures/items/nether_star"
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:corrupted_beacon"
+nombre = "Faro corrupto"
+precio = 3000
+cantidad = 1
+max_stack = 1
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:boots_of_swiftness"
+nombre = "Botas de velocidad"
+precio = 1000
+cantidad = 1
+max_stack = 1
+semana = 3
+[[tienda.categoria.item]]
+id = "dungeons:flaming_quiver"
+nombre = "Carcaj llameante"
+precio = 1200
+cantidad = 1
+max_stack = 1
+semana = 3
+
+[[tienda.categoria]]
+nombre = "§4§lArmas orbitales §r§8(sem. 4)"
+icono = "textures/items/fireball"
+semana = 4
+[[tienda.categoria.item]]
+id = "oa:uplink_remote"
+nombre = "Control de ataque orbital"
+precio = 8000
+cantidad = 1
+max_stack = 1
+semana = 4
+[[tienda.categoria.item]]
+id = "leo:orbital_railgun"
+nombre = "Cañón orbital (railgun)"
+precio = 10000
+cantidad = 1
+max_stack = 1
+semana = 4
+
+# ============================================================
+#  TIENDA — VENDER.  Precio al que la tienda te COMPRA cada unidad (bajo, para no inflar).
+#  Vender quita el item de tu inventario de survival y te paga.
+# ============================================================
+
+[vender]
+"minecraft:diamond" = 35
+"minecraft:emerald" = 10
+"minecraft:gold_ingot" = 6
+"minecraft:iron_ingot" = 3
+"minecraft:copper_ingot" = 2
+"minecraft:coal" = 1
+"minecraft:lapis_lazuli" = 2
+"minecraft:redstone" = 1
+"minecraft:netherite_scrap" = 100
+"minecraft:ender_pearl" = 5
+"minecraft:blaze_rod" = 6
+"minecraft:gunpowder" = 3
+"minecraft:slime_ball" = 2
+"minecraft:string" = 1
+"minecraft:leather" = 1
+"minecraft:bone" = 1
+
+# Nombres bonitos para la pantalla de vender (si falta uno, se usa el id)
+[nombres]
+"minecraft:diamond" = "Diamante"
+"minecraft:emerald" = "Esmeralda"
+"minecraft:gold_ingot" = "Lingote de oro"
+"minecraft:iron_ingot" = "Lingote de hierro"
+"minecraft:copper_ingot" = "Lingote de cobre"
+"minecraft:coal" = "Carbón"
+"minecraft:lapis_lazuli" = "Lapislázuli"
+"minecraft:redstone" = "Redstone"
+"minecraft:netherite_scrap" = "Fragmento de netherita"
+"minecraft:ender_pearl" = "Perla de ender"
+"minecraft:blaze_rod" = "Vara de blaze"
+"minecraft:gunpowder" = "Pólvora"
+"minecraft:slime_ball" = "Bola de slime"
+"minecraft:string" = "Hilo"
+"minecraft:leather" = "Cuero"
+"minecraft:bone" = "Hueso"

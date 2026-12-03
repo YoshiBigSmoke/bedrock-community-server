@@ -1,0 +1,102 @@
+{
+ "slug": "more-events-remastered",
+ "nombre": "More Events Remastered",
+ "autor": "Alien Edds y LightyIsReal",
+ "categoria": "eventos",
+ "lema": "El clima se pone loco: meteoritos, tornados, lluvia ácida y luna de sangre",
+ "resumen": "Agrega 5 eventos que pasan solos en el Overworld: luna de sangre, lluvia ácida, lluvia de meteoritos, tormenta eléctrica severa y tornado. Cada 30 minutos hay 50% de probabilidad de que empiece uno al azar, y dura 10 minutos. No dan premios: son puro reto, y varios rompen bloques de verdad.",
+ "empezar": [
+  "No tienes que hacer nada: los eventos empiezan solos. Te sale el nombre del evento en pantalla y se oye el rugido del Wither.",
+  "La primera vez que entras con el addon activo te dan un Guide Book (libro guía). Úsalo (clic derecho / mantener presionado en cel) y en 'Events' lees qué hace cada evento.",
+  "Si lo pierdes, craftéalo en la mesa: libro + bloque de magma, en cualquier acomodo.",
+  "Cuando salga el aviso, fíjate cuál es y sigue los tips: casi todos se sobreviven bajo techo, lejos de tu base o metiéndote al Nether."
+ ],
+ "items": [
+  {
+   "id": "ae_me:guide_book",
+   "nombre": "Guide Book (Libro guía)",
+   "que_hace": "Abre un menú con la lista de los 5 eventos y la descripción de cada uno. Si eres operador también deja cambiar la configuración (cada cuánto, probabilidad, duración, si rompen bloques, etc.).",
+   "como_conseguir": "Te lo dan una sola vez al entrar por primera vez con el addon activo (si tienes el inventario lleno, cae al piso). También se craftea.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": [],
+    "clave": {},
+    "ingredientes": [
+     {
+      "id": "minecraft:book",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:magma",
+      "cantidad": 1
+     }
+    ],
+    "resultado": {
+     "id": "ae_me:guide_book",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "nombre": "Luna de sangre (Blood Moon)",
+   "cuando": "Al azar: es 1 de los 5 eventos posibles (20% cada vez que sale evento). Puede empezar a CUALQUIER hora: si es de día, se hace medianoche de golpe.",
+   "que_pasa": "Se hace medianoche y la hora se queda congelada ahí los 10 minutos que dura: no te puedes saltar la noche durmiendo (sale 'You may not skip this night..'). Cae lluvia roja, hay neblina roja y te dan visión nocturna. Todos los monstruos pegan el DOBLE (a jugadores, mascotas, aldeanos, a quien sea). Como es de noche, siguen saliendo los mobs normales de la noche.",
+   "recompensa": "Ninguna: el addon no da premios."
+  },
+  {
+   "nombre": "Lluvia ácida (Acid Rain)",
+   "cuando": "Al azar: 1 de los 5 eventos (20% cada vez que sale evento). A cualquier hora.",
+   "que_pasa": "Neblina verde y lluvia ácida (el clima de verdad queda despejado). Si no tienes NADA arriba de tu cabeza (si ves el cielo) te quita vida sin parar, más o menos 1 corazón por segundo, y la armadura no sirve. Te salvas debajo de cualquier bloque (hojas, vidrio, lo que sea) o con la cabeza metida en el agua. Dura 10 minutos.",
+   "recompensa": "Ninguna."
+  },
+  {
+   "nombre": "Lluvia de meteoritos (Meteor Shower)",
+   "cuando": "Al azar: 1 de los 5 eventos (20% cada vez que sale evento). A cualquier hora.",
+   "que_pasa": "Cada 15 segundos caen 4 meteoritos alrededor de CADA jugador que esté en el Overworld, a hasta 45 bloques de él. Se ve cómo bajan girando con fuego y humo, y a los 4 segundos de tocar el suelo explotan como un creeper cargado (poder 6): rompen bloques y prenden fuego. Son 40 oleadas en 10 minutos, unos 160 meteoritos por jugador.",
+   "recompensa": "Ninguna: los meteoritos no sueltan nada (no confundir con la Meteor Shower del Orbital Arsenal, esa sí deja Meteorite Ore)."
+  },
+  {
+   "nombre": "Tormenta eléctrica severa (Severe Thunderstorm)",
+   "cuando": "Al azar: 1 de los 5 eventos (20% cada vez que sale evento). A cualquier hora.",
+   "que_pasa": "Se pone tormenta eléctrica con neblina azulada. Cada 10 segundos cae un rayo extra cerca de cada jugador (a hasta 45 bloques), y TODOS los rayos, también los normales de la tormenta, explotan con poder 6 (como creeper cargado): rompen bloques y prenden fuego. El clima no se puede cambiar hasta que termina.",
+   "recompensa": "Ninguna."
+  },
+  {
+   "nombre": "Tornado",
+   "cuando": "Al azar: 1 de los 5 eventos (20% cada vez que sale evento). A cualquier hora.",
+   "que_pasa": "Aparece un tornado a hasta 100 bloques de un jugador al azar y persigue al jugador más cercano (unos 4 bloques por segundo; el doble si está a más de 100 bloques). Jala a mobs y jugadores que estén a 40 bloques y a los que están a menos de 12 los avienta por los aires. Va arrancando los bloques de la superficie por donde pasa (tierra, piedra, troncos, plantas, hasta cofres con todo y lo de adentro) y los avienta; donde caen se vuelven a poner. Pone tormenta y mantiene cargados los chunks a su alrededor (128x128).",
+   "recompensa": "Ninguna."
+  }
+ ],
+ "mecanicas": [
+  "Reloj: cada 30 minutos de server prendido (sin evento activo) se tira un dado con 50% de que empiece un evento. Si sale, se escoge uno de los 5 con la misma probabilidad (20% cada uno). O sea, cada evento tiene ~10% por ventana de 30 min; en promedio hay un evento cada ~70 minutos.",
+  "Duran 10 minutos cada uno (configurable de 1 a 100). Nunca hay dos a la vez y mientras hay uno el reloj no avanza.",
+  "Solo pasan en el Overworld: en el Nether y el End no te pasa nada (la neblina y los efectos se quitan al cambiar de dimensión y vuelven al regresar).",
+  "Corren aunque no haya nadie conectado. Si el server se reinicia a la mitad, el evento sigue donde se quedó.",
+  "Los meteoritos y los rayos extra se generan alrededor de cada jugador, no en un lugar fijo: entre más jugadores en el Overworld, más destrucción.",
+  "Lluvia ácida: el daño es tipo ahogamiento, por eso la armadura no lo baja. Cuenta como 'techo' cualquier bloque sólido encima de tu altura.",
+  "Luna de sangre: el doble de daño aplica a cualquier golpe de un mob de la familia 'monster' (zombies, esqueletos, etc., y probablemente los invasores de Code Red).",
+  "Configuración (solo operadores): Guide Book > Events > Global (frecuencia 1-120 min, probabilidad 1-100%, prender/apagar todo) o Guide Book > Events > un evento > Settings (duración, prenderlo/apagarlo, 'Break Blocks' de meteoritos y tormenta, 'Pickup Blocks' / 'Pickup Entities' y velocidad del tornado, intervalo y cantidad de meteoritos, intervalo de rayos). Se guarda en el mundo.",
+  "Comando /ae_me:custom_event <evento> arranca un evento a mano (sin nombre, termina el que esté corriendo). Ids: blood_moon, acid_rain, meteor_shower, severe_thunderstorm, tornado. Es para operadores y pide cheats."
+ ],
+ "tips": [
+  "Lluvia ácida: métete bajo techo YA. Si estás en el campo, pon un bloque encima de tu cabeza o mete la cabeza al agua. No te quedes AFK afuera.",
+  "Luna de sangre: quédate en casa o sal en grupo; los monstruos pegan el doble. Aprovecha la visión nocturna para minar.",
+  "Meteoritos y tormenta severa caen cerca de TI, no de tu casa: si quieres salvar tu base, aléjate de ella mientras dura (vete a explorar lejos, a una cueva profunda o al Nether).",
+  "Tornado: persigue al jugador más cercano. Llévatelo lejos de las bases o métete al Nether 10 minutos y se queda sin a quién seguir.",
+  "El Nether es el refugio perfecto: allá no pasa ningún evento.",
+  "Ten cubetas de agua a la mano: meteoritos, rayos y la tormenta prenden fuego."
+ ],
+ "ojo": [
+  "Meteoritos y tormenta severa ROMPEN BLOQUES de verdad (explosiones poder 6 + fuego) alrededor de cada jugador, también dentro de sus bases. Con la config por defecto son ~160 meteoritos por jugador en 10 minutos y ~60 rayos explosivos por jugador. Recomendación para el admin: apagar 'Break Blocks' en los dos desde el Guide Book (con un op), o apagar esos eventos.",
+  "El tornado arranca bloques de la superficie y los avienta: no respeta casas ni el spawn. Lo hace por script (setType), así que la protección del hub en Endstone NO lo detiene. Se puede apagar 'Pickup Blocks'.",
+  "Spawn: el hub flota en y=175-290 sobre (0, 0). Si hay jugadores en el hub, los meteoritos y rayos caen sobre los techos del hub. Las explosiones de meteorito (son de entidad) sí las cancela el plugin; los rayos explotan con createExplosion de script (no es seguro que Endstone las vea) y prenden fuego, y el hub no tiene protección contra fuego. Si el jugador más cercano está en el hub, el tornado se sube encima y lo empieza a desmontar.",
+  "Si el tornado empieza sin nadie conectado, aparece a hasta 100 bloques de (0, 0), o sea junto al spawn, y cuando alguien entra (todos entran al hub) se va hacia allá.",
+  "La luna de sangre congela la hora en medianoche: ni dormir ni la mascota Cama de Item Pets se saltan esa noche. Las noches de boss y eventos en vivo podrían coincidir con ella.",
+  "El tornado jala y avienta jugadores: te puede matar de caída.",
+  "La lluvia ácida mata a quien se quede AFK al aire libre."
+ ],
+ "conteo": "5 eventos (luna de sangre, lluvia ácida, lluvia de meteoritos, tormenta eléctrica severa, tornado), 1 item (Guide Book), 1 receta, 2 entidades técnicas (ae_me:meteor, ae_me:falling_block), 0 bloques, 0 estructuras, 0 premios."
+}

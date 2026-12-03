@@ -1,0 +1,352 @@
+{
+ "slug": "simple-waystone",
+ "nombre": "Simple Waystone",
+ "autor": "Endermen76428 y Heartiorn",
+ "categoria": "viaje",
+ "lema": "Piedras de viaje: ponle nombre a un lugar y regresa cuando quieras",
+ "resumen": "Agrega waystones (piedras de viaje): pones una en tu casa, en tu mina o en una aldea, le pones nombre y desde cualquier otra waystone viajas ahí con un menú. También trae objetos para viajar desde donde estés (Piedra de distorsión, Pluma dorada, pergaminos) y plataformas de teletransporte que conectas de dos en dos. Viajes cortos (menos de 700 bloques) son gratis; los largos cuestan poquita XP.",
+ "empezar": [
+  "Junta 4 fragmentos de amatista, 4 perlas de ender y 1 tinte morado y craftea una Piedra de distorsión (amatista en las esquinas, perlas en los lados, tinte al centro).",
+  "Rodea esa Piedra de distorsión con 8 bloques iguales del material que quieras (piedra, troncos, lana, cuarzo... hay 256 estilos) y te sale una Waystone.",
+  "Colócala en el piso con espacio libre arriba (mide 2 bloques de alto). Te sale un formulario: escribe el nombre y elige si es Pública (todos la ven) o privada.",
+  "Haz lo mismo en otro lugar. Toca cualquiera de las dos y te sale la lista de destinos: toca el nombre y viajas.",
+  "Agáchate y toca TU waystone para abrir su menú: información, ajustes de la lista, borrar de la lista y favoritas."
+ ],
+ "items": [
+  {
+   "id": "ws:warpstone",
+   "nombre": "Piedra de distorsión",
+   "que_hace": "Es la base de todo: sirve para craftear waystones y el pedestal. Además, si la usas (clic derecho) te abre la lista de waystones y viajas desde donde estés. No se gasta, pero tiene 60 segundos de espera entre usos y cobra XP como una waystone normal.",
+   "como_conseguir": "Mesa de crafteo. También te la devuelve una waystone si la desarmas con un pincel.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "APA",
+     "PDP",
+     "APA"
+    ],
+    "clave": {
+     "A": "minecraft:amethyst_shard",
+     "P": "minecraft:ender_pearl",
+     "D": "minecraft:purple_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ws:warpstone",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ws:golden_feather",
+   "nombre": "Pluma dorada",
+   "que_hace": "Viaje de un solo uso a cualquier waystone de tu lista, desde donde estés. Se gasta al usarla. No tiene tiempo de espera, pero sí cobra la XP del viaje.",
+   "como_conseguir": "Mesa de crafteo (es barata: oro y una pluma).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "NI",
+     "FN"
+    ],
+    "clave": {
+     "N": "minecraft:gold_nugget",
+     "I": "minecraft:gold_ingot",
+     "F": "minecraft:feather"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ws:golden_feather",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ws:return_scroll",
+   "nombre": "Pergamino de retorno",
+   "que_hace": "Abre la lista de waystones desde donde estés y te lleva a la que elijas. Tiene 31 usos (cada viaje gasta 1) y cobra la XP normal. Se repara con papel en el yunque (cada papel le devuelve 8 usos). Pegarle a mobs con él no lo gasta.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " S ",
+     "GMG",
+     " S "
+    ],
+    "clave": {
+     "S": "minecraft:stick",
+     "G": "minecraft:gold_ingot",
+     "M": "minecraft:empty_map"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ws:return_scroll",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ws:bound_scroll",
+   "nombre": "Pergamino vinculado",
+   "que_hace": "Un pergamino amarrado a UNA waystone: lo usas y te lleva directo ahí, sin menú y SIN cobrar XP. Gasta 1 de sus 31 usos por viaje. Si esa waystone ya no existe, vuelve a ser Pergamino de retorno. Puedes re-vincularlo tocando otra waystone.",
+   "como_conseguir": "No se craftea: toca cualquier waystone con un Pergamino de retorno en la mano y se convierte en Pergamino vinculado a esa waystone (conserva sus usos).",
+   "receta": null
+  },
+  {
+   "id": "ws:teleport_shard_broken",
+   "nombre": "Fragmento de teletransporte roto",
+   "que_hace": "Conecta una Plataforma de teletransporte con otra, pero de UN solo viaje: después de usarse se rompe y la plataforma queda vacía.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "APA",
+     "PFP",
+     "APA"
+    ],
+    "clave": {
+     "A": "minecraft:amethyst_shard",
+     "P": "minecraft:ender_pearl",
+     "F": "minecraft:flint"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ws:teleport_shard_broken",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ws:teleport_shard",
+   "nombre": "Fragmento de teletransporte",
+   "que_hace": "La versión permanente: conecta plataformas para siempre. Hace falta uno para craftear cada Plataforma de teletransporte.",
+   "como_conseguir": "Mesa de crafteo, sin forma: 2 fragmentos rotos + 1 pedernal.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "ws:teleport_shard_broken",
+     "ws:teleport_shard_broken",
+     "minecraft:flint"
+    ],
+    "resultado": {
+     "id": "ws:teleport_shard",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "bloques": [
+  {
+   "id": "ws:waystone_<material>",
+   "nombre": "Waystone de <material> (256 estilos)",
+   "que_hace": "La piedra de viaje. Mide 2 bloques de alto, no la rompen las explosiones y tarda 2 segundos en romperse. Al ponerla le das nombre y eliges si es pública o privada. Tocarla abre la lista de destinos.",
+   "como_conseguir": "8 bloques del mismo material alrededor de 1 Piedra de distorsión. Hay 256 materiales: todas las piedras, pizarra, tobas, maderas y troncos, lanas, cristales, concreto, terracota, minerales en bloque, cosas del Nether y del End, y hasta mesas (yunque, faro, librero, cofre de ender...). También aparecen solas en el mundo (ver estructuras).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "SSS",
+     "SWS",
+     "SSS"
+    ],
+    "clave": {
+     "S": "el bloque del material (ej. minecraft:stone_bricks)",
+     "W": "ws:warpstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ws:waystone_<material>",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ws:waystone_stone",
+   "nombre": "Waystone de piedra",
+   "que_hace": "La más barata de hacer: piedra lisa normal.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "SSS",
+     "SWS",
+     "SSS"
+    ],
+    "clave": {
+     "S": "minecraft:stone",
+     "W": "ws:warpstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ws:waystone_stone",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ws:waystone_cobblestone",
+   "nombre": "Waystone de roca",
+   "que_hace": "Igual que todas, pero de roca (cobblestone). Ideal para la primera.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "SSS",
+     "SWS",
+     "SSS"
+    ],
+    "clave": {
+     "S": "minecraft:cobblestone",
+     "W": "ws:warpstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ws:waystone_cobblestone",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ws:waystone_oak_log",
+   "nombre": "Waystone de tronco de roble",
+   "que_hace": "Estilo madera, para casas y aldeas.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "SSS",
+     "SWS",
+     "SSS"
+    ],
+    "clave": {
+     "S": "minecraft:oak_log",
+     "W": "ws:warpstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ws:waystone_oak_log",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ws:waystone_quartz_block_side",
+   "nombre": "Waystone de bloque de cuarzo",
+   "que_hace": "Estilo blanco elegante, para bases bonitas.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "SSS",
+     "SWS",
+     "SSS"
+    ],
+    "clave": {
+     "S": "minecraft:quartz_block",
+     "W": "ws:warpstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ws:waystone_quartz_block_side",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ws:warpstone_pedestal",
+   "nombre": "Pedestal de piedra de distorsión",
+   "que_hace": "Una terminal de viaje para tu base: tócalo y te abre la lista de waystones, pero él NO aparece en las listas (nadie puede viajar hacia él). Sin tiempo de espera. Agachado + tocar = tu menú de ajustes.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " P ",
+     "PWP",
+     "OOO"
+    ],
+    "clave": {
+     "P": "minecraft:polished_andesite",
+     "W": "ws:warpstone",
+     "O": "minecraft:obsidian"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ws:warpstone_pedestal",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ws:teleporter_pad",
+   "nombre": "Plataforma de teletransporte",
+   "que_hace": "Teletransporte gratis entre dos puntos: te paras encima 3 segundos y te manda a la plataforma conectada. No cobra XP y funciona entre dimensiones. Al ponerla, en 1 segundo escupe un fragmento 'amarrado' a ella; ese fragmento lo metes en OTRA plataforma para que esa otra mande gente hacia aquí.",
+   "como_conseguir": "Mesa de crafteo. Al romperla te da una Plataforma vacía + el fragmento que tenía.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " S ",
+     "POP"
+    ],
+    "clave": {
+     "S": "ws:teleport_shard",
+     "P": "minecraft:polished_andesite",
+     "O": "minecraft:obsidian"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ws:teleporter_pad",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ws:teleporter_pad_empty",
+   "nombre": "Plataforma de teletransporte vacía",
+   "que_hace": "Plataforma sin fragmento. Tócala con un fragmento amarrado a otra plataforma y queda conectada hacia allá. Si le metes un fragmento nuevo (sin amarrar), lo amarra a esta misma y te lo regresa.",
+   "como_conseguir": "Rompiendo una Plataforma de teletransporte, o en la que queda después de que la tuya escupe su fragmento.",
+   "receta": null
+  }
+ ],
+ "estructuras": [
+  "Waystones naturales: salen solas en terreno NUEVO. En la superficie: normal (casi todos los biomas), desierto, taiga y en el fondo del océano profundo. En el Nether: normal, bosque carmesí y deltas de basalto. Aparecen seguido (más o menos una cada 250-400 bloques).",
+  "Las waystones naturales vienen APAGADAS y sin dueño: el primero que la toca le pone nombre y se queda como dueño. Si nadie la ha activado, también la puedes picar y llevártela (te da la waystone).",
+  "Casita con plataforma de teletransporte: en llanuras y bosques. Trae un cofre con papel, oro, perlas de ender, amatista y pedernal o tinte morado (justo lo de las recetas). Su plataforma te manda a un lugar al azar a 1,000-7,000 bloques (en el mundo normal, el Nether o el End)."
+ ],
+ "mecanicas": [
+  "Costo de viaje: depende de la distancia en el mapa (no cuenta la altura). Menos de 700 bloques = GRATIS; 700-1,399 = 1 nivel; 1,400-2,099 = 2 niveles; 2,100 o más = 3 niveles (es el máximo). Viajar a otra dimensión cuesta 3 niveles.",
+  "Ojo con la XP: necesitas TENER esos niveles para viajar, pero lo que te quita es menos de lo que parece: unos 7, 16 o 27 puntos de XP. Si eres nivel alto te cobra un poco más (x2 de nivel 16 a 30, x3 de 31 a 45...). En creativo es gratis.",
+  "Lista privada y pública: el primer botón de la lista cambia entre 'Privadas' y 'Públicas'. Las públicas las ve todo el server. Las privadas solo las ves tú... y cualquiera que la toque una vez: al tocar una waystone privada ajena la 'reclamas' y se agrega a tu lista.",
+  "En la lista el color del nombre dice la dimensión: verde = mundo normal, rojo = Nether, morado = End. Abajo dice la distancia en metros o 'Otra dimensión' y a la derecha el costo.",
+  "Mejoras de descuento (solo el dueño): toca tu waystone con un bloque en la mano. Bloque de hierro = pagas 70% (30% menos), bloque de diamante = pagas 50%, bloque de netherita = GRATIS. El bloque se gasta y se guarda adentro; si subes de mejora te regresa el anterior. Como redondea hacia abajo, con hierro los viajes de 1 nivel ya salen gratis.",
+  "El descuento cuenta si viajas DESDE o HACIA esa waystone (usa el mejor de los dos). Con los objetos (Piedra de distorsión, pluma, pergamino) solo cuenta el descuento de la waystone a la que vas.",
+  "Mejorar una waystone también la BLOQUEA: ya solo el dueño la puede romper. El candado también se prende/apaga a mano en Agacharte + tocar > Información.",
+  "Menú del dueño (agachado + tocar tu waystone): Información (ver descuento y quitarlo -te regresa el bloque-, cambiar la dirección de salida -norte/sur/este/oeste/automática- y el candado), Configuración (ordenar A-Z, públicas primero, orden de dimensiones, qué dimensiones mostrar), Eliminar (la quita de las listas pero el bloque se queda) y Favoritas (las que salen hasta arriba de la lista).",
+  "Pintar: el dueño toca su waystone con cualquier tinte y cambia el color de sus runas (16 colores, gasta 1 tinte).",
+  "Desarmar: el dueño la toca con un pincel y la convierte otra vez en Piedra de distorsión. OJO: los 8 bloques del material se pierden. Si solo la quieres mover, mejor rómpela con pico: te da la waystone completa.",
+  "Tiempos de espera: tocar una waystone no tiene espera. La Piedra de distorsión (objeto) tiene 60 segundos. La pluma y los pergaminos no tienen espera.",
+  "Plataformas: cada plataforma manda hacia UN destino (viaje de ida). Para ida y vuelta pon dos plataformas y mete el fragmento de cada una en la otra. Con fragmento roto solo sirve una vez.",
+  "Las plataformas teletransportan a CUALQUIER cosa que se pare 3 segundos encima: mobs, mascotas y aldeanos también.",
+  "Solo quien metió el fragmento puede sacarlo (agachado + tocar la plataforma). Romper la plataforma sí lo puede hacer cualquiera y suelta el fragmento.",
+  "Una waystone necesita espacio libre arriba (aire, agua o lava) para ponerse. Al llegar apareces a un lado de la waystone, según la dirección de salida que eligió el dueño."
+ ],
+ "tips": [
+  "Las primeras waystones salen baratas: con el borde del mundo en ±1000, casi todo el mapa queda a menos de 700 bloques del spawn o a 1-2 niveles.",
+  "Pon tu waystone como pública si es un lugar para todos (una aldea, un portal, la mina del grupo) y privada si es tu casa. Recuerda que una privada la puede reclamar quien la toque.",
+  "El Pergamino vinculado es lo mejor para 'ir a casa': viaja sin XP y sin menú. Tócalo en tu waystone de casa y guárdalo.",
+  "El Pedestal es perfecto para el cuarto de viajes de tu base: no sale en la lista de nadie, así que nadie aparece en tu casa por ahí.",
+  "Explora: las waystones naturales son gratis. Actívalas tú primero (quedas de dueño) o llévatelas picándolas.",
+  "Un bloque de hierro en tu waystone principal hace gratis todos los viajes cortos de 1 nivel; vale mucho la pena.",
+  "La casita con plataforma trae los materiales de las recetas en su cofre: si la encuentras, ya tienes para una Piedra de distorsión.",
+  "Antes de romper tu waystone mejorada, quita el descuento en Información para que te regrese el bloque (aunque al romperla también lo suelta)."
+ ],
+ "ojo": [
+  "Una waystone SIN candado la puede romper cualquiera. Ponle candado (Agachado + tocar > Información > candado) o mejórala con un bloque para que solo tú la rompas.",
+  "Cualquiera que toque una waystone apagada (recién puesta sin nombre, o una natural) se vuelve su dueño. Ponle nombre en cuanto la pongas.",
+  "La plataforma de la casita natural te manda a 1,000-7,000 bloques: casi seguro queda FUERA del borde del mundo, y el borde del server te puede regresar o no dejarte pasar. Además puede mandarte al Nether o al End. No la uses sin saber a dónde va.",
+  "Esa plataforma natural también genera terreno lejísimos (fuera del borde) para crear su pareja, aunque nadie vaya.",
+  "Las plataformas mandan mobs también: no pongas una conectada a tu casa en un lugar donde se paren zombies.",
+  "El tag 'admin' le da a quien lo tenga un botón de Administrador dentro del menú de la waystone (cambia costos y tiempos para TODO el server) y le deja romper waystones bloqueadas. El plugin bloquea el comando /ws:adminpanel a no-ops, pero NO ese botón: nunca le pongan el tag 'admin' a un jugador.",
+  "Desarmar con pincel destruye los 8 bloques del material (si era de diamante o netherita, se pierden)."
+ ],
+ "conteo": "6 objetos (Piedra de distorsión, Pluma dorada, 2 pergaminos, 2 fragmentos), 256 estilos de waystone + pedestal + plataforma (llena y vacía), 262 recetas de waystone (6 son para voltear la cara de algunos estilos), 7 tipos de waystone natural y 1 casita con plataforma."
+}

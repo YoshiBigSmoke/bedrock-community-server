@@ -1,0 +1,41 @@
+# taller.toml — las granjas que se ponen con scripts/granja-vps.sh.
+#
+# Solo Fernando hace granjas: él dice cuál y dónde, y el script la arma enfrente de él (el Taller de la brújula
+# se quitó el 3-nov). El plano de cada granja es packs/zenicraft_bp/structures/taller/<slug>.mcstructure: bajado
+# de internet, limpiado y PROBADO en el server local con scripts/taller.py (créditos en CREDITOS.txt; esa carpeta
+# no va en git por las licencias). Junto al plano va <slug>.json (scripts/taller.py resumenes): su tamaño y la
+# redstone a reponer. scripts/granja.py lee este archivo en el server (no viaja en ninguna wheel).
+#
+#   segundos          cuánto tarda la obra (se arma capa por capa)
+#   necesita_jugador  solo produce con alguien cerca (los gólems y los piglins aparecen alrededor de los jugadores)
+#
+# Una granja nueva: probarla en local (que el cofre suba sola en 1 h, que aguante un reinicio, sin regalos) y
+# hasta entonces agregarla aquí.
+
+[[granja]]
+slug = "kelp_a"
+nombre = "Granja de kelp"
+texto = "Combustible: el kelp se seca en hornos y un bloque de kelp seco funde 20 cosas. Trabaja sola (unas 550 por hora)."
+segundos = 60
+necesita_jugador = false
+
+[[granja]]
+slug = "cana_a"
+nombre = "Granja de caña"
+texto = "Papel para libros, mapas y cohetes, y azúcar. Trabaja sola, pero la caña crece lento."
+segundos = 40
+necesita_jugador = false
+
+[[granja]]
+slug = "hierro_b"
+nombre = "Granja de hierro"
+texto = "52 aldeanos hacen aparecer gólems que caen a la lava: hierro y amapolas a los cofres. Solo produce si hay alguien a menos de 80 bloques."
+segundos = 90
+necesita_jugador = true
+
+[[granja]]
+slug = "oro_a"
+nombre = "Granja de oro y XP"
+texto = "Portales que sueltan piglins zombificados. Tú los rematas abajo: pepitas, lingotes y bloques de oro, y mucha experiencia para encantar."
+segundos = 90
+necesita_jugador = true

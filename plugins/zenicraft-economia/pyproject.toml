@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+# Endstone exige que la distribución se llame "endstone-" + el nombre del entry point
+name = "endstone-zenicraft-economia"
+version = "0.4.3"
+description = "Economía de ProyectinesCraft: Pines, saldo, bono diario y marcador lateral"
+requires-python = ">=3.11"
+dependencies = []   # solo librería estándar (sqlite3 viene en Python)
+
+[project.entry-points."endstone"]
+zenicraft_economia = "endstone_zenicraft_economia:ZeniEconomia"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/endstone_zenicraft_economia"]
+
+# La config (config/economia.toml) viaja DENTRO de la wheel, igual que la del hub.
+[tool.hatch.build.targets.wheel.force-include]
+"../../config/economia.toml" = "endstone_zenicraft_economia/economia.toml"

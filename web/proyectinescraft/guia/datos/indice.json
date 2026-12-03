@@ -1,0 +1,315 @@
+{
+ "categorias": [
+  {
+   "id": "mineria",
+   "nombre": "Minería y herramientas",
+   "icono": "⛏️"
+  },
+  {
+   "id": "viaje",
+   "nombre": "Viaje y mochilas",
+   "icono": "🧭"
+  },
+  {
+   "id": "construccion",
+   "nombre": "Construcción",
+   "icono": "🧱"
+  },
+  {
+   "id": "cocina",
+   "nombre": "Cocina y mascotas",
+   "icono": "🍜"
+  },
+  {
+   "id": "rol",
+   "nombre": "Vida y rol",
+   "icono": "💬"
+  },
+  {
+   "id": "tecnologia",
+   "nombre": "Tecnología",
+   "icono": "⚙️"
+  },
+  {
+   "id": "exploracion",
+   "nombre": "Exploración",
+   "icono": "🗺️"
+  },
+  {
+   "id": "bosses",
+   "nombre": "Bosses y mazmorras",
+   "icono": "👑"
+  },
+  {
+   "id": "eventos",
+   "nombre": "La invasión y eventos",
+   "icono": "☄️"
+  }
+ ],
+ "addons": [
+  {
+   "slug": "capytator",
+   "nombre": "Capytator",
+   "icono": "capy:capytator",
+   "categoria": "mineria",
+   "lema": "Agáchate y rompe: árboles, vetas y cosechas completas de un golpe",
+   "autor": "BeraGG",
+   "semana": 1,
+   "estructuras": 0,
+   "addon": "Capytator"
+  },
+  {
+   "slug": "advanced-drills",
+   "nombre": "Advanced Drills",
+   "icono": "bny:c_drill",
+   "categoria": "mineria",
+   "lema": "Taladros que se comen la piedra en 3×3... si no se te sobrecalientan",
+   "autor": "BONY162",
+   "semana": 2,
+   "estructuras": 0,
+   "addon": "Advanced Drills"
+  },
+  {
+   "slug": "bony162backpacks",
+   "nombre": "BONY162's Backpacks",
+   "icono": "bn:backpack1_placer",
+   "categoria": "viaje",
+   "lema": "Un cofre en tu espalda: llévalo, colócalo y mejóralo con esmeraldas",
+   "autor": "BONY162",
+   "semana": 1,
+   "estructuras": 0,
+   "addon": "BONY162's Backpacks"
+  },
+  {
+   "slug": "open-blocks-elevators",
+   "nombre": "OpenBlocks Elevator",
+   "icono": "elevatorid:elevator_white",
+   "categoria": "viaje",
+   "lema": "Salta para subir, agáchate para bajar: elevadores de lana",
+   "autor": "Salas (port a Bedrock); mod original de VsnGarcia (OpenBlocks)",
+   "semana": 1,
+   "estructuras": 0,
+   "addon": "OpenBlocks Elevator"
+  },
+  {
+   "slug": "simple-waystone",
+   "nombre": "Simple Waystone",
+   "icono": "ws:warpstone",
+   "categoria": "viaje",
+   "lema": "Piedras de viaje: ponle nombre a un lugar y regresa cuando quieras",
+   "autor": "Endermen76428 y Heartiorn",
+   "semana": 1,
+   "estructuras": 0,
+   "addon": "Simple Waystone"
+  },
+  {
+   "slug": "architectual-blocks",
+   "nombre": "Architectual Blocks",
+   "icono": "archt:stone_capital",
+   "categoria": "construccion",
+   "lema": "Más de 500 variantes de piedra para construir en serio, todas en la cortadora",
+   "autor": "DungeonStudio (Francisco1893, axos_mc) y Squared Creations (Chewawiii)",
+   "semana": 1,
+   "estructuras": 0,
+   "addon": "Architectual Blocks"
+  },
+  {
+   "slug": "fabulous-furnished",
+   "nombre": "Fabulous Furniture",
+   "icono": "ff:chisel",
+   "categoria": "construccion",
+   "lema": "Amuebla tu casa: cocina que sí cocina, baño, sala, luces y más",
+   "autor": null,
+   "semana": 1,
+   "estructuras": 0,
+   "addon": "Fabulous Furniture"
+  },
+  {
+   "slug": "item-pets",
+   "nombre": "Item Pets",
+   "icono": "ip:chicken_pet",
+   "categoria": "cocina",
+   "lema": "Mascotas de bolsillo: ponlas en tu barra y te dan poderes",
+   "autor": "Alylica (inspirado en PurpliciousCow)",
+   "semana": 1,
+   "estructuras": 0,
+   "addon": "Item Pets"
+  },
+  {
+   "slug": "kaleidoscope-cookery-unofficial",
+   "nombre": "Kaleidoscope Cookery",
+   "icono": "kaleidoscope_cookery:guidebook",
+   "categoria": "cocina",
+   "lema": "Wok, olla, vaporera y más de 100 platillos con efectos",
+   "autor": "Kaleidoscope Official Production Team (mod original de Java); port a Bedrock por Loyallay",
+   "semana": 1,
+   "estructuras": 6,
+   "addon": "Kaleidoscope Cookery"
+  },
+  {
+   "slug": "meme-soundboard",
+   "nombre": "Meme Soundboard",
+   "icono": "flappyguy:meme_soundboard",
+   "categoria": "rol",
+   "lema": "Una botonera con 33 sonidos meme que oyen todos los que estén cerca",
+   "autor": "Flappyguy",
+   "semana": 1,
+   "estructuras": 0,
+   "addon": "Meme Soundboard"
+  },
+  {
+   "slug": "mobile-phones",
+   "nombre": "Mobile Phones",
+   "icono": "s38_mp:mobile_phone_black",
+   "categoria": "rol",
+   "lema": "Un celular en el juego: agrega amigos, manda mensajes y pásales items",
+   "autor": "Studio38",
+   "semana": 1,
+   "estructuras": 0,
+   "addon": "Mobile Phones"
+  },
+  {
+   "slug": "phoenixfamily",
+   "nombre": "Phoenix Family",
+   "icono": "pf:book_for_dummies",
+   "categoria": "rol",
+   "lema": "Aldeas de humanos: hazte su amigo, cásate y ten bebés",
+   "autor": "Dharkcraft",
+   "semana": 1,
+   "estructuras": 1,
+   "addon": "Phoenix Family Golden"
+  },
+  {
+   "slug": "real-vanilla-sit",
+   "nombre": "Real Vanilla Sit",
+   "icono": null,
+   "categoria": "rol",
+   "lema": "Siéntate en escaleras, losas y alfombras con la mano vacía",
+   "autor": "Papa Alsa (YouTube @alsahonggo)",
+   "semana": 1,
+   "estructuras": 0,
+   "addon": "Real Vanilla Sit"
+  },
+  {
+   "slug": "hartlogistics",
+   "nombre": "Hart Logistics",
+   "icono": "hartsorter:sorter",
+   "categoria": "tecnologia",
+   "lema": "Ordena tus cofres solo y manda items lejos sin cables",
+   "autor": "HartMods",
+   "semana": 1,
+   "estructuras": 0,
+   "addon": "HartLogistics"
+  },
+  {
+   "slug": "utilitycraft",
+   "nombre": "UtilityCraft",
+   "icono": "utilitycraft:wooden_hammer",
+   "categoria": "tecnologia",
+   "lema": "Máquinas, energía y fábricas: automatiza todo, del acero a la netherita",
+   "autor": "Dorios Studios",
+   "semana": 2,
+   "estructuras": 0,
+   "addon": "UtilityCraft"
+  },
+  {
+   "slug": "utilitycraft-digital-storage",
+   "nombre": "UtilityCraft: Digital Storage",
+   "icono": "utilitycraft:fluxite",
+   "categoria": "tecnologia",
+   "lema": "Todo tu almacén en una sola pantalla con buscador",
+   "autor": "Dorios Studios (Milo504 y SH.Pro; arte de JR.ice)",
+   "semana": 2,
+   "estructuras": 0,
+   "addon": "UtilityCraft: Digital Storage"
+  },
+  {
+   "slug": "trek-structures",
+   "nombre": "Trek Structures",
+   "icono": null,
+   "categoria": "exploracion",
+   "lema": "Más de 100 estructuras nuevas: aldeas, castillos, barcos e islas flotantes",
+   "autor": "hotsuop (port no oficial a Bedrock del datapack Trek de Java)",
+   "semana": 2,
+   "estructuras": 124,
+   "addon": "Trek Structures"
+  },
+  {
+   "slug": "underground-expansion",
+   "nombre": "Underground Expansion",
+   "icono": null,
+   "categoria": "exploracion",
+   "lema": "Aldeas escondidas en las cuevas, minas profundas y una fortaleza enana",
+   "autor": null,
+   "semana": 2,
+   "estructuras": 7,
+   "addon": "Underground Expansion"
+  },
+  {
+   "slug": "alylicas-dungeons-addon-2-2",
+   "nombre": "Alylica's Dungeons",
+   "icono": "dungeons:diamond_dust",
+   "categoria": "bosses",
+   "lema": "Jefes dormidos, cofres con llave y armas épicas de Minecraft Dungeons",
+   "autor": "Alylica",
+   "semana": 3,
+   "estructuras": 49,
+   "addon": "Alylica's Dungeons"
+  },
+  {
+   "slug": "bosses-of-mass-destruction-unofficial-port",
+   "nombre": "Bosses of Mass Destruction (BOMD)",
+   "icono": "bomd:soul_star",
+   "categoria": "bosses",
+   "lema": "Cuatro jefes legendarios, cada uno con su guarida y su ritual",
+   "autor": "Rossetti (port a Bedrock) y Barribob (mod original de Java)",
+   "semana": 3,
+   "estructuras": 4,
+   "addon": "Bosses of Mass Destruction"
+  },
+  {
+   "slug": "invasion-code-red-addon",
+   "nombre": "Invasion Code Red",
+   "icono": "zom:codered_coin",
+   "categoria": "eventos",
+   "lema": "Los asaltos de aldea ahora traen bosses. Y los zombis, refuerzos.",
+   "autor": null,
+   "semana": 4,
+   "estructuras": 0,
+   "addon": "Invasion Code Red"
+  },
+  {
+   "slug": "more-events-remastered",
+   "nombre": "More Events Remastered",
+   "icono": "ae_me:guide_book",
+   "categoria": "eventos",
+   "lema": "El clima se pone loco: meteoritos, tornados, lluvia ácida y luna de sangre",
+   "autor": "Alien Edds y LightyIsReal",
+   "semana": 4,
+   "estructuras": 0,
+   "addon": "More Events Remastered"
+  },
+  {
+   "slug": "orbital-arsenal",
+   "nombre": "Orbital Arsenal",
+   "icono": "oa:uplink_remote",
+   "categoria": "eventos",
+   "lema": "Un control remoto con 12 ataques desde el espacio, y defensas para tu base",
+   "autor": "tanto811796",
+   "semana": 4,
+   "estructuras": 0,
+   "addon": "Orbital Arsenal"
+  },
+  {
+   "slug": "orbital-railgun",
+   "nombre": "Orbital Railgun",
+   "icono": "leo:orbital_railgun",
+   "categoria": "eventos",
+   "lema": "Apuntas, disparas y desde el espacio baja un rayo que abre un cráter",
+   "autor": "ExterLeo",
+   "semana": 4,
+   "estructuras": 0,
+   "addon": "Orbital Railgun"
+  }
+ ]
+}

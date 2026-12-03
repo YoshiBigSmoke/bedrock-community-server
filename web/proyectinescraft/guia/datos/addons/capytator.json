@@ -1,0 +1,259 @@
+{
+ "slug": "capytator",
+ "nombre": "Capytator",
+ "autor": "BeraGG",
+ "categoria": "herramientas",
+ "lema": "Agáchate y rompe: árboles, vetas y cosechas completas de un golpe",
+ "resumen": "Le da superpoderes a tus herramientas normales: agachado talas el árbol entero, sacas hasta 8 bloques de una veta, cosechas todo el cultivo o llenas varios baldes de una vez. Además trae 7 martillos que minan en área sin agacharte. Todo se ajusta a tu gusto desde un item, el Capytator.",
+ "empezar": [
+  "Craftea el item Capytator: 1 palo en la mesa de crafteo (en este server no te lo regalan al entrar).",
+  "Tócalo (clic derecho, o mantener presionado en el cel) para ver tu menú de ajustes. Agachado + tocarlo = apaga o prende todo.",
+  "Pruébalo: agáchate con un hacha y rompe el tronco de HASTA ABAJO de un árbol. Se cae completo, las hojas desaparecen y, si traes retoños, se replanta solo.",
+  "Agáchate con un pico y rompe un mineral: salen hasta 8 bloques de la veta y en el chat te dice cuánto sacaste.",
+  "Cuando tengas material, craftea un martillo (5 del material + 2 palos, en forma de T) para minar 3×3×3 sin agacharte.",
+  "En el menú → Pico, prende la Fundición Automática: el hierro, oro y cobre salen ya en lingote."
+ ],
+ "items": [
+  {
+   "id": "capy:capytator",
+   "nombre": "Capytator",
+   "que_hace": "Es el control de todo el addon. Tócalo (clic derecho / mantener presionado en el cel) y se abre tu menú de ajustes: General, Hacha, Pico, Azada, Pala, Cualquier herramienta y Martillo. Agachado + tocarlo apaga TODAS tus funciones de golpe (y otra vez las prende como las tenías). No se gasta y se apila hasta 64.",
+   "como_conseguir": "1 palo en la mesa de crafteo. En este server no te lo regalan al entrar: hay que hacerlo.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:stick"
+    ],
+    "resultado": {
+     "id": "capy:capytator",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "capy:capytator_op",
+   "nombre": "Capytator Para Operadores",
+   "que_hace": "Versión para admins: cambia los límites de todo el server (cuántos troncos, vetas, etc.) y tiene el interruptor general que apaga Capytator para todos. A un jugador normal solo le dice \"No eres operador\".",
+   "como_conseguir": "Mesa: 8 pepitas de hierro alrededor de un palo. No lo hagas, no te sirve.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "NNN",
+     "NSN",
+     "NNN"
+    ],
+    "clave": {
+     "N": "minecraft:iron_nugget",
+     "S": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "capy:capytator_op",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "capy:wooden_hammer",
+   "nombre": "Martillo de Madera",
+   "que_hace": "Pico que rompe en área (por defecto un cubo de 3×3×3). Durabilidad 119, daño 4. Nivel madera: en el área se salta hierro, cobre, lapis y todo lo que pide mejor pico. También sirve de combustible.",
+   "como_conseguir": "Mesa: 5 tablones (de cualquier madera) + 2 palos.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAA",
+     "ABA",
+     " B "
+    ],
+    "clave": {
+     "A": "minecraft:planks",
+     "B": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "capy:wooden_hammer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "capy:stone_hammer",
+   "nombre": "Martillo de Piedra",
+   "que_hace": "Martillo de área. Durabilidad 263, daño 5. Nivel piedra: ya rompe hierro, cobre y lapis; se salta diamante, oro, redstone y esmeralda.",
+   "como_conseguir": "Mesa: 5 roca (cobblestone) + 2 palos. También sale con 5 pizarra profunda labrada (cobbled deepslate) o 5 piedra negra (blackstone).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAA",
+     "ABA",
+     " B "
+    ],
+    "clave": {
+     "A": "minecraft:cobblestone",
+     "B": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "capy:stone_hammer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "capy:copper_hammer",
+   "nombre": "Martillo de Cobre",
+   "que_hace": "Martillo de área. Durabilidad 401, daño 5. Mismo nivel que el de piedra (hierro sí, diamante no) pero dura más. Se repara con lingotes de cobre.",
+   "como_conseguir": "Mesa: 5 lingotes de cobre + 2 palos.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAA",
+     "ABA",
+     " B "
+    ],
+    "clave": {
+     "A": "minecraft:copper_ingot",
+     "B": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "capy:copper_hammer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "capy:golden_hammer",
+   "nombre": "Martillo de Oro",
+   "que_hace": "El más rápido para piedra, pero dura poquísimo (65) y es nivel madera (no rompe hierro ni nada mejor). Es el que mejores encantamientos agarra en la mesa.",
+   "como_conseguir": "Mesa: 5 lingotes de oro + 2 palos.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAA",
+     "ABA",
+     " B "
+    ],
+    "clave": {
+     "A": "minecraft:gold_ingot",
+     "B": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "capy:golden_hammer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "capy:iron_hammer",
+   "nombre": "Martillo de Hierro",
+   "que_hace": "Martillo de área. Durabilidad 501, daño 6. Nivel hierro: rompe diamante, oro, redstone y esmeralda; se salta obsidiana y escombros antiguos.",
+   "como_conseguir": "Mesa: 5 lingotes de hierro + 2 palos.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAA",
+     "ABA",
+     " B "
+    ],
+    "clave": {
+     "A": "minecraft:iron_ingot",
+     "B": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "capy:iron_hammer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "capy:diamond_hammer",
+   "nombre": "Martillo de Diamante",
+   "que_hace": "Martillo de área. Durabilidad 3123, daño 7. Nivel diamante: rompe todo, hasta obsidiana y escombros antiguos.",
+   "como_conseguir": "Mesa: 5 diamantes + 2 palos. También es el premio de la misión del server de la semana 1 (poner 10,000 bloques entre todos).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAA",
+     "ABA",
+     " B "
+    ],
+    "clave": {
+     "A": "minecraft:diamond",
+     "B": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "capy:diamond_hammer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "capy:netherite_hammer",
+   "nombre": "Martillo de Netherita",
+   "que_hace": "El mejor: durabilidad 4063, daño 8, rompe todo y no se quema en la lava.",
+   "como_conseguir": "Mesa de herrería: plantilla de mejora de netherita + Martillo de Diamante + lingote de netherita.",
+   "receta": {
+    "tipo": "herreria",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:netherite_upgrade_smithing_template",
+     "capy:diamond_hammer",
+     "minecraft:netherite_ingot"
+    ],
+    "resultado": {
+     "id": "capy:netherite_hammer",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "mecanicas": [
+  "Todo lo masivo se activa AGACHADO mientras rompes con la herramienta correcta. En el menú General puedes invertirlo (opción \"Activar al agacharse\"): entonces es masivo sin agacharte.",
+  "Hacha + tronco: tala el árbol completo (hasta 256 troncos del mismo tipo, en 48 bloques a la redonda). Si rompiste el tronco de abajo, lo replanta con retoños de tu inventario. Las hojas se borran al instante y lo que sueltan (retoños, manzanas, palos) se junta en un solo punto.",
+  "Hacha + hongo gigante: lo tumba completo. Hacha, tijeras o azada + hojas: rompe las hojas conectadas (hasta 512).",
+  "Pico (o martillo) + mineral: saca hasta 8 bloques de la veta (en este server; el addon trae 256), juntando la versión normal y la de pizarra profunda. Necesitas el pico correcto: diamante, oro, redstone y esmeralda piden hierro o mejor.",
+  "Pico + granito, andesita, diorita, toba, calcita, piedra negra, magma, obsidiana o piedra luminosa: rompe hasta 32 bloques conectados del mismo tipo. La piedra normal NO. Pico + hielo: hasta 32 (sin Toque de seda el hielo no suelta nada).",
+  "Pala + arena, grava, arcilla, arena/tierra de almas o concreto en polvo: hasta 32 conectados. Pala + nieve: hasta 32 y suelta bolas de nieve.",
+  "Azada + cultivo maduro (trigo, zanahoria, papa, betabel, verruga del Nether, cacao, bayas): cosecha hasta 128 alrededor y replanta con semillas de tu inventario. Sandías y calabazas también con hacha. Azada + pacas de heno o musgo: hasta 32.",
+  "Con cualquier cosa (hasta la mano) + caña de azúcar o bambú: cosecha todas las columnas cercanas y deja la base para que vuelvan a crecer.",
+  "Espada o tijeras + telaraña: rompe hasta 32 (la espada suelta hilo, las tijeras sueltan la telaraña).",
+  "Balde vacío + agachado tocando agua, lava o nieve en polvo: llena un balde por cada fuente conectada (hasta 16 bloques a la redonda), tantos como baldes vacíos traigas. Los baldes llenos caen al suelo.",
+  "Martillos SIN agacharte: rompen en área. Agachado: rompen solo un bloque (pero si es mineral o granito y eso, aplica la veta). Modos (menú → Martillo): Cubo 3×3×3 (el de fábrica), Plano 3×3×1, Amplio 5×5×1, Taladro 1×1×5, Túnel 1×2×5, Escaleras (el bloque + 2 hacia arriba o abajo según a dónde mires) y Escaleras amplio. Al cambiar al martillo, abajo te dice el modo actual.",
+  "En el área del martillo se saltan los bloques que piden mejor material (madera/oro: nada de hierro, cobre ni lapis; piedra/cobre: nada de diamante, oro, redstone ni esmeralda; hierro: nada de obsidiana ni escombros antiguos).",
+  "Durabilidad: cada bloque extra gasta 1 de vida (Irrompibilidad ayuda). Un cubo del martillo son hasta 27. Con herramientas normales la operación termina aunque se acabe la vida y la herramienta se queda en 1 (no se rompe); el martillo SÍ se rompe al final si se acabó.",
+  "Fundición automática (apagada de fábrica, se prende en menú → Pico): hierro, oro, cobre y escombros antiguos salen ya fundidos (lingotes y chatarra de netherita) y te da la experiencia. Funciona con pico o martillo, también minando normal. Fortuna sí cuenta.",
+  "Auto-fundición de pala (apagada de fábrica, menú → Pala): la arena sale como vidrio y la arcilla como ladrillos.",
+  "Para cancelar una operación a la mitad: cambia de slot en la barra (se puede cambiar a \"soltar agacharse\" en General).",
+  "Destino de lo que se suelta (menú General): se junta donde empezaste (de fábrica), te sigue a ti, o se queda donde cae.",
+  "Cambio inteligente de herramienta (apagado de fábrica): al apuntar a un bloque te pone en la mano la mejor herramienta que traigas, y si se te rompe una te pasa otra igual.",
+  "Los ajustes son tuyos (cada quien los suyos). Si una opción sale gris es que el admin la apagó para todo el server.",
+  "También existe el comando /capy:menu que abre tu menú, por si perdiste el item."
+ ],
+ "tips": [
+  "Rompe siempre el tronco de abajo y trae retoños: el bosque se replanta solo.",
+  "Si construyes con troncos, entra al menú → Hacha y prende \"Solo árboles naturales\": así no te tumba la casa.",
+  "Para minar túneles rápido usa el modo Túnel (1×2×5); para aplanar paredes, el modo Plano gasta mucho menos martillo que el Cubo.",
+  "Si quieres que el martillo no te rompa tierra, madera ni minerales, prende \"Saltar bloques no piedra\" en el menú del martillo.",
+  "El martillo se encanta como hacha: Fortuna, Toque de seda, Eficiencia, Irrompibilidad y Reparación le sirven.",
+  "Un pico con Fortuna + agachado en una veta = Fortuna en cada uno de esos 8 bloques.",
+  "Lleva varios baldes vacíos para secar un charco o juntar lava de una sola vez.",
+  "Raro pero cierto: si apagas el \"Limpiador de nieve\" también se apaga lo de llenar varios baldes (está ligado en el código).",
+  "Golpear a un mob con el martillo mientras vas cayendo hace un efecto de \"smash\" con sonido (solo se ve bonito, no pega más)."
+ ],
+ "ojo": [
+  "El martillo rompe TODO lo que haya en el área, no solo piedra: tierra, madera, vidrio, muebles y hasta cofres (sueltan sus cosas). Cuidado en tu base y nunca lo uses en bases ajenas.",
+  "Agachado + hacha sobre una pared de troncos la tumba completa (hasta 256 troncos del mismo tipo) si no prendiste \"Solo árboles naturales\".",
+  "Agachado con pico sobre granito, andesita, diorita, toba, calcita o piedra negra rompe hasta 32 conectados; con pala sobre concreto en polvo, igual. Ojo si construyes con esos bloques.",
+  "Misiones de \"rompe X bloques\": un árbol o una veta completa cuenta como 1 (solo el bloque que golpeaste).",
+  "Si el server se pone pesado puede salir \"Operación masiva interrumpida — presupuesto de script agotado\": el server cortó la operación, nada más.",
+  "No craftees el Capytator Para Operadores: solo funciona a admins y te gasta 8 pepitas."
+ ],
+ "conteo": "1 item de ajustes, 7 martillos (+1 item solo para admins) y 15 acciones masivas (tala, vetas, cosecha, baldes...) más fundición automática y replantado."
+}

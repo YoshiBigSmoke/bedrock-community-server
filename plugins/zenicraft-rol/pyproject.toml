@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+# Endstone exige que la distribución se llame "endstone-" + el nombre del entry point
+name = "endstone-zenicraft-rol"
+version = "0.2.0"
+description = "Rol en ProyectinesCraft: rocola con canciones propias y bodas entre jugadores"
+requires-python = ">=3.11"
+dependencies = []   # solo librería estándar
+
+[project.entry-points."endstone"]
+zenicraft_rol = "endstone_zenicraft_rol:ZeniRol"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/endstone_zenicraft_rol"]
+
+# El catálogo de canciones (config/rocola.toml) viaja DENTRO de la wheel, igual que la temporada.
+[tool.hatch.build.targets.wheel.force-include]
+"../../config/rocola.toml" = "endstone_zenicraft_rol/rocola.toml"

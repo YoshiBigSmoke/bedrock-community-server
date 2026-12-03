@@ -1,0 +1,248 @@
+{
+ "recetas": [
+  {
+   "id": "zenicraft:lucky_block",
+   "nombre": "Lucky Block",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "OOO",
+     "ODO",
+     "OOO"
+    ],
+    "clave": {
+     "O": "minecraft:gold_ingot",
+     "D": "minecraft:dropper"
+    },
+    "resultado": {
+     "id": "zenicraft:lucky_block",
+     "cantidad": 1
+    }
+   },
+   "tienda": [
+    {
+     "nombre": "Lucky Block",
+     "precio": 150
+    },
+    {
+     "nombre": "Lucky Block ×5",
+     "precio": 700
+    }
+   ]
+  }
+ ],
+ "lucky": {
+  "suertes": [
+   {
+    "id": "diamantes",
+    "texto": "¡Diamantes!",
+    "peso": 5,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "hierro",
+    "texto": "¡Hierro pa' la armadura!",
+    "peso": 7,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "oro_esmeraldas",
+    "texto": "¡Oro y esmeraldas!",
+    "peso": 5,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "pico_encantado",
+    "texto": "¡Pico de diamante encantado!",
+    "peso": 2,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "espada_encantada",
+    "texto": "¡Espada de diamante encantada!",
+    "peso": 2,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "armadura_hierro",
+    "texto": "¡Armadura de hierro completa!",
+    "peso": 3,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "manzanas_doradas",
+    "texto": "¡Manzanas doradas!",
+    "peso": 4,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "manzana_encantada",
+    "texto": "¡MANZANA ENCANTADA!",
+    "peso": 1,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "totem",
+    "texto": "¡Tótem de la inmortalidad!",
+    "peso": 1,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "pines",
+    "texto": "+40 a 200 Pines",
+    "peso": 6,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "experiencia",
+    "texto": "¡Botellas de experiencia!",
+    "peso": 4,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "dos_lucky",
+    "texto": "¡Dos lucky blocks más!",
+    "peso": 3,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "taquiza",
+    "texto": "¡Taquiza!",
+    "peso": 5,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "caballo",
+    "texto": "¡Un caballo con silla!",
+    "peso": 2,
+    "desde": 0,
+    "tipo": "buenas"
+   },
+   {
+    "id": "martillo",
+    "texto": "¡Martillo de diamante 3x3!",
+    "peso": 1,
+    "desde": 1,
+    "tipo": "buenas"
+   },
+   {
+    "id": "arco_ancestral",
+    "texto": "¡Arco ancestral!",
+    "peso": 1,
+    "desde": 3,
+    "tipo": "buenas"
+   },
+   {
+    "id": "tnt",
+    "texto": "¡CORRE!",
+    "peso": 6,
+    "desde": 0,
+    "tipo": "malas"
+   },
+   {
+    "id": "creeper",
+    "texto": "¿Qué pasó, carnal?",
+    "peso": 3,
+    "desde": 0,
+    "tipo": "malas"
+   },
+   {
+    "id": "sat",
+    "texto": "¡Vienen los del SAT por ti!",
+    "peso": 6,
+    "desde": 0,
+    "tipo": "malas"
+   },
+   {
+    "id": "aranas",
+    "texto": "¡Arañas!",
+    "peso": 4,
+    "desde": 0,
+    "tipo": "malas"
+   },
+   {
+    "id": "cucarachas",
+    "texto": "¡Cucarachas!",
+    "peso": 3,
+    "desde": 0,
+    "tipo": "malas"
+   },
+   {
+    "id": "mlg",
+    "texto": "¡MLG! Usa la cubeta",
+    "peso": 4,
+    "desde": 0,
+    "tipo": "malas"
+   },
+   {
+    "id": "levitacion",
+    "texto": "¡Pa' arriba!",
+    "peso": 3,
+    "desde": 0,
+    "tipo": "malas"
+   },
+   {
+    "id": "cruda",
+    "texto": "Amaneciste crudo",
+    "peso": 2,
+    "desde": 0,
+    "tipo": "malas"
+   },
+   {
+    "id": "pollos",
+    "texto": "¡Lluvia de pollos!",
+    "peso": 4,
+    "desde": 0,
+    "tipo": "chistosas"
+   },
+   {
+    "id": "oveja_arcoiris",
+    "texto": "¡Una oveja arcoíris!",
+    "peso": 3,
+    "desde": 0,
+    "tipo": "chistosas"
+   },
+   {
+    "id": "se_escapo",
+    "texto": "¡El lucky block se escapó!",
+    "peso": 4,
+    "desde": 0,
+    "tipo": "chistosas"
+   },
+   {
+    "id": "nada",
+    "texto": "...nada. Ni modo.",
+    "peso": 4,
+    "desde": 0,
+    "tipo": "chistosas"
+   },
+   {
+    "id": "vendedor",
+    "texto": "¡Llegó el vendedor ambulante!",
+    "peso": 2,
+    "desde": 0,
+    "tipo": "chistosas"
+   },
+   {
+    "id": "conejos",
+    "texto": "¡Conejitos!",
+    "peso": 2,
+    "desde": 0,
+    "tipo": "chistosas"
+   }
+  ]
+ }
+}

@@ -1,0 +1,461 @@
+{
+ "_nota": "Lo básico de la guía web. Se edita a mano. Tipos de bloque: p, lista, pasos, tabla, ojo, y estos que se llenan solos con datos/temporada.json: brujula (los botones salen del código del menú), tienda, minijuegos, items_server, misiones, semanas, muerte, eventos, lucky (config/lucky.toml) y rol.",
+ "secciones": [
+  {
+   "id": "entrar",
+   "icono": "📲",
+   "titulo": "Cómo entrar al server",
+   "corto": "Desde el cel, la PC, Xbox, PlayStation o Switch.",
+   "bloques": [
+    {
+     "tipo": "entrar"
+    }
+   ]
+  },
+  {
+   "id": "como-funciona",
+   "icono": "🧭",
+   "titulo": "Cómo funciona el server",
+   "corto": "El spawn, la brújula, el pozo y tus dos inventarios.",
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      "Al entrar siempre llegas al **spawn**: una isla japonesa flotando en el cielo. Ahí nada se rompe y nadie puede pegarte.",
+      "En el spawn solo traes dos cosas: la **brújula** (tócala para viajar a todos lados) y el **libro de la guía**.",
+      "Para jugar de verdad, **salta al pozo** de la pagoda (o en la brújula: Survival). La primera vez caes en un lugar al azar, a entre 200 y 800 bloques del centro, **sin nada más que tu celular** (de un color al azar; desde la semana 1). Lo que otros servers regalan al entrar (el item de Capytator, los libros de las mochilas y de la cocina) aquí se fabrica.",
+      "**Toca una cama** una vez: esa es tu casa. Desde entonces el pozo te deja en tu cama (o donde te quedaste la última vez).",
+      "Para regresar al spawn desde el survival escribe **/spawn** en el chat."
+     ]
+    },
+    {
+     "tipo": "p",
+     "texto": "Tienes **dos inventarios**: el del spawn (brújula y guía) y el del survival (el de verdad). Lo que juntes en el survival se queda allá y se guarda solo cuando vuelves al spawn. No se pierde nada."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "En la brújula hay",
+     "items": [
+      "**Survival**: a tu cama o donde te quedaste",
+      "**Tienda**: comprar y vender con Pines",
+      "**Misiones**: las del día y la del server",
+      "**Noche de boss**: te lleva a la arena cuando hay pelea",
+      "**Bodas**: casarte con alguien del server o ir con tu pareja",
+      "**Buzón de ideas**: lo que se te ocurra para el server, lo leemos todo",
+      "**Guía**: la versión corta de esta página"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brujula",
+   "icono": "🧭",
+   "titulo": "La brújula (el menú)",
+   "corto": "Todo lo que puedes hacer, en un solo menú.",
+   "bloques": [
+    {
+     "tipo": "p",
+     "texto": "En el spawn traes una **brújula**. Tócala (en el cel: mantén presionado) y sale este menú. **Toca un botón** para ver qué hace cada uno:"
+    },
+    {
+     "tipo": "brujula",
+     "explica": {
+      "Survival": "Te lleva a tu mundo de verdad: a tu cama (si tocaste una) o a donde te quedaste. Es lo mismo que saltar al pozo de la pagoda.",
+      "Tienda": "Compras cosas con Pines (antorchas, comida, diamantes, lucky blocks, muebles...) y le vendes a la tienda lo que te sobre (diamantes, hierro, perlas...).",
+      "Misiones": "Ves tus 3 misiones del día y la del server (entre todos), cuánto llevas y lo que pagan.",
+      "Noche de boss": "Cuando hay noche de boss (miércoles y sábado desde la semana 3), te lleva a la arena a pelear entre todos.",
+      "Bodas": "Le propones matrimonio a alguien conectado, o si ya estás casado, viajas con tu pareja.",
+      "Minijuegos": "Parkour, Sumo, TNT Run y Lucky Block Wars. Tu inventario del survival queda guardado mientras juegas.",
+      "Buzón de ideas": "Escribe lo que quieras que le agreguemos al server. Lo leemos todo.",
+      "Guía": "La versión corta de esta guía, dentro del juego."
+     },
+     "ir": {
+      "Tienda": "#b-pines",
+      "Misiones": "#b-misiones",
+      "Noche de boss": "#b-eventos",
+      "Bodas": "#b-rol",
+      "Minijuegos": "#b-minijuegos",
+      "Survival": "#b-como-funciona"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pines",
+   "icono": "🪙",
+   "titulo": "Pines y la tienda",
+   "corto": "La moneda del server: cómo se gana y en qué se gasta.",
+   "bloques": [
+    {
+     "tipo": "p",
+     "texto": "Los **Pines** son la moneda de ProyectinesCraft. Se ganan jugando: el bono de cada día, las misiones, las noches de boss, los concursos y vendiendo cosas en la tienda."
+    },
+    {
+     "tipo": "tienda"
+    }
+   ]
+  },
+  {
+   "id": "minijuegos",
+   "icono": "🎮",
+   "titulo": "Minijuegos",
+   "corto": "Parkour, Sumo, TNT Run y Lucky Block Wars.",
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      "Brújula → **Minijuegos** → escoge un juego.",
+      "**Parkour** es de uno: entras directo y compites contra los tiempos de los demás.",
+      "Los de 2 o más: te **anotas en la fila**. Cuando hay suficientes, empieza la cuenta regresiva y viajan todos a la arena.",
+      "¿Estás solo? **Jugar solo (práctica)**: sin premios. En el Sumo tu rival es un husk.",
+      "Para salirte de un juego: toca el **tinte rojo**."
+     ]
+    },
+    {
+     "tipo": "minijuegos"
+    },
+    {
+     "tipo": "p",
+     "texto": "Mientras juegas, tu inventario del survival queda guardado y **nadie muere de verdad**: el golpe que te mataría te saca del juego y regresas a la plaza. En **Récords** (en el mismo menú) ves los mejores tiempos y quién ha ganado más."
+    }
+   ]
+  },
+  {
+   "id": "items-server",
+   "icono": "🎒",
+   "titulo": "Items del server",
+   "corto": "Lo que solo existe en ProyectinesCraft.",
+   "bloques": [
+    {
+     "tipo": "p",
+     "texto": "Además de lo de Minecraft y de los addons, el server tiene **cosas propias**:"
+    },
+    {
+     "tipo": "items_server",
+     "items": [
+      {
+       "id": "zenicraft:lucky_block",
+       "texto": "Rómpelo y te toca algo al azar: bueno, malo o puro desmadre. Las malas nunca rompen construcciones. Mira «Lucky Blocks» para ver todo lo que puede salir."
+      },
+      {
+       "id": "zenicraft:llavero_camas",
+       "texto": "Tócalo y viaja a cualquiera de tus camas (el server recuerda las últimas {maximo}) o **con un amigo**: escoges a alguien que ande en el survival y le pregunta si te deja llegar; si dice que sí, llegas a donde está, aunque sea en el Nether. No se gasta y cada viaje es gratis, pero hay que esperar {espera} entre viaje y viaje, y no sirve si te pegaron hace menos de {sin_dano} segundos (para no huir de las peleas)."
+      },
+      {
+       "id": "zenicraft:regreso",
+       "texto": "Te llega al reaparecer después de morir. Tócala y te lleva a donde quedaron tus cosas (cuesta {precio_regreso} Pines). Una vez por muerte; no se puede tirar ni guardar."
+      },
+      {
+       "id": "minecraft:compass",
+       "nombre": "La brújula del spawn",
+       "texto": "Abre el menú del server (mira «La brújula»). Solo existe en el spawn."
+      },
+      {
+       "id": "minecraft:book",
+       "nombre": "La guía del spawn",
+       "texto": "Esta guía en corto, dentro del juego. Solo existe en el spawn."
+      },
+      {
+       "id": "s38_mp:mobile_phone_red",
+       "nombre": "Tu celular",
+       "texto": "Te llega uno de un color al azar la primera vez que entras al survival (desde la semana 1). Mira «Mobile Phones» en la guía."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lucky",
+   "icono": "🎁",
+   "titulo": "Lucky Blocks",
+   "corto": "Rómpelo y a ver qué te toca.",
+   "bloques": [
+    {
+     "tipo": "p",
+     "texto": "Un bloque dorado que brilla. Al romperlo te toca algo **al azar**: puede ser buenísimo, puede doler o puede ser puro desmadre."
+    },
+    {
+     "tipo": "ojo",
+     "texto": "Las malas pueden dañarte (y hasta matarte), pero **nunca rompen construcciones**: la TNT y los creepers de un lucky block explotan de mentira."
+    },
+    {
+     "tipo": "lucky"
+    }
+   ]
+  },
+  {
+   "id": "misiones",
+   "icono": "📜",
+   "titulo": "Misiones",
+   "corto": "Tres diarias para ti y una por semana entre todos.",
+   "bloques": [
+    {
+     "tipo": "p",
+     "texto": "Cada día (a las 5:00) te tocan **3 misiones al azar**: una casual, una de minero y una de constructor. Todas son opcionales y pagan Pines. Además hay **una misión del server por semana**: la hacemos entre todos y el premio es para cada quien que aportó algo."
+    },
+    {
+     "tipo": "misiones"
+    },
+    {
+     "tipo": "ojo",
+     "texto": "Con Capytator, un árbol o una veta completa cuentan como 1 bloque roto. Y lo que rompe un taladro de Advanced Drills no cuenta."
+    }
+   ]
+  },
+  {
+   "id": "morir",
+   "icono": "💀",
+   "titulo": "Si mueres",
+   "corto": "Una estrella te lleva de vuelta a tus cosas.",
+   "bloques": [
+    {
+     "tipo": "muerte"
+    },
+    {
+     "tipo": "p",
+     "texto": "Si traes una **mochila** de BONY puesta al morir, se queda donde moriste con todas tus cosas adentro (y si tiene la mejora Tumba, mejor)."
+    }
+   ]
+  },
+  {
+   "id": "borde",
+   "icono": "⬜",
+   "titulo": "El borde del mundo",
+   "corto": "Un cuadrado alrededor del spawn que crece cada semana.",
+   "bloques": [
+    {
+     "tipo": "p",
+     "texto": "El mundo es un cuadrado con el spawn en medio (X=0, Z=0), para que todos andemos más o menos cerca. Crece con las semanas, y lo nuevo trae terreno virgen: ahí aparecen las estructuras de los addons que se van abriendo."
+    },
+    {
+     "tipo": "semanas"
+    },
+    {
+     "tipo": "p",
+     "texto": "En el Nether cada bloque vale 8: por eso su borde es más chico. Un portal hecho muy lejos en el Nether no te deja salir (caerías afuera del borde). El End no tiene borde."
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "icono": "👑",
+   "titulo": "Noches de boss e invasión",
+   "corto": "Eventos en vivo dos veces por semana.",
+   "bloques": [
+    {
+     "tipo": "eventos"
+    },
+    {
+     "tipo": "p",
+     "texto": "Antes de empezar te avisa el chat. En la brújula aparece **Noche de boss**: te lleva a la arena (abajo del spawn). Se reparte premio a todos los que le pegaron y un extra a quien hizo más daño."
+    }
+   ]
+  },
+  {
+   "id": "rol",
+   "icono": "💍",
+   "titulo": "Rol: bodas y rocola",
+   "corto": "Cásate con alguien del server y pon música para los de cerca.",
+   "bloques": [
+    {
+     "tipo": "rol"
+    }
+   ]
+  },
+  {
+   "id": "mineria",
+   "icono": "⛏️",
+   "titulo": "Minería: a qué altura buscar",
+   "corto": "La Y donde sale más de cada mineral.",
+   "bloques": [
+    {
+     "tipo": "p",
+     "texto": "Tu altura es la **Y** de las coordenadas (actívalas en Ajustes → Juego → Mostrar coordenadas). Cada mineral tiene una altura donde sale más:"
+    },
+    {
+     "tipo": "tabla",
+     "columnas": [
+      "Mineral",
+      "Dónde",
+      "Mejor altura"
+     ],
+     "filas": [
+      [
+       "💎 Diamante",
+       "Y -64 a 16; mientras más abajo, más",
+       "Y -58"
+      ],
+      [
+       "🔴 Redstone",
+       "Y -64 a 15",
+       "Y -58"
+      ],
+      [
+       "🟡 Oro",
+       "Y -64 a 32 (en las mesetas/badlands, también arriba)",
+       "Y -16"
+      ],
+      [
+       "🔵 Lapislázuli",
+       "Y -64 a 64",
+       "Y 0"
+      ],
+      [
+       "⚪ Hierro",
+       "casi todo el mundo",
+       "Y 16 (y Y 232 en montañas)"
+      ],
+      [
+       "🟠 Cobre",
+       "Y -16 a 112 (más en cuevas de goteo)",
+       "Y 48"
+      ],
+      [
+       "⚫ Carbón",
+       "Y 0 a 320",
+       "Y 96"
+      ],
+      [
+       "💚 Esmeralda",
+       "solo en montañas",
+       "Y 232"
+      ],
+      [
+       "🟫 Escombros ancestrales (Nether)",
+       "Y 8 a 119",
+       "Y 15"
+      ]
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Trucos",
+     "items": [
+      "Para diamantes: baja a **Y -58** y haz túneles largos en línea recta, dejando 2 bloques entre túnel y túnel.",
+      "Con **Capytator**, agáchate al romper un mineral y sale la veta completa.",
+      "**Fortuna III** en el pico multiplica diamantes, carbón, redstone, lapislázuli y esmeraldas. Toque de seda te da el bloque de mineral tal cual.",
+      "En el Nether, los escombros ancestrales aguantan la lava: con camas o TNT se encuentran rápido (¡aléjate!). 4 fragmentos + 4 oro = 1 lingote de netherita."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aldeanos",
+   "icono": "🧑‍🌾",
+   "titulo": "Aldeanos: trabajos y trueques",
+   "corto": "Qué bloque le da cada trabajo a un aldeano.",
+   "bloques": [
+    {
+     "tipo": "p",
+     "texto": "Un aldeano sin trabajo agarra el oficio del **bloque de trabajo** que tenga cerca. Pon el bloque junto a él y espera unos segundos:"
+    },
+    {
+     "tipo": "tabla",
+     "columnas": [
+      "Bloque",
+      "Aldeano",
+      "Para qué sirve"
+     ],
+     "filas": [
+      [
+       "Atril",
+       "Bibliotecario",
+       "Libros encantados (Reparación, Fortuna...)"
+      ],
+      [
+       "Mesa de herrería",
+       "Ferretero",
+       "Picos, hachas y palas encantados"
+      ],
+      [
+       "Afiladora",
+       "Herrero de armas",
+       "Espadas y hachas encantadas"
+      ],
+      [
+       "Alto horno",
+       "Armero",
+       "Armaduras de hierro y diamante"
+      ],
+      [
+       "Compostador",
+       "Granjero",
+       "Compra cultivos: esmeraldas fáciles"
+      ],
+      [
+       "Mesa de cartografía",
+       "Cartógrafo",
+       "Mapas de exploración y estandartes"
+      ],
+      [
+       "Soporte para pociones",
+       "Clérigo",
+       "Perlas de ender, redstone, lapislázuli"
+      ],
+      [
+       "Ahumador",
+       "Carnicero",
+       "Comida cocinada"
+      ],
+      [
+       "Barril",
+       "Pescador",
+       "Cañas encantadas, pescado"
+      ],
+      [
+       "Mesa de arquería",
+       "Flechero",
+       "Arcos, ballestas y flechas especiales"
+      ],
+      [
+       "Caldero",
+       "Curtidor",
+       "Armadura de cuero, sillas de montar"
+      ],
+      [
+       "Cortapiedras",
+       "Albañil",
+       "Bloques decorativos, terracota"
+      ],
+      [
+       "Telar",
+       "Pastor",
+       "Lana de colores, camas, cuadros"
+      ]
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Trucos",
+     "items": [
+      "Si no te gustan los trueques de un aldeano que **todavía no has usado**, rompe su bloque y vuélvelo a poner: cambian sus ofertas.",
+      "**Cura a un aldeano zombi** (poción de debilidad + manzana dorada) y te deja precios bajísimos para siempre.",
+      "Los aldeanos suben de nivel mientras más les compras: así se desbloquean los mejores trueques.",
+      "Ojo: las **aldeas Phoenix** (semana 1) son de gente humana, no de aldeanos: ahí se platica, se hacen amigos y hasta te puedes casar. Mira su sección en la guía."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reglas",
+   "icono": "📏",
+   "titulo": "Reglas",
+   "corto": "Pocas y claras, para que todos nos divirtamos.",
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      "**Respeto a todos**: esto es para divertirnos.",
+      "**Nada de grief**: no rompas ni robes lo de otros. Varias herramientas de los addons rompen en área (martillos, taladros): úsalas lejos de casas ajenas.",
+      "**Nada de hacks** ni clientes modificados.",
+      "**Armas orbitales y explosivos**: nunca contra bases ajenas sin permiso."
+     ]
+    },
+    {
+     "tipo": "ojo",
+     "texto": "Varias cosas de los addons pueden romper o quitarle cosas a otros sin querer (mascota Creeper, tornados, el Railgun, colectores de HartLogistics). En la sección de cada addon, el cuadro rojo «Ojo» te dice qué cuidar."
+    }
+   ]
+  }
+ ]
+}

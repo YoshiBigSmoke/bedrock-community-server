@@ -1,0 +1,113 @@
+{
+ "slug": "open-blocks-elevators",
+ "nombre": "OpenBlocks Elevator",
+ "autor": "Salas (port a Bedrock); mod original de VsnGarcia (OpenBlocks)",
+ "categoria": "viaje",
+ "lema": "Salta para subir, agáchate para bajar: elevadores de lana",
+ "resumen": "Agrega elevadores (en el juego salen como 'Ascensor'): bloques de lana que pones uno arriba del otro en la misma columna. Te paras encima y saltas para subir al siguiente, o te agachas para bajar. Se pueden camuflar con otro bloque y hacer privados.",
+ "empezar": [
+  "Craftea un elevador: 8 lanas del mismo color alrededor de 1 perla de ender (te da 1). Haz 2.",
+  "Pon uno en el piso de abajo y otro arriba, EXACTAMENTE en la misma columna (mismas X y Z). Puede haber pisos, paredes o lo que sea en medio.",
+  "Deja 2 bloques de aire encima de cada elevador para que quepas al llegar.",
+  "Párate en el de abajo y SALTA: subes al de arriba. Para bajar, párate en el de arriba y AGÁCHATE.",
+  "Tócalo con la mano vacía para ver sus opciones (privado, hacia dónde miras al llegar, mover mobs)."
+ ],
+ "bloques": [
+  {
+   "id": "elevatorid:elevator_white",
+   "nombre": "Ascensor Blanco",
+   "que_hace": "Elevador. Saltar encima te sube al siguiente elevador de la columna; agacharte te baja. Todos los colores son iguales y se conectan entre ellos.",
+   "como_conseguir": "Mesa de crafteo: 8 lanas blancas + 1 perla de ender.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "LLL",
+     "LAL",
+     "LLL"
+    ],
+    "clave": {
+     "L": "minecraft:white_wool",
+     "A": "minecraft:ender_pearl"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "elevatorid:elevator_white",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "elevatorid:elevator_<color>",
+   "nombre": "Ascensor <Color> (16 colores)",
+   "que_hace": "Lo mismo que el blanco, en otro color: Negro, Azul, Marrón, Cian, Gris, Verde, Azul Claro, Gris Claro, Verde Lima, Magenta, Naranja, Rosa, Morado, Rojo y Amarillo. Sirve para que se combinen con tu casa o para distinguir columnas.",
+   "como_conseguir": "Mesa de crafteo: 8 lanas de ese color + 1 perla de ender.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "LLL",
+     "LAL",
+     "LLL"
+    ],
+    "clave": {
+     "L": "minecraft:<color>_wool (lana del color)",
+     "A": "minecraft:ender_pearl"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "elevatorid:elevator_<color>",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "elevatorid:elevator_black",
+   "nombre": "Ascensor Negro",
+   "que_hace": "Elevador negro (ejemplo de color).",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "LLL",
+     "LAL",
+     "LLL"
+    ],
+    "clave": {
+     "L": "minecraft:black_wool",
+     "A": "minecraft:ender_pearl"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "elevatorid:elevator_black",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "mecanicas": [
+  "Distancia: busca el siguiente elevador hasta 128 bloques hacia arriba o hacia abajo, en línea recta desde el centro del bloque. Lo que haya en medio (pisos, techos, agua) no importa.",
+  "Llegas parado encima del elevador destino, en la misma posición en que estabas sobre el de origen. No revisa si hay espacio: si arriba del destino hay un bloque, apareces metido en él.",
+  "Cualquier color se conecta con cualquier otro: el color es solo decoración (a menos que un admin prenda 'Priorizar Color').",
+  "Por defecto es gratis: no cobra XP (un admin puede activar que cueste puntos de XP).",
+  "Camuflaje: toca el elevador con un bloque en la mano y el elevador se ve como ese bloque (se gasta 1). Sirven unos 111 bloques: piedras, pizarra, tobas, todas las tablas de madera, cristal, tierra, pasto, arena, ladrillos, cuarzo, prismarina, hojas de todos los árboles, luces (glowstone, linterna de mar, ranaluces) y más. Si lo tocas con otro bloque se cambia y te regresa el anterior.",
+  "Quitar camuflaje: agáchate y tócalo con la mano vacía; te regresa el bloque.",
+  "Opciones (tócalo con la mano vacía, sin agacharte): 'Permiso de Uso' (Todos o Privado; solo lo cambia quien lo puso), 'Dirección de Orientación' (hacia dónde quedas mirando al llegar: ninguna, norte, sur, oeste, este; pone una flechita encima), 'Ocultar Flecha' y 'Teletransporte de Mobs' (botones Arriba/Abajo para mandar al mob que esté parado encima).",
+  "Privado = solo lo usa quien lo puso. Se revisa en el de salida Y en el de llegada: si el de arriba es privado de otro, tú no puedes subir.",
+  "Un elevador privado ajeno ni siquiera te deja abrir sus opciones. Uno público sí: cualquiera le puede cambiar la dirección o la flecha (pero no el permiso)."
+ ],
+ "tips": [
+  "Deja SIEMPRE 2 bloques de aire arriba de cada elevador, o al llegar te ahogas dentro del techo.",
+  "Haz torres de varios pisos: con un elevador en cada piso, cada salto te sube un piso y cada agachada te baja uno.",
+  "Camúflalo con el mismo bloque del piso y queda invisible: nadie sabe dónde está tu elevador.",
+  "Ponle 'Privado' al elevador de la entrada de tu base si no quieres visitas.",
+  "Para mover a tu perro, caballo o aldeano entre pisos: que se pare encima y usa 'Teletransporte de Mobs' en el menú.",
+  "En cel o consola: el botón de saltar sube y el de agacharse baja; con agacharse basta presionarlo una vez."
+ ],
+ "ojo": [
+  "Cualquiera puede ROMPER cualquier elevador (no tiene protección ni dueño para romper). Las tijeras lo rompen rapidísimo y aguanta poco las explosiones (los creepers lo vuelan).",
+  "Si rompes un elevador camuflado, el bloque del camuflaje se pierde: quítale el camuflaje antes (agachado + mano vacía).",
+  "Probable bug: la flechita de 'Dirección de Orientación' solo se borra sola en el elevador BLANCO. Si rompes uno de otro color con la flecha visible, la flecha se puede quedar flotando. Antes de romperlo pon 'Ocultar Flecha' o la dirección en 'Ninguna'.",
+  "Posible bug de duplicado (por confirmar): al camuflar, el addon quita el bloque con un comando 'clear @p' lanzado desde la dimensión, no desde el jugador. Si hay otro jugador 'más cercano' para el comando, el bloque se le podría quitar a él o a nadie, y luego al quitar el camuflaje te lo devuelve: se podrían duplicar bloques caros (diamante no está en la lista, pero sí cuarzo, amatista, etc.).",
+  "La configuración global (distancia, priorizar color, costo de XP) la abre /elevators:obeconfig; el plugin del server la bloquea a no-ops. También existe '/scriptevent elevators:obeconfig', que en vanilla ya necesita ser operador."
+ ],
+ "conteo": "16 bloques (un elevador por color de lana), 16 recetas, 1 entidad (la flechita de dirección) y ~111 bloques válidos para camuflaje."
+}

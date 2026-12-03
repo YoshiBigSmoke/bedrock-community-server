@@ -1,0 +1,15 @@
+{
+  "descripcion": "Meme Soundboard: (1) quitar de la lista el sonido homofóbico (\"Why Are You Gay?\"). El .ogg se queda en el resource pack, pero sin el botón nadie lo puede tocar. (2) No mandar 1-2 líneas en inglés al chat cada vez que alguien reaparece (al entrar Y al morir): ensuciaban el chat (ver PLAN, textos del juego).",
+  "reemplazos": [
+    {
+      "archivo": "scripts/memesoundslollmao.js",
+      "buscar": "    { name: \"Why Are You Gay?\", soundId: \"flappy.whyareyougaysoundeffect\" },\n",
+      "reemplazar": ""
+    },
+    {
+      "archivo": "scripts/memesoundslollmao.js",
+      "buscar": "// Debug: Show selected sound when player joins\nworld.afterEvents.playerSpawn.subscribe((event) => {\n    const { player } = event;\n    const sound = playerSelectedSound.get(player.id);\n    const isRandom = randomMode.get(player.id);\n    \n    let speedIndex = speedSetting.get(player.id);\n    if (speedIndex === undefined) speedIndex = 2;\n    const speedLabel = SPEED_OPTIONS[speedIndex].label;\n    \n    if (isRandom) {\n        player.sendMessage(`§aRandom mode is ENABLED at ${speedLabel}! Click soundboard for random ahh sounds`);\n    } else if (sound) {\n        player.sendMessage(`§aYour current sound: §e${sound.name} §7at §b${speedLabel}`);\n        player.sendMessage(`§7Sneak + click to change sound, speed, or enable random mode`);\n    } else {\n        player.sendMessage(`§aRight-click with soundboard to play! §7(Sneak + click to choose sound, speed, or enable random mode)`);\n    }\n});",
+      "reemplazar": "// parche ProyectinesCraft: sin mensajes al chat cada vez que alguien reaparece\n"
+    }
+  ]
+}

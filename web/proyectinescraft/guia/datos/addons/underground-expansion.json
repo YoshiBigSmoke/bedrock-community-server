@@ -1,0 +1,191 @@
+{
+ "slug": "underground-expansion",
+ "nombre": "Underground Expansion",
+ "categoria": "exploracion",
+ "lema": "Aldeas escondidas en las cuevas, minas profundas y una fortaleza enana",
+ "resumen": "Agrega 7 estructuras bajo tierra: 3 aldeas subterráneas (de deepslate, de hongos y en cuevas frondosas) con aldeanos y golem, 2 minas llenas de vetas y cofres, una red de túneles con cuartos y una fortaleza enana de la forja con bóveda de oro, spawners y el mejor botín (plantilla de netherite, manzana encantada).",
+ "empezar": [
+  "Todo está bajo tierra y encerrado en roca: no se ve desde arriba. Usa el mapa web para saber dónde excavar.",
+  "Solo en terreno NUEVO (anillo entre 1000 y 1500 bloques del spawn en la semana 2).",
+  "Minas y túneles: entre y -20 y y 36. Aldea de hongos y frondosa: entre y -24 y y 16. Aldea de deepslate y fortaleza: entre y -54 y y -26.",
+  "Si encuentras una cueva frondosa grande, busca alrededor: ahí sale la aldea frondosa.",
+  "Lleva antorchas, comida, cama y pico de hierro o mejor; para la fortaleza, armadura."
+ ],
+ "estructuras": [
+  {
+   "id": "voxen:ug_mineshaft",
+   "nombre": "Mina subterránea",
+   "familia": "Mina",
+   "donde": "Overworld, cualquier bioma (no Nether/End); centro entre y -8 y y 36, bajo tierra y encerrada en roca",
+   "que_tiene": "Pasillos de abeto con rieles, escaleras, elevador y cuarto del minero; vetas de carbón, hierro, cobre, oro, redstone y lapislázuli metidas en las paredes; telarañas y derrumbes. Hasta 11 cofres/barriles con botín entre todas las piezas posibles.",
+   "rareza": "común (set ug_mineshafts con la mina profunda: spacing 20/separation 6 chunks, una de las dos cada ~320 bloques)",
+   "botin_destacado": [
+    "diamantes",
+    "esmeraldas",
+    "manzana de oro",
+    "libros encantados",
+    "equipo encantado",
+    "botellas de experiencia",
+    "etiqueta"
+   ]
+  },
+  {
+   "id": "voxen:ug_deep_mineshaft",
+   "nombre": "Mina profunda de deepslate",
+   "familia": "Mina",
+   "donde": "Overworld, cualquier bioma; centro entre y -54 y y -18 (zona de deepslate), encerrada en roca",
+   "que_tiene": "Igual que la mina normal pero de roble oscuro y con menas de deepslate en las paredes: carbón, hierro, cobre, oro, redstone, lapislázuli y DIAMANTE. Hasta 11 cofres/barriles con botín entre todas las piezas posibles.",
+   "rareza": "común (comparte set con la mina normal: spacing 20/separation 6 chunks, ~320 bloques)",
+   "botin_destacado": [
+    "mena de diamante en las paredes",
+    "diamantes",
+    "equipo de diamante",
+    "esmeraldas",
+    "manzana de oro",
+    "libros encantados",
+    "equipo encantado"
+   ]
+  },
+  {
+   "id": "voxen:ug_tunnels",
+   "nombre": "Red de túneles",
+   "familia": "Túneles",
+   "donde": "Overworld, cualquier bioma; centro entre y -20 y y 24, encerrada en roca",
+   "que_tiene": "Túneles de ladrillo de piedra con cuartos: campamento, almacén (hasta 17 barriles), granja de hongos, cisterna, santuario y cuarto de mapas. Hasta 25 cofres/barriles con botín entre todas las piezas posibles.",
+   "rareza": "común (set propio: spacing 26/separation 8 chunks, una cada ~416 bloques)",
+   "botin_destacado": [
+    "diamantes",
+    "esmeraldas",
+    "libros encantados",
+    "botellas de experiencia",
+    "catalejo",
+    "etiqueta",
+    "silla de montar"
+   ]
+  },
+  {
+   "id": "voxen:ug_fortress",
+   "nombre": "Fortaleza enana de la forja",
+   "familia": "Fortaleza",
+   "donde": "Overworld, cualquier bioma; centro entre y -52 y y -30 (deepslate), encerrada en roca",
+   "que_tiene": "Salón de la forja con 8 contenedores, pasillos de ladrillo de deepslate y cuartos: forja, bóveda (bloques de oro, spawner de zombis y 3 cofres buenos), cuartel (spawner de esqueletos), biblioteca y cuarto con spawner de zombis; hay lava y magma. Hasta 17 cofres/barriles con botín entre todas las piezas posibles. Spawners: zombi y esqueleto.",
+   "rareza": "poco común (set propio: spacing 44/separation 14 chunks, una cada ~704 bloques)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "plantilla de mejora de netherite",
+    "chatarra de netherite",
+    "plantillas de adorno (Centinela, Costa, Duna, Salvaje)",
+    "equipo de diamante encantado",
+    "diamantes",
+    "equipo de diamante"
+   ]
+  },
+  {
+   "id": "voxen:ug_village_deepslate",
+   "nombre": "Aldea de deepslate",
+   "familia": "Aldea subterránea",
+   "donde": "Overworld, cualquier bioma menos la oscuridad profunda (deep dark); centro entre y -50 y y -26",
+   "que_tiene": "Plaza (fuente, mercado o árbol gigante) con golem de hierro, gato y aldeanos; calles con faroles y glowstone; hasta 30 tipos de casas: herrería, armería, biblioteca, templo, taberna, establo, corrales, granjas. Casi todas las casas traen cofres o barriles con botín; taberna, mercado y templo dan más esmeraldas. Mobs: aldeanos, golem de hierro, gato, caballo, vacas, cerdos, ovejas y gallinas.",
+   "rareza": "poco común (set ug_villages con la aldea de hongos: spacing 32/separation 10 chunks, una de las dos cada ~512 bloques)",
+   "botin_destacado": [
+    "diamantes",
+    "equipo de diamante",
+    "esmeraldas",
+    "manzana de oro",
+    "libros encantados",
+    "equipo encantado",
+    "arco encantado"
+   ]
+  },
+  {
+   "id": "voxen:ug_village_mushroom",
+   "nombre": "Aldea de hongos",
+   "familia": "Aldea subterránea",
+   "donde": "Overworld, cualquier bioma menos la oscuridad profunda; centro entre y -18 y y 14",
+   "que_tiene": "Como la de deepslate pero con micelio, hongos gigantes, ladrillo rojo del Nether y abeto. Casi todas las casas traen cofres o barriles con botín; taberna, mercado y templo dan más esmeraldas. Mobs: aldeanos, golem de hierro, gato, caballo, vacas, cerdos, ovejas y gallinas.",
+   "rareza": "poco común (comparte set con la de deepslate: spacing 32/separation 10 chunks, ~512 bloques)",
+   "botin_destacado": [
+    "diamantes",
+    "equipo de diamante",
+    "esmeraldas",
+    "manzana de oro",
+    "libros encantados",
+    "equipo encantado",
+    "arco encantado"
+   ]
+  },
+  {
+   "id": "voxen:ug_village_lush",
+   "nombre": "Aldea de la cueva frondosa",
+   "familia": "Aldea subterránea",
+   "donde": "Overworld, SOLO en cuevas frondosas (lush caves); centro entre y -24 y y 16",
+   "que_tiene": "Como la de deepslate pero de musgo, roble, azaleas y flores de esporas. Casi todas las casas traen cofres o barriles con botín; taberna, mercado y templo dan más esmeraldas. Mobs: aldeanos, golem de hierro, gato, caballo, vacas, cerdos, ovejas y gallinas.",
+   "rareza": "rara (set propio: spacing 24/separation 8 chunks, ~384 bloques, pero solo sale si el punto cae en cueva frondosa)",
+   "botin_destacado": [
+    "diamantes",
+    "equipo de diamante",
+    "esmeraldas",
+    "manzana de oro",
+    "libros encantados",
+    "equipo encantado",
+    "arco encantado"
+   ]
+  }
+ ],
+ "mobs": [
+  {
+   "id": "minecraft:zombie",
+   "nombre": "Zombi (spawner)",
+   "donde": "Fortaleza enana: la bóveda y el cuarto del spawner",
+   "que_hace": "salen de la jaula mientras estés cerca",
+   "vida": 20,
+   "suelta": "carne podrida y a veces hierro"
+  },
+  {
+   "id": "minecraft:skeleton",
+   "nombre": "Esqueleto (spawner)",
+   "donde": "Fortaleza enana: el cuartel",
+   "que_hace": "dispara flechas",
+   "vida": 20,
+   "suelta": "huesos y flechas"
+  },
+  {
+   "id": "minecraft:villager_v2",
+   "nombre": "Aldeano",
+   "donde": "las 3 aldeas subterráneas (plaza y casas)",
+   "que_hace": "comercia esmeraldas como en cualquier aldea",
+   "vida": 20,
+   "suelta": "nada"
+  },
+  {
+   "id": "minecraft:iron_golem",
+   "nombre": "Golem de hierro",
+   "donde": "plaza de cada aldea subterránea",
+   "que_hace": "protege a los aldeanos; si les pegas, te ataca",
+   "vida": 100,
+   "suelta": "lingotes de hierro y amapolas"
+  }
+ ],
+ "mecanicas": [
+  "Pack de datos + un script chiquito: no agrega mobs, bloques ni items nuevos.",
+  "Las estructuras se 'encapsulan': el juego rellena de roca alrededor, así que quedan escondidas como las trial chambers.",
+  "Las minas traen vetas de mineral metidas en las paredes; la profunda trae menas de deepslate incluido diamante.",
+  "Las 3 aldeas usan las mismas piezas con distinto material: plaza (fuente, mercado o árbol gigante), calles con faroles y hasta 30 tipos de casa.",
+  "Para ops: '/function ug/<tipo>' o '/scriptevent voxen:ug <tipo> [x y z]' pone una estructura donde estás (tipos: mineshaft, deep_mineshaft, tunnels, fortress, village_deepslate, village_mushroom, village_lush)."
+ ],
+ "tips": [
+  "La bóveda de la fortaleza es lo mejor: 3 cofres con diamantes, esmeraldas, manzana encantada y a veces plantilla de mejora de netherite. Tiene spawner de zombis: rómpelo primero.",
+  "En la forja de la fortaleza hay chatarra de netherite de vez en cuando.",
+  "En la mina profunda pica las paredes: hay menas de diamante metidas en la estructura.",
+  "La taberna, el mercado y el templo de las aldeas son los que más esmeraldas dan.",
+  "Los aldeanos de abajo están a salvo de las incursiones de la superficie, pero no de los zombis de la cueva: ilumina la aldea."
+ ],
+ "ojo": [
+  "Solo en chunks nuevos.",
+  "La fortaleza tiene lava y magma: cuidado al correr.",
+  "No le pegues a los aldeanos: el golem de la plaza te ataca.",
+  "Puede que los aldeanos, golems y animales no aparezcan al generarse (está en revisión).",
+  "La aldea frondosa solo sale en cuevas frondosas: puede que en todo el mapa no haya ninguna."
+ ],
+ "conteo": "7 estructuras (todas en el Overworld bajo tierra), 182 piezas .mcstructure y 28 loot tables propias. Por familia: Aldea subterránea 3, Mina 2, Túneles 1, Fortaleza 1."
+}

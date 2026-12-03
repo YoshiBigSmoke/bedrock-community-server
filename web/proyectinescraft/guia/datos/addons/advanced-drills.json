@@ -1,0 +1,213 @@
+{
+ "slug": "advanced-drills",
+ "nombre": "Advanced Drills",
+ "autor": "BONY162",
+ "categoria": "mineria",
+ "lema": "Taladros que se comen la piedra en 3×3... si no se te sobrecalientan",
+ "resumen": "Cinco taladros (cobre, hierro, oro, diamante y netherita) que rompen piedra, tierra y minerales mientras mantienes presionado. Hay que dejarlos arrancar y cuidar que no se sobrecalienten. Trae también un casco de minero con luz.",
+ "empezar": [
+  "Junta para el más barato, el Copper Drill: 2 lingotes de cobre, 1 bloque de cobre, 2 redstone, 1 pico de cobre y 3 lingotes de hierro.",
+  "Tenlo en la mano, acércate a la piedra (máximo 2 bloques) y MANTÉN presionado usar (clic derecho). Primero sale \"SPOOLING\" mientras arranca y luego empieza a romper.",
+  "Mira la barrita de abajo: \"% HEAT\". Si llega a 100% se traba unos segundos (\"OVERHEATED\"). Suelta un ratito antes de llegar, o métete al agua para enfriarlo al instante.",
+  "Cuando tengas hierro y diamantes sube al Iron o Diamond Drill para minar en 3×3; el de netherita hace 5×5 si te agachas.",
+  "Craftea el Mining Helmet para ver en las cuevas sin poner antorchas."
+ ],
+ "items": [
+  {
+   "id": "bny:c_drill",
+   "nombre": "Copper Drill",
+   "que_hace": "Taladro de 1 bloque (1×1), ideal para minas en tira. Nivel 1: rompe piedra, tierra, carbón y cobre, pero NO hierro ni minerales mejores. Durabilidad 500. Arranca en medio segundo, pega unas 3 veces por segundo y aguanta unos 15 s seguidos antes de sobrecalentarse (bloqueo de 5 s). Mientras taladras caminas al 70%.",
+   "como_conseguir": "Mesa: lingote de cobre, bloque de cobre, lingote de cobre / redstone, pico de cobre, redstone / 3 lingotes de hierro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ABA",
+     "CDC",
+     "EEE"
+    ],
+    "clave": {
+     "A": "minecraft:copper_ingot",
+     "B": "minecraft:copper_block",
+     "C": "minecraft:redstone",
+     "D": "minecraft:copper_pickaxe",
+     "E": "minecraft:iron_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bny:c_drill",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bny:i_drill",
+   "nombre": "Iron Drill",
+   "que_hace": "Taladro de 3×3. Nivel 2: ya rompe hierro, oro, lapis, redstone, diamante y esmeralda. Durabilidad 450. Arranca en 1 s, pega cada medio segundo más o menos y se sobrecalienta en unos 7 u 8 s seguidos (bloqueo de 7 s). Caminas al 50% mientras lo usas.",
+   "como_conseguir": "Mesa: lingote de hierro, bloque de hierro, lingote de hierro / redstone, pico de hierro, redstone / 3 lingotes de oro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ABA",
+     "CDC",
+     "EEE"
+    ],
+    "clave": {
+     "A": "minecraft:iron_ingot",
+     "B": "minecraft:iron_block",
+     "C": "minecraft:redstone",
+     "D": "minecraft:iron_pickaxe",
+     "E": "minecraft:gold_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bny:i_drill",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bny:g_drill",
+   "nombre": "Gold Drill",
+   "que_hace": "Taladro de 3×3 del mismo nivel que el de hierro (nivel 2). Arranca casi al instante (0.2 s), pero se calienta en unos 3 s, se bloquea 8 s y solo tiene 120 de durabilidad (un 3×3 gasta hasta 9 por golpe).",
+   "como_conseguir": "Mesa: lingote de oro, bloque de oro, lingote de oro / redstone, pico de oro, redstone / 3 lingotes de hierro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ABA",
+     "CDC",
+     "EEE"
+    ],
+    "clave": {
+     "A": "minecraft:gold_ingot",
+     "B": "minecraft:gold_block",
+     "C": "minecraft:redstone",
+     "D": "minecraft:golden_pickaxe",
+     "E": "minecraft:iron_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bny:g_drill",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bny:d_drill",
+   "nombre": "Diamond Drill",
+   "que_hace": "Taladro de 3×3. Nivel 3: rompe todo lo anterior + obsidiana y escombros antiguos. Durabilidad 1560. Tarda 2 s en arrancar, pega unas 3 veces por segundo y aguanta unos 10 s seguidos (bloqueo de 6 s).",
+   "como_conseguir": "Mesa: diamante, bloque de diamante, diamante / redstone, pico de diamante, redstone / obsidiana, lingote de oro, obsidiana.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ABA",
+     "CDC",
+     "EFE"
+    ],
+    "clave": {
+     "A": "minecraft:diamond",
+     "B": "minecraft:diamond_block",
+     "C": "minecraft:redstone",
+     "D": "minecraft:diamond_pickaxe",
+     "E": "minecraft:obsidian",
+     "F": "minecraft:gold_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bny:d_drill",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bny:n_drill",
+   "nombre": "Netherite Drill",
+   "que_hace": "El mejor: 3×3 normal y 5×5 si te agachas. Nivel 4 (rompe todo lo que el taladro puede). Durabilidad 2031. Arranca en 1.5 s y pega unas 3 veces por segundo; en 3×3 aguanta unos 15 s, pero en 5×5 se calienta 6 veces más rápido (unos 3 s) y te da muchísima hambre. Bloqueo de 5 s.",
+   "como_conseguir": "Mesa: lingote de netherita, bloque de netherita, lingote de netherita / redstone, pico de netherita, redstone / obsidiana llorosa, lingote de netherita, obsidiana llorosa.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ABA",
+     "CDC",
+     "EFE"
+    ],
+    "clave": {
+     "A": "minecraft:netherite_ingot",
+     "B": "minecraft:netherite_block",
+     "C": "minecraft:redstone",
+     "D": "minecraft:netherite_pickaxe",
+     "E": "minecraft:crying_obsidian",
+     "F": "minecraft:netherite_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bny:n_drill",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bny:mining_helmet",
+   "nombre": "Mining Helmet",
+   "que_hace": "Casco con lámpara: mientras lo traes puesto ilumina a tu alrededor al máximo (luz 15), como traer una antorcha en la cabeza. Protege como casco (2 de armadura), durabilidad 165, se encanta como casco y se repara con lingotes de hierro en el yunque.",
+   "como_conseguir": "Mesa: 3 lingotes de oro / lingote de hierro, vidrio, lingote de hierro / redstone, antorcha, redstone.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "GGG",
+     "ICI",
+     "RTR"
+    ],
+    "clave": {
+     "G": "minecraft:gold_ingot",
+     "I": "minecraft:iron_ingot",
+     "C": "minecraft:glass",
+     "R": "minecraft:redstone",
+     "T": "minecraft:torch"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "bny:mining_helmet",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bny:ad_gb_spawn_egg",
+   "nombre": "Advanced Drills Guide",
+   "que_hace": "Libro guía del autor (en inglés, 2 páginas: qué es y todas las recetas). Se coloca en el suelo como huevo; tócalo para pasar de página, agachado + tocar para regresar, y pégale para recogerlo otra vez.",
+   "como_conseguir": "Te llega solo la primera vez que entras con el addon activo (semana 2).",
+   "receta": null
+  }
+ ],
+ "mecanicas": [
+  "Se usa manteniendo presionado \"usar\" mientras apuntas a un bloque a 2 bloques o menos. Mientras taladras te tiembla la cámara y te marca con un contorno los bloques que va a romper.",
+  "Arranque (spool): cada taladro tarda en arrancar (cobre 0.5 s, hierro 1 s, oro 0.2 s, diamante 2 s, netherita 1.5 s). Si sueltas, vuelve a arrancar desde cero.",
+  "El área se acomoda a donde miras: de frente rompe una pared de 3×3 (o 5×5); mirando al piso o al techo rompe un piso de 3×3.",
+  "Solo rompe materiales \"de cueva\": piedra y todo lo que tenga \"piedra\" en el nombre (roca, ladrillos de piedra, arenisca, piedra negra, piedra del End...), granito, diorita, andesita, toba, pizarra profunda, calcita, basalto, espeleotema, terracota, tierra, pasto, lodo, arcilla, grava, arena, musgo, netherrack, magma, arena y tierra de almas y minerales. NO rompe madera, vidrio, lana, cofres ni bedrock/portales.",
+  "Nivel de cada taladro: cobre = carbón y cobre (no hierro); hierro y oro = hasta diamante y esmeralda; diamante y netherita = también obsidiana y escombros antiguos.",
+  "Calor: cada golpe suma calor. Al llegar a 100% se sobrecalienta y no sirve un rato (cobre 5 s, hierro 7 s, oro 8 s, diamante 6 s, netherita 5 s). Si no estás taladrando se enfría solo (de 100 a 0 en unos 4 a 6 s), pero solo mientras lo tengas en la mano. Meterte al agua lo enfría al instante y quita el bloqueo.",
+  "Durabilidad: gasta 1 por cada bloque que rompe y se cobra cuando sueltas el botón. Si te pasas de la vida que le queda, se rompe al soltar.",
+  "Lo que rompe suelta sus items normal, como si lo minaras, pero sin Fortuna ni Toque de seda.",
+  "Netherite + agachado = 5×5, pero suma 12 de calor por golpe (en vez de 2) y te quita hambre muy rápido mientras lo usas.",
+  "Mientras taladras caminas más lento (cobre al 70%, los demás al 50%).",
+  "Mining Helmet: mientras lo traes puesto en la cabeza va poniendo luz invisible donde estás parado."
+ ],
+ "tips": [
+  "Lleva un balde de agua: lo pones, te mojas y el taladro queda a 0% al instante.",
+  "Suelta el botón antes de llegar al 100%: se enfría sin castigo y no pierdes los segundos del bloqueo.",
+  "El de cobre es barato, aguanta mucho sin calentarse y es perfecto para minas en tira (1×1); el de oro casi no vale la pena por lo poco que dura.",
+  "Para bajar rápido, mira al piso con un taladro 3×3: haces un pozo.",
+  "Usa el Diamond Drill para sacar obsidiana sin esperar.",
+  "Con el Netherite en 5×5 lleva comida de sobra.",
+  "El casco de minero te ahorra antorchas en las cuevas (y no deja nada puesto)."
+ ],
+ "ojo": [
+  "La receta se come un pico del mismo material: guarda uno aparte si lo necesitas.",
+  "Rompe construcciones de piedra, ladrillos de piedra, arenisca, terracota, tierra o arena. Hasta la redstone (su nombre trae \"stone\"). Cuidado dentro de bases y nunca en bases ajenas.",
+  "Los bloques que rompe el taladro los rompe un script: no cuentan para las misiones de \"rompe X bloques\".",
+  "El calor no baja si lo guardas en el inventario: si lo guardas caliente, sale caliente.",
+  "No se puede encantar ni reparar (el item no trae esas opciones): cuando se acaba, a hacer otro.",
+  "El 5×5 del Netherite te deja sin hambre en menos de un minuto."
+ ],
+ "conteo": "5 taladros, 1 casco de minero y 1 libro guía."
+}

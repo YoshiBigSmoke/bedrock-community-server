@@ -1,0 +1,10 @@
+{
+  "descripcion": "BONY162's Backpacks: no regalar los dos libros de instrucciones al entrar por primera vez. En ProyectinesCraft todos llegan al survival solo con lo básico (kit_inicial del hub).",
+  "reemplazos": [
+    {
+      "archivo": "scripts/bn_bkp_main.js",
+      "buscar": "            if (!hasTag) {\n",
+      "reemplazar": "            if (false) { // parche ProyectinesCraft: sin libros de regalo al entrar\n"
+    }
+  ]
+}

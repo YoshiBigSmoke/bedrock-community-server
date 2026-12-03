@@ -1,0 +1,494 @@
+{
+ "slug": "utilitycraft-digital-storage",
+ "nombre": "UtilityCraft: Digital Storage",
+ "autor": "Dorios Studios (Milo504 y SH.Pro; arte de JR.ice)",
+ "categoria": "tecnologia",
+ "lema": "Todo tu almacén en una sola pantalla con buscador",
+ "resumen": "Extensión de UtilityCraft para guardar miles (o millones) de items en 'celdas' digitales en vez de cofres. Pones un Centro de Almacenamiento con energía, una Unidad de Celdas con celdas adentro y una Terminal: abres la terminal y ves todo junto, con buscador. Hasta puedes craftear directo con lo guardado.",
+ "empezar": [
+  "Necesitas UtilityCraft avanzado: Mesa de Máquinas, Triturador, Infusor, acero y chips. Primero ve la guía de UtilityCraft y arma tu energía.",
+  "Haz Silicio: tritura Cuarzo del Nether en el Triturador (Polvo de Cuarzo) y fúndelo en un horno.",
+  "Haz Fluxite: en el Infusor, Polvo de Diamante + Cuarzo del Nether = 1 Fluxite. Vas a necesitar bastante (9 para el bloque del Centro).",
+  "Craftea en la Mesa de Máquinas: Núcleos de Almacenamiento, 1 Centro de Almacenamiento, 1 Unidad de Celdas, 1 Terminal de Almacenamiento y al menos 1 Celda de Almacenamiento (Carcasa + Parte).",
+  "Pon el Centro y dale energía (cables de energía de UtilityCraft desde tus generadores/baterías). Pega la Unidad de Celdas y la Terminal al Centro (o únelos con Cables de Red).",
+  "Mete la celda en la Unidad de Celdas, abre la Terminal y empieza a meter cosas."
+ ],
+ "items": [
+  {
+   "id": "utilitycraft:fluxite",
+   "nombre": "Fluxite",
+   "que_hace": "Material principal de casi todo el addon.",
+   "como_conseguir": "Infusor de UtilityCraft: Polvo de Diamante + Cuarzo del Nether -> 1 Fluxite (1 de cada uno).",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "utilitycraft:diamond_dust",
+     "minecraft:quartz"
+    ],
+    "resultado": {
+     "id": "utilitycraft:fluxite",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:storage_core",
+   "nombre": "Núcleo de Almacenamiento",
+   "que_hace": "Componente que llevan casi todos los bloques y las partes de celda. Vas a necesitar muchos.",
+   "como_conseguir": "Mesa de Máquinas (UtilityCraft).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "DSD",
+     "FPF",
+     "RIR"
+    ],
+    "clave": {
+     "D": "utilitycraft:gold_dust",
+     "S": "utilitycraft:silicon",
+     "F": "utilitycraft:fluxite",
+     "P": "utilitycraft:steel_plate",
+     "R": "minecraft:redstone",
+     "I": "minecraft:iron_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:storage_core",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:cell_casing",
+   "nombre": "Carcasa de Celda",
+   "que_hace": "La 'caja' vacía de una celda. Se junta con una Parte para hacer la celda.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "SGS",
+     "G G",
+     "SFS"
+    ],
+    "clave": {
+     "S": "utilitycraft:steel_ingot",
+     "G": "minecraft:tinted_glass",
+     "F": "utilitycraft:fluxite"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:cell_casing",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:storage_part",
+   "nombre": "Parte de Almacenamiento",
+   "que_hace": "Parte de la celda más chica (1k). Tres de estas hacen la parte Básica, y así sucesivamente.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "GPG",
+     "POP",
+     "LCL"
+    ],
+    "clave": {
+     "G": "minecraft:tinted_glass",
+     "P": "utilitycraft:silicon",
+     "O": "utilitycraft:storage_core",
+     "L": "minecraft:glowstone_dust",
+     "C": "utilitycraft:chip"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:storage_part",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:basic_storage_part",
+   "nombre": "Parte de Almacenamiento Básica",
+   "que_hace": "Parte de la celda Básica (4.1k). Las siguientes siguen el mismo patrón: Avanzada = 3 Básicas + Chip Avanzado; Experta = 3 Avanzadas + Chip Experto; Definitiva = 3 Expertas + Chip Definitivo (siempre + Núcleo, 2 vidrios tintados y 2 polvos de piedra luminosa).",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "GPG",
+     "POP",
+     "LCL"
+    ],
+    "clave": {
+     "G": "minecraft:tinted_glass",
+     "P": "utilitycraft:storage_part",
+     "O": "utilitycraft:storage_core",
+     "L": "minecraft:glowstone_dust",
+     "C": "utilitycraft:basic_chip"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:basic_storage_part",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:storage_cell",
+   "nombre": "Celda de Almacenamiento",
+   "que_hace": "Guarda 1,024 items (de los tipos que sean). Va dentro de la Unidad de Celdas. Su barrita de durabilidad muestra qué tan llena está y su descripción dice cuánto lleva guardado.",
+   "como_conseguir": "Mesa de Máquinas, sin forma: Carcasa + Parte.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "utilitycraft:cell_casing",
+     "utilitycraft:storage_part"
+    ],
+    "resultado": {
+     "id": "utilitycraft:storage_cell",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:basic_storage_cell",
+   "nombre": "Celda de Almacenamiento Básica",
+   "que_hace": "Guarda 4,096 items.",
+   "como_conseguir": "Mesa de Máquinas, sin forma: Carcasa + Parte Básica.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "utilitycraft:cell_casing",
+     "utilitycraft:basic_storage_part"
+    ],
+    "resultado": {
+     "id": "utilitycraft:basic_storage_cell",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:advanced_storage_cell",
+   "nombre": "Celda de Almacenamiento Avanzada",
+   "que_hace": "Guarda 16,384 items.",
+   "como_conseguir": "Mesa de Máquinas, sin forma: Carcasa + Parte Avanzada.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "utilitycraft:cell_casing",
+     "utilitycraft:advanced_storage_part"
+    ],
+    "resultado": {
+     "id": "utilitycraft:advanced_storage_cell",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:expert_storage_cell",
+   "nombre": "Celda de Almacenamiento Experta",
+   "que_hace": "Guarda 65,536 items.",
+   "como_conseguir": "Mesa de Máquinas, sin forma: Carcasa + Parte Experta.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "utilitycraft:cell_casing",
+     "utilitycraft:expert_storage_part"
+    ],
+    "resultado": {
+     "id": "utilitycraft:expert_storage_cell",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:ultimate_storage_cell",
+   "nombre": "Celda de Almacenamiento Definitiva",
+   "que_hace": "Guarda 409,600 items. La más grande.",
+   "como_conseguir": "Mesa de Máquinas, sin forma: Carcasa + Parte Definitiva.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "utilitycraft:cell_casing",
+     "utilitycraft:ultimate_storage_part"
+    ],
+    "resultado": {
+     "id": "utilitycraft:ultimate_storage_cell",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "bloques": [
+  {
+   "id": "utilitycraft:storage_center",
+   "nombre": "Centro de Almacenamiento",
+   "que_hace": "El corazón de la red: la crea, la alimenta y la controla. Necesita energía DE de UtilityCraft (guarda hasta 512,000 DE adentro). Solo puede haber UNO por red.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "ICI",
+     "SFS",
+     "IRI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "C": "utilitycraft:storage_core",
+     "S": "utilitycraft:silicon",
+     "F": "utilitycraft:fluxite_block",
+     "R": "minecraft:redstone_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:storage_center",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:storage_cell_drive",
+   "nombre": "Unidad de Celdas de Almacenamiento",
+   "que_hace": "Le caben hasta 16 celdas y suma su capacidad a la red. Puedes poner varias unidades.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "ICI",
+     "FHF",
+     "IRI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "C": "utilitycraft:storage_core",
+     "F": "utilitycraft:fluxite",
+     "H": "minecraft:chest",
+     "R": "minecraft:redstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:storage_cell_drive",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:storage_terminal",
+   "nombre": "Terminal de Almacenamiento",
+   "que_hace": "La pantalla: la abres y ves TODO lo de la red en una cuadrícula con scroll y buscador. Metes y sacas items como en un cofre gigante.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "ICI",
+     "RGR",
+     "IFI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "C": "utilitycraft:storage_core",
+     "R": "minecraft:redstone",
+     "G": "minecraft:tinted_glass",
+     "F": "utilitycraft:fluxite"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:storage_terminal",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:crafting_terminal",
+   "nombre": "Terminal de Crafteo",
+   "que_hace": "Como la Terminal normal, pero con mesa de crafteo: crafteas usando directamente lo que está guardado en la red.",
+   "como_conseguir": "Mesa de Máquinas (lleva una Terminal de Almacenamiento y un Crafteador vanilla).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "RCR",
+     "GSG",
+     "RFR"
+    ],
+    "clave": {
+     "R": "minecraft:redstone",
+     "C": "minecraft:crafter",
+     "G": "utilitycraft:gold_dust",
+     "S": "utilitycraft:storage_terminal",
+     "F": "utilitycraft:fluxite"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:crafting_terminal",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:network_cable",
+   "nombre": "Cable de Red",
+   "que_hace": "Une los bloques de la red cuando no están pegados. No gasta energía.",
+   "como_conseguir": "Mesa de Máquinas: 2 hierro + 1 Fluxite en fila = 8 cables.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "IFI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "F": "utilitycraft:fluxite"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:network_cable",
+     "cantidad": 8
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:import_buffer",
+   "nombre": "Búfer de Importación",
+   "que_hace": "Mete items a la red solo: tiene 18 espacios de entrada y cada 10 ticks (medio segundo) mete 1 stack, +1 stack por cada nivel de Mejora de Velocidad (máximo 8). Tolvas o importadores de UtilityCraft pueden llenarlo.",
+   "como_conseguir": "Mesa de Máquinas (lleva un Importador de Objetos de UtilityCraft, de cualquier color).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "IFI",
+     "SCS",
+     "IEI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "F": "utilitycraft:fluxite",
+     "S": "utilitycraft:silicon",
+     "C": "utilitycraft:storage_core",
+     "E": "utilitycraft:item_importer"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:import_buffer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:export_buffer",
+   "nombre": "Búfer de Exportación",
+   "que_hace": "Saca de la red los items que pongas en sus 9 espacios de filtro y los deja en 27 espacios de salida (de ahí los puedes jalar con tolvas o exportadores). 1 stack cada 10 ticks, +1 por nivel de Mejora de Velocidad (máx. 8).",
+   "como_conseguir": "Mesa de Máquinas (lleva un Exportador de Objetos de UtilityCraft, de cualquier color).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "IFI",
+     "SCS",
+     "IEI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "F": "utilitycraft:fluxite",
+     "S": "utilitycraft:silicon",
+     "C": "utilitycraft:storage_core",
+     "E": "utilitycraft:item_exporter"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:export_buffer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:storage_transfer_station",
+   "nombre": "Estación de Transferencia de Almacenamiento",
+   "que_hace": "Pasa lo guardado de una celda a otra: celda de origen a la izquierda, destino a la derecha. Mueve 500 items cada 10 ticks, +500 por nivel de Mejora de Velocidad (máx. 8). Sirve para pasar todo a una celda más grande.",
+   "como_conseguir": "Mesa de Máquinas (lleva una Unidad de Celdas).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "IBI",
+     "GDG",
+     "IFI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "B": "minecraft:redstone_block",
+     "G": "utilitycraft:gold_dust",
+     "D": "utilitycraft:storage_cell_drive",
+     "F": "utilitycraft:fluxite"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:storage_transfer_station",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:fluxite_block",
+   "nombre": "Bloque de Fluxite",
+   "que_hace": "9 Fluxite compactados. Lo pide el Centro de Almacenamiento.",
+   "como_conseguir": "Mesa de crafteo normal: 9 Fluxite (y se regresa a 9 Fluxite).",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "utilitycraft:fluxite x9"
+    ],
+    "resultado": {
+     "id": "utilitycraft:fluxite_block",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "progresion": [
+  "1. Antes que nada, UtilityCraft: energía estable (generadores + baterías + cables), Triturador, Infusor, Prensa y chips. Sin eso no se puede craftear nada de aquí.",
+  "2. Materiales: Silicio (Cuarzo del Nether triturado y fundido), Fluxite (Infusor: Polvo de Diamante + Cuarzo del Nether), Polvo de Oro, Placas y Lingotes de Acero, vidrio tintado y polvo de piedra luminosa.",
+  "3. Red mínima: 1 Centro + 1 Unidad de Celdas + 1 Terminal + 1 Celda de 1k. Gasta 30 DE por tick.",
+  "4. Crece: más celdas (o celdas más grandes) en la misma Unidad, Terminal de Crafteo para craftear desde la red, y Cables de Red para llevar terminales a otros cuartos.",
+  "5. Automatiza: Búfer de Importación para que tus granjas metan solas a la red; Búfer de Exportación para sacar lo que pidas hacia máquinas o cofres; Mejoras de Velocidad para que vayan más rápido.",
+  "6. Al final: celdas Expertas/Definitivas y la Estación de Transferencia para mudar lo de las celdas chicas a las grandes."
+ ],
+ "mecanicas": [
+  "Una red = exactamente 1 Centro de Almacenamiento + al menos 1 Unidad de Celdas con 1 celda adentro + una terminal. Los bloques se conectan si están pegados o con Cables de Red. Se configura sola.",
+  "Energía: gasta 10 DE por tick por el Centro, cada Terminal y cada Unidad de Celdas, y 20 DE por tick por cada Búfer (los cables no gastan). Mínimo 10 DE/t. Ejemplo: Centro + Unidad + Terminal = 30 DE/t (600 DE por segundo). Si el Centro se queda sin energía, la red se apaga ('Missing Energy').",
+  "Capacidad por celda (en items, de cualquier tipo): normal 1,024 · Básica 4,096 · Avanzada 16,384 · Experta 65,536 · Definitiva 409,600. Cada Unidad acepta 16 celdas.",
+  "Subir de nivel de celda sale a cuenta: cada parte usa 3 partes del nivel anterior pero guarda 4 veces más.",
+  "Cambiar una celda de una Unidad conectada apaga la red un momento para reconstruirla; es normal.",
+  "Si conectas dos Centros en la misma red sale 'More Than One Network Center' y no funciona. Si mueves bloques sale 'Topology Changed' mientras se reacomoda.",
+  "Lo que guardas vive en la CELDA (el item): si sacas la celda de la Unidad, te la llevas con todo lo que tiene adentro y la puedes poner en otra red.",
+  "Las cosas que no se apilan (herramientas, armaduras, libros encantados...) se guardan en un 'bóveda' escondida del addon y no en la celda directamente.",
+  "Las mejoras (Mejora de Velocidad) son las de UtilityCraft y solo las aceptan los Búferes y la Estación de Transferencia."
+ ],
+ "tips": [
+  "Es la etapa final de UtilityCraft: si no te late la tecnología, con HartLogistics y cofres ya tienes almacén ordenado.",
+  "Pon el Centro, la Unidad y la Terminal pegados en un solo bloque compacto: menos cables, mismo gasto.",
+  "Cuida la energía: con 30 DE/t corriendo todo el tiempo, ten baterías llenas. Sin energía no puedes sacar tus cosas hasta que regrese.",
+  "Usa la Terminal de Crafteo: crafteas sin sacar los materiales de la red.",
+  "Pon un Búfer de Importación al final de tus granjas (con tolvas) y todo llega solo a la red.",
+  "Compartir red con tu equipo es fácil: cada quien abre la misma Terminal."
+ ],
+ "ojo": [
+  "No hay dueños ni candados: cualquiera que llegue a tu Terminal puede ver y sacar TODO lo guardado. Ponla dentro de tu base cerrada.",
+  "Tus items viven dentro de la celda: si una celda se quema en lava, cae al vacío o se desaparece tirada en el piso, pierdes TODO lo que tenía. No tires celdas.",
+  "Las herramientas, armaduras y demás cosas que no se apilan se guardan en unas entidades escondidas del addon en el mundo normal, en x 2, y -62, z 2 (casi en la piedra base, debajo del spawn). Si ese chunk no está cargado, guardar o sacar esas cosas puede fallar con 'Este item tuvo un problema. Espera unos segundos'. Admins: NUNCA usar /kill @e ni borrar entidades por ahí; el addon hace respaldo cada 5 minutos con estructuras.",
+  "Si la red se queda sin energía se apaga y no puedes sacar nada hasta volver a darle energía.",
+  "Su resource pack toca ui/chest_screen.json igual que UtilityCraft y Fabulous Furniture: probar que las pantallas de cofres se vean bien.",
+  "Cuenta para la regla de máximo de máquinas por persona: cada Terminal, Unidad, Búfer y el Centro corren su propio script cada tick."
+ ],
+ "conteo": "10 bloques (Centro, Unidad de Celdas, 3 terminales -una no se puede craftear-, Cable de Red, 2 Búferes, Estación de Transferencia, Bloque de Fluxite), 5 celdas + carcasa, 5 partes, Núcleo, Fluxite, 2 paneles inalámbricos (sin receta) y 30 recetas (5 versiones de cada Búfer, una por color del importador/exportador de UtilityCraft)."
+}

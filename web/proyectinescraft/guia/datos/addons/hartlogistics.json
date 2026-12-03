@@ -1,0 +1,114 @@
+{
+ "slug": "hartlogistics",
+ "nombre": "Hart Logistics",
+ "autor": "HartMods",
+ "categoria": "tecnologia",
+ "lema": "Ordena tus cofres solo y manda items lejos sin cables",
+ "resumen": "Tres bloques que trabajan con tolvas y cofres normales del juego. El Hart Sorter (clasificador) saca de una tolva los items que tú elijas y los mete al cofre que tiene enfrente: así armas un cuarto de almacén que se ordena solo. El Hart Collector y el Hart Receiver son una 'tubería mágica': lo que entra al Collector aparece en el Receiver, aunque esté lejísimos.",
+ "empezar": [
+  "Craftea un Hart Sorter: tolva + comparador + polvo de redstone + lingote de hierro (sin forma, en la mesa).",
+  "Pon un cofre. Párate del lado contrario, MIRANDO al cofre, y coloca el Sorter pegado a él: su salida queda hacia el cofre y del lado tuyo le aparece un marco de objeto.",
+  "Pon una tolva ENCIMA del Sorter. Lo que caiga en esa tolva lo revisa el Sorter.",
+  "Mete en el marco del Sorter el item que quieras guardar en ese cofre (ej. un bloque de piedra): ahora solo la piedra pasa al cofre.",
+  "Para hacer un almacén: haz una fila de tolvas que se pasen las cosas una a otra, pon un Sorter con su cofre debajo de cada tolva (cada uno con su filtro) y al final de la fila un cofre 'para lo demás'."
+ ],
+ "bloques": [
+  {
+   "id": "hartsorter:sorter",
+   "nombre": "Hart Sorter",
+   "que_hace": "Clasificador. Revisa la tolva que tiene justo arriba y mete los items que coincidan en el cofre, barril, cofre trampa o caja de shulker que tiene enfrente (o en un Hart Collector para mandarlos lejos). Tiene un marco de objeto atrás para el filtro y 4 modos.",
+   "como_conseguir": "Mesa de crafteo, sin forma.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:hopper",
+     "minecraft:comparator",
+     "minecraft:redstone",
+     "minecraft:iron_ingot"
+    ],
+    "resultado": {
+     "id": "hartsorter:sorter",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "hartsorter:collector",
+   "nombre": "Hart Collector",
+   "que_hace": "Recolector (la entrada de la 'tubería'). Jala los items de las tolvas que apuntan HACIA él (por cualquier lado) y de los soltadores/dispensadores que disparan hacia él, y los manda a su Receiver.",
+   "como_conseguir": "Mesa de crafteo, sin forma.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:hopper",
+     "minecraft:ender_pearl",
+     "minecraft:redstone",
+     "minecraft:copper_ingot"
+    ],
+    "resultado": {
+     "id": "hartsorter:collector",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "hartsorter:receiver",
+   "nombre": "Hart Receiver",
+   "que_hace": "Receptor (la salida de la 'tubería'). Guarda una fila de hasta 250,000 items que le mandan sus Collectors y los va soltando en la tolva que tenga JUSTO DEBAJO.",
+   "como_conseguir": "Mesa de crafteo, sin forma.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:hopper",
+     "minecraft:ender_pearl",
+     "minecraft:redstone",
+     "minecraft:gold_ingot"
+    ],
+    "resultado": {
+     "id": "hartsorter:receiver",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "mecanicas": [
+  "Cómo se coloca el Sorter: mira hacia donde quieres la salida (el cofre) y ponlo. La cara que queda hacia ti es la 'de servicio': ahí sale el marco del filtro (solo si ese espacio está libre) y la tirita de modos.",
+  "La tolva va ARRIBA del Sorter. Puedes apilar varios Sorters uno sobre otro (cada uno con su cofre enfrente): toda la torre se alimenta de la tolva que está arriba del Sorter de hasta arriba.",
+  "Filtro: toca el marco con un item y queda como filtro (modo FILTER). Para sacarlo, PÉGALE al marco (golpe) y te lo da; el Sorter vuelve a modo WILDCARD. El marco no se puede romper.",
+  "Modos: toca la tirita delgada de la parte de arriba de la cara de servicio (encima del marco) para cambiar: FILTER -> WILDCARD -> AUTO -> BYPASS -> FILTER. El chat te dice en cuál quedó.",
+  "FILTER = solo el item del marco. Las herramientas y armaduras cuentan aunque estén gastadas o encantadas; las pociones cuentan por su efecto; los libros encantados por sus encantamientos (sin importar el nivel).",
+  "WILDCARD = agarra TODO lo que los demás no agarraron. Es el modo con el que nace un Sorter recién puesto.",
+  "AUTO = agarra los items que YA hay en su cofre. Mete uno de cada cosa en el cofre y el Sorter 'aprende' qué guardar. Necesita un cofre/barril/shulker pegado enfrente.",
+  "BYPASS = apagado, deja pasar todo.",
+  "Prioridad: primero los FILTER que coincidan, luego los AUTO y al final los WILDCARD. Lo que nadie agarra sigue su camino por las tolvas normales.",
+  "Es rapidísimo: cada torre de Sorters puede mover hasta 16 items por tick (las tolvas normales mueven 2.5 por segundo).",
+  "Redstone: si le das corriente a un Sorter, ese Sorter se pausa (los demás siguen). Si la tolva de arriba está bloqueada con redstone, se pausa toda la torre. Collector con corriente deja de recibir; Receiver con corriente deja de soltar (pero sigue juntando).",
+  "Enlazar Collector con Receiver: al poner un Collector queda 'seleccionado'; luego toca (sin agacharte) el Receiver y quedan enlazados. Para enlazar uno que ya estaba puesto, tócalo primero a él y después al Receiver. Varios Collectors pueden ir a un mismo Receiver.",
+  "Tocarlos (sin agacharte) te muestra su estado en el chat: cuántos items hay en fila, si está en pausa, cuánto ha pasado. Agachado puedes poner tolvas o bloques pegados a ellos sin activar nada.",
+  "La 'tubería' no tiene límite de distancia y funciona aunque el Collector y el Receiver no estén cargados al mismo tiempo: los items esperan en la fila (se guarda en el mundo). El código no revisa la dimensión, así que debería servir del Nether al mundo normal.",
+  "Un Sorter puede tener un Hart Collector enfrente en vez de cofre: así lo filtrado se va directo a otro lado del mapa.",
+  "Si rompes un Collector o un Receiver y lo vuelves a poner EN EL MISMO LUGAR, el enlace se recupera solo."
+ ],
+ "tips": [
+  "Para casuales: la forma más fácil es modo AUTO. Pon la fila de tolvas, un Sorter con cofre debajo de cada una, y en cada cofre mete 1 item de lo que quieres ahí (1 piedra, 1 tierra, 1 hierro...). Listo, se ordena solo.",
+  "Siempre pon un cofre al final de la fila de tolvas para lo que no se clasifique, o se tapa.",
+  "Un Sorter recién puesto está en WILDCARD y se come TODO: ponle filtro o cámbialo de modo antes de conectarle la tolva.",
+  "Granja lejana: pon un Collector en tu granja (con las tolvas apuntando hacia él) y el Receiver en tu base con una tolva y un cofre debajo. Ya no tienes que ir por las cosas.",
+  "En el cel la tirita de modos es delgada: apunta a la parte de arriba de la cara del marco, justo sobre el marco. Si tocas el marco con un item, lo pones de filtro.",
+  "Romper el Sorter te regresa el item del filtro."
+ ],
+ "ojo": [
+  "No tiene dueños: cualquiera puede cambiar tus filtros y modos, sacar el item del marco o tocar TU Collector y enlazarlo a SU Receiver (se llevaría lo de tu granja). Esto es grief: va contra las reglas.",
+  "Algunos items no pueden viajar por la fila del Collector: mapas llenos, libros encantados, estandartes, cohetes y otras cosas con datos especiales. Solo pasan si el Receiver está cargado y su fila vacía; si no, se quedan en la tolva de origen y la pueden TAPAR.",
+  "Si rompes un Receiver con items en fila y no lo vuelves a poner en el mismo lugar, esos items se quedan atorados en la fila.",
+  "Corre scripts cada tick por cada torre de Sorters y cada Collector/Receiver. Con muchísimos se puede alentar el server: entra en la regla de no pasarse de máquinas.",
+  "Todos los textos del addon (nombres de bloques y mensajes del chat) están en inglés."
+ ],
+ "conteo": "3 bloques (Sorter, Collector, Receiver), 3 recetas sin forma, 1 entidad auxiliar (muestra el filtro en Sorters viejos). Usa marcos de objeto vanilla como filtro. Capacidad de cada Receiver: 250,000 items en fila."
+}

@@ -1,0 +1,1424 @@
+{
+ "slug": "fabulous-furnished",
+ "nombre": "Fabulous Furniture",
+ "categoria": "construccion",
+ "lema": "Amuebla tu casa: cocina que sí cocina, baño, sala, luces y más",
+ "resumen": "Trae cientos de muebles y bloques decorativos en 14 maderas: sillas donde te sientas, gabinetes y refri que guardan cosas, estufa, sartén, olla, licuadora, tele, radio y luces con electricidad. Casi todo se craftea en un bloque nuevo, la Mesa de Taller. Además agrega herramientas para pintar muebles y cambiarle el diseño a tus tablones.",
+ "empezar": [
+  "Haz la Mesa de Taller en la mesa de crafteo normal: 1 lingote de hierro arriba a la izquierda y 3 tablones en un cuadrito de 2x2 (usa tablones de roble para ir a la segura).",
+  "Ponla en el piso y ábrela: funciona igual que la mesa de crafteo (3x3) pero ahí salen casi todos los muebles. Abre el libro de recetas para ver lo que puedes hacer con lo que traes.",
+  "Empieza por lo barato: sillas, mesas, estantes y gabinetes salen con tablones y palos. La madera de los tablones decide el color del mueble.",
+  "Toca una silla, taburete, sofá o banco con la mano vacía para sentarte. Salta para pararte.",
+  "Para cocinar: pon una Estufa, préndela con un encendedor y encima pon una Sartén o una Olla de Hierro.",
+  "Si quieres luz sin batallar, usa Linternas de Madera o la Lámpara de Feldespato: alumbran siempre. Las luces de techo, ventiladores, lámparas y teles necesitan electricidad (Generador + Wrench).",
+  "Haz el cincel (Woodwright Chisel) y tócale a tus tablones ya puestos para cambiarles el diseño."
+ ],
+ "grupos": [
+  {
+   "nombre": "Asientos (sillas, taburetes, sofás, bancos)",
+   "cuantos": 56,
+   "ejemplos": [
+    "Silla de Madera de Roble",
+    "Taburete de Madera de Roble",
+    "Sofá de Madera de Roble",
+    "Banco de Madera de Roble",
+    "Silla de Madera de Cerezo",
+    "Sofá de Madera de Roble Oscuro"
+   ],
+   "como_conseguir": "Mesa de Taller, con tablones (o losas) de la madera que quieras + palos; el sofá lleva además 1 lana. Toca con la mano vacía para sentarte."
+  },
+  {
+   "nombre": "Mesas",
+   "cuantos": 42,
+   "ejemplos": [
+    "Mesa de Madera de Roble",
+    "Mesa de Centro de Madera de Roble",
+    "Mesita de Noche de Madera de Roble",
+    "Mesa de Madera de Abedul"
+   ],
+   "como_conseguir": "Mesa de Taller: tablones + palos (la mesita de noche lleva un cofre y guarda cosas)."
+  },
+  {
+   "nombre": "Muebles de cocina",
+   "cuantos": 98,
+   "ejemplos": [
+    "Mostrador de Madera de Roble",
+    "Mostrador de Porcelana de Madera de Roble",
+    "Gabinete de Madera de Roble",
+    "Gabinete de Porcelana de Madera de Roble",
+    "Gabinete de Pared de Madera de Roble",
+    "Fregadero de Cocina de Porcelana de Roble",
+    "Tabla de Cortar de Madera de Roble"
+   ],
+   "como_conseguir": "Mesa de Taller. Los gabinetes llevan un cofre (guardan cosas). Los de porcelana y el fregadero piden Arcilla de Porcelana (cuarzo + arcilla + feldespato); el fregadero también un caldero."
+  },
+  {
+   "nombre": "Electrodomésticos y cocina que funciona",
+   "cuantos": 16,
+   "ejemplos": [
+    "Estufa",
+    "Sartén",
+    "Olla de Hierro",
+    "Tostadora",
+    "Licuadora",
+    "Máquina de Café",
+    "Mortero y Maja",
+    "Refrigerador Blanco",
+    "Refrigerador Negro",
+    "Plato Vacío"
+   ],
+   "como_conseguir": "Mesa de Taller, casi todo con hierro, redstone y vidrio. Los refris y el plato piden Arcilla de Porcelana."
+  },
+  {
+   "nombre": "Baño",
+   "cuantos": 6,
+   "ejemplos": [
+    "Inodoro",
+    "Lavabo de Baño",
+    "Lavabo de Baño con Gabinete",
+    "Lavabo de Pared de Baño",
+    "Portarrollos de Papel Higiénico",
+    "Bloque de Papel Higiénico"
+   ],
+   "como_conseguir": "Mesa de Taller. El inodoro y los lavabos piden Arcilla de Porcelana + caldero; el papel higiénico sale con papel."
+  },
+  {
+   "nombre": "Luces y electricidad",
+   "cuantos": 62,
+   "ejemplos": [
+    "Luz de Techo de Madera de Roble",
+    "Ventilador de Techo de Madera de Roble",
+    "Lámpara de Madera de Roble",
+    "Linterna de Madera de Roble",
+    "Lámpara de Feldespato",
+    "Generador de Energía",
+    "Interruptor Moderno",
+    "Tomacorriente"
+   ],
+   "como_conseguir": "Mesa de Taller (la Lámpara de Feldespato en la mesa de crafteo normal). Luces de techo, ventiladores y lámparas necesitan electricidad; las Linternas de Madera y la Lámpara de Feldespato alumbran solas."
+  },
+  {
+   "nombre": "Sala y entretenimiento",
+   "cuantos": 60,
+   "ejemplos": [
+    "TV Rústica de Madera de Roble",
+    "TV de Plasma",
+    "Radio Rústica de Roble",
+    "Laptop",
+    "Reloj de Pared de Roble",
+    "Espejo de Roble",
+    "Trampolín"
+   ],
+   "como_conseguir": "Mesa de Taller con tablones, vidrio y redstone. La tele necesita electricidad; la radio no."
+  },
+  {
+   "nombre": "Ventanas y telas",
+   "cuantos": 19,
+   "ejemplos": [
+    "Persianas de Madera de Roble",
+    "Cortinas Blancas",
+    "Alfombra Blanca",
+    "Mantel de Cuadros",
+    "Cojín Blanco"
+   ],
+   "como_conseguir": "Mesa de Taller: persianas con tablones + palos; cortinas, alfombra, mantel y cojines con lana o alfombra blanca. Se pueden pintar con pincel."
+  },
+  {
+   "nombre": "Repisas y decoración",
+   "cuantos": 50,
+   "ejemplos": [
+    "Estante de Madera de Roble",
+    "Estantes de Madera de Roble",
+    "Maceta Colgante de Roble",
+    "Maceta",
+    "Libros Apilados",
+    "Papeles Apilados",
+    "Plano",
+    "Papelera",
+    "Gnomo de Jardín",
+    "Cuerda"
+   ],
+   "como_conseguir": "Mesa de Taller (el Gnomo y la Cuerda en la mesa de crafteo normal). A las macetas les puedes poner flores, arbolitos y arbustos de moras."
+  },
+  {
+   "nombre": "Exterior y estructura (barandales, escaleras, vigas)",
+   "cuantos": 98,
+   "ejemplos": [
+    "Valla de Terraza de Madera de Roble",
+    "Valla de Jardín de Roble",
+    "Escaleras de Madera de Roble",
+    "Marcos de Madera de Roble",
+    "Soporte Horizontal de Madera de Roble",
+    "Soporte Horizontal Medio de Madera de Roble",
+    "Placa de Soporte de Madera de Roble"
+   ],
+   "como_conseguir": "Mesa de Taller con tablones y palos; salen de 2 a 4 por crafteo."
+  },
+  {
+   "nombre": "Tablones decorativos (se hacen con el cincel)",
+   "cuantos": 98,
+   "ejemplos": [
+    "Tablones Grandes de Madera de Roble",
+    "Tablones Cincelados de Madera de Roble",
+    "Tablones de Azulejos de Madera de Roble",
+    "Tablones Lisos de Roble de Madera",
+    "Tablones Lisos en Zigzag de Roble de Madera",
+    "Tablones Grandes Dobles de Roble de Madera",
+    "Madera Lisa de Roble"
+   ],
+   "como_conseguir": "No tienen receta: pon tablones normales y tócalos con el Woodwright Chisel para ir cambiando el diseño. La Madera Lisa también sale en la Mesa de Taller con madera descortezada (1 = 4)."
+  },
+  {
+   "nombre": "Porcelana y feldespato",
+   "cuantos": 14,
+   "ejemplos": [
+    "Azulejos de Porcelana",
+    "Azulejos Pequeños de Porcelana",
+    "Pilar de Porcelana",
+    "Porcelana Cincelada",
+    "Azulejos de Porcelana Negra",
+    "Piso de Cocina",
+    "Bloque de Feldespato",
+    "Bloque de Feldespato Cincelado"
+   ],
+   "como_conseguir": "Arcilla de Porcelana (Mesa de Taller) → horno → Azulejo de Porcelana; 4 azulejos = 4 Azulejos de Porcelana; los demás diseños con el cincel. El Feldespato se mina en cuevas; el bloque cincelado sale en la cortadora de piedra."
+  },
+  {
+   "nombre": "Madera de Ceniza (madera nueva)",
+   "cuantos": 9,
+   "ejemplos": [
+    "Tronco de Ceniza",
+    "Madera de Ceniza",
+    "Tablones de Ceniza",
+    "Losa de Ceniza",
+    "Escaleras de Ceniza",
+    "Puerta de Ceniza",
+    "Trampilla de Ceniza"
+   ],
+   "como_conseguir": "Mete troncos al ahumador o al alto horno y salen Troncos de Ceniza; de ahí tablones y todo lo demás en la mesa de crafteo normal. Con esos tablones también salen muebles color ceniza."
+  },
+  {
+   "nombre": "Decoración de temporada (otoño, Halloween, Navidad)",
+   "cuantos": 13,
+   "ejemplos": [
+    "Calabaza Pequeña",
+    "Calabaza Alta",
+    "Calabaza Pequeña Blanca",
+    "Calabazas de Otoño",
+    "Lápida",
+    "Lápida de Pie",
+    "Bastón de Caramelo",
+    "Corona de Navidad",
+    "Bloque de Luces de Navidad",
+    "Calcetines de Navidad",
+    "Pavo Cocido",
+    "Caja de Regalo Blanca"
+   ],
+   "como_conseguir": "Mesa de Taller: calabazas con calabazas, lápidas con piedra, Navidad con hilo, tinte rojo, hojas de abeto y glowstone. Las calabazas se tallan con tijeras y se prenden con encendedor."
+  },
+  {
+   "nombre": "Pintura",
+   "cuantos": 34,
+   "ejemplos": [
+    "Cubo de Pintura Vacío",
+    "Cubo de Pintura Roja",
+    "Empty brush",
+    "Brush with red paint",
+    "Brush with white paint"
+   ],
+   "como_conseguir": "Cubo de Pintura Vacío (5 de hierro) y Empty brush (lana + 2 palos) en la Mesa de Taller. Toca el cubo con un tinte para llenarlo y luego mete el pincel."
+  },
+  {
+   "nombre": "Herramientas y utensilios",
+   "cuantos": 12,
+   "ejemplos": [
+    "Woodwright Chisel",
+    "Workshop Hammer",
+    "Wrench",
+    "Spatula",
+    "Cuchillo de Hierro",
+    "Cuchillo de Diamante",
+    "Tenedor",
+    "Cuchara de Madera",
+    "Maja"
+   ],
+   "como_conseguir": "Mesa de Taller, con hierro, pepitas de hierro y palos (los cuchillos también en oro, diamante y netherita)."
+  },
+  {
+   "nombre": "Comida y bebidas",
+   "cuantos": 20,
+   "ejemplos": [
+    "Rebanada de Pan",
+    "Rebanada de Pan Tostada",
+    "Rebanada de Pan (Mermelada de Bayas Dulces)",
+    "Mermelada de Bayas Dulces",
+    "Panqueque",
+    "Gofre",
+    "Taza de Café",
+    "Licuados (smoothies)",
+    "Harina",
+    "Aceite Vegetal",
+    "Carne Congelada"
+   ],
+   "como_conseguir": "Se hacen con los aparatos: tostadora, licuadora, máquina de café, mortero, olla y tabla de cortar. Panqueque y gofre en la mesa de crafteo normal."
+  }
+ ],
+ "items": [
+  {
+   "id": "ff:chisel",
+   "nombre": "Woodwright Chisel",
+   "que_hace": "Cincel. Tócale a tablones ya puestos (de cualquier madera vanilla o de ceniza) y cambian al siguiente diseño: grandes, cincelados, de azulejos, lisos, en zigzag, grandes dobles o madera lisa. Agachado + tocar un diseño lo deja seleccionado y todos los que toques quedan iguales; agachado + usarlo al aire quita la selección. También cambia los azulejos de porcelana. Aguanta 250 usos.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     " L ",
+     " W ",
+     " W "
+    ],
+    "clave": {
+     "L": "minecraft:iron_nugget",
+     "W": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:chisel",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:carpentry_hammer",
+   "nombre": "Workshop Hammer",
+   "que_hace": "Martillo de carpintería. Toca Marcos de Madera o Tablones Cincelados para cambiarles el dibujo, y en el Gnomo de Jardín le cambia el modelo. Aguanta 250 usos.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "LLS",
+     " W ",
+     " W "
+    ],
+    "clave": {
+     "L": "minecraft:iron_nugget",
+     "S": "minecraft:iron_ingot",
+     "W": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:carpentry_hammer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:wrench",
+   "nombre": "Wrench",
+   "que_hace": "Llave para la electricidad: toca un bloque (Generador, Interruptor o Tomacorriente) y luego otro para conectarlos con cables invisibles.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "I I",
+     " S",
+     " S "
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "S": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:wrench",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:spatula",
+   "nombre": "Spatula",
+   "que_hace": "Espátula para voltear la comida en la Sartén cuando te avisa. Si no la volteas, no se termina de cocinar.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "  I",
+     " W ",
+     "W  "
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "W": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:spatula",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:iron_knife",
+   "nombre": "Cuchillo de Hierro",
+   "que_hace": "Corta lo que pongas en la Tabla de Cortar (pan, sandía, caña, flores...). También pega (4 de daño). Hay de oro (3), diamante (5) y netherita (6) con la misma forma.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     " S",
+     "SS",
+     " W"
+    ],
+    "clave": {
+     "S": "minecraft:iron_ingot",
+     "W": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:iron_knife",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:fork",
+   "nombre": "Tenedor",
+   "que_hace": "Sirve para comerte los panqueques y gofres que pusiste como bloque. NO lo metas al tomacorriente.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "S",
+     "W"
+    ],
+    "clave": {
+     "S": "minecraft:iron_ingot",
+     "W": "minecraft:iron_nugget"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:fork",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:wooden_tablespoon",
+   "nombre": "Cuchara de Madera",
+   "que_hace": "Para menear la Olla de Hierro cuando el guisado te lo pide; si no, no avanza.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     " I ",
+     " S",
+     " S "
+    ],
+    "clave": {
+     "I": "minecraft:planks",
+     "S": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:wooden_tablespoon",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ef:brush_empty",
+   "nombre": "Empty brush",
+   "que_hace": "Pincel. Mételo a un Cubo de Pintura de color y se vuelve pincel de ese color; con él pintas sofás, sillas y taburetes con cojín, lámparas, persianas, estantes, alfombras, cortinas, manteles y azulejos. El pincel blanco quita la pintura. Mojarlo en un caldero con agua lo limpia.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "  W",
+     " S",
+     "S"
+    ],
+    "clave": {
+     "W": "minecraft:wool",
+     "S": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ef:brush_empty",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:white_cushion",
+   "nombre": "Cojín Blanco",
+   "que_hace": "Tócale a una silla o taburete con él para ponerle cojín (agachado se lo quitas). Una silla sin cojín no se puede pintar.",
+   "como_conseguir": "Mesa de Taller (2 lanas = 4 cojines)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "PP"
+    ],
+    "clave": {
+     "P": "minecraft:wool"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:white_cushion",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "ff:feldspar",
+   "nombre": "Feldespato",
+   "que_hace": "Mineral nuevo. Sirve para la Arcilla de Porcelana (cocina y baño), la Lámpara de Feldespato y como combustible del Generador. 9 hacen un Bloque de Feldespato.",
+   "como_conseguir": "Minando Mineral de Feldespato en cuevas (suelta 1 a 4)",
+   "receta": null
+  },
+  {
+   "id": "ff:porcelain_clay",
+   "nombre": "Arcilla de Porcelana",
+   "que_hace": "La base de todo lo de porcelana: inodoro, lavabos, fregaderos, refris, mostradores y gabinetes de porcelana, tazas, platos, interruptor. Hornéala para sacar Azulejo de Porcelana. Con tinte negro sale la versión negra.",
+   "como_conseguir": "Mesa de Taller (sale x4)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "SW",
+     "WF"
+    ],
+    "clave": {
+     "S": "minecraft:quartz",
+     "W": "minecraft:clay_ball",
+     "F": "ff:feldspar"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:porcelain_clay",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "ff:porcelain_tile",
+   "nombre": "Azulejo de Porcelana",
+   "que_hace": "4 en la Mesa de Taller hacen 4 bloques de Azulejos de Porcelana; 1 negro + 1 blanco hacen Piso de Cocina.",
+   "como_conseguir": "Horno",
+   "receta": {
+    "tipo": "horno",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "ff:porcelain_clay"
+    ],
+    "resultado": {
+     "id": "ff:porcelain_tile",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:flour",
+   "nombre": "Harina",
+   "que_hace": "Para panqueques y gofres.",
+   "como_conseguir": "Pon trigo en el Mortero y Maja y tócalo con la Maja",
+   "receta": null
+  },
+  {
+   "id": "ff:vegetable_oil",
+   "nombre": "Aceite Vegetal",
+   "que_hace": "Hay que echárselo a la Sartén antes de cocinar.",
+   "como_conseguir": "Olla de Hierro sobre estufa prendida + cubeta de agua + cualquier flor; salen 3 botellas (sácalas con botellas de vidrio)",
+   "receta": null
+  },
+  {
+   "id": "ff:bread_slice",
+   "nombre": "Rebanada de Pan",
+   "que_hace": "Comida chica (2). Métela a la Tostadora para que llene el doble.",
+   "como_conseguir": "1 pan en la mesa de crafteo = 3 rebanadas (o 2 a 4 cortando pan en la tabla)",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "S"
+    ],
+    "clave": {
+     "S": "minecraft:bread"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:bread_slice",
+     "cantidad": 3
+    }
+   }
+  },
+  {
+   "id": "ff:bread_slice_toasted",
+   "nombre": "Rebanada de Pan Tostada",
+   "que_hace": "Llena 4 de comida y mucha saturación. Con mermelada se vuelve Pan con Mermelada (llena 8).",
+   "como_conseguir": "Tostadora",
+   "receta": null
+  },
+  {
+   "id": "ff:sweet_berries_jam",
+   "nombre": "Mermelada de Bayas Dulces",
+   "que_hace": "Para untar pan tostado en la Tabla de Cortar. También hay de Bayas Luminosas.",
+   "como_conseguir": "Licuadora con 2 bayas iguales; recógela con un Frasco de Vidrio",
+   "receta": null
+  },
+  {
+   "id": "ff:pancake",
+   "nombre": "Panqueque",
+   "que_hace": "Comida (6). Se come directo o se pone como bloque (hasta 3 apilados, mejor sobre un Plato Vacío) y te lo comes a mordidas con el Tenedor. El Gofre es igual.",
+   "como_conseguir": "Mesa de crafteo normal",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "FCF",
+     "MDM"
+    ],
+    "clave": {
+     "F": "minecraft:sugar",
+     "C": "minecraft:egg",
+     "M": "ff:flour",
+     "D": "minecraft:milk_bucket"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:pancake",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:glass_cup",
+   "nombre": "Vaso de Vidrio",
+   "que_hace": "Para sacar el licuado de la Licuadora.",
+   "como_conseguir": "Mesa de Taller (sale x2)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "S S",
+     " S "
+    ],
+    "clave": {
+     "S": "minecraft:glass"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:glass_cup",
+     "cantidad": 2
+    }
+   }
+  },
+  {
+   "id": "ff:glass_jar",
+   "nombre": "Frasco de Vidrio",
+   "que_hace": "Recoge la mermelada de la licuadora. Puesto como bloque guarda hasta 4 galletas.",
+   "como_conseguir": "Mesa de Taller (sale x2)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "S S",
+     "SSS"
+    ],
+    "clave": {
+     "S": "minecraft:glass"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:glass_jar",
+     "cantidad": 2
+    }
+   }
+  },
+  {
+   "id": "ff:coffee_cup",
+   "nombre": "Taza de Café",
+   "que_hace": "Bebida: 6 de comida y un empujón de saturación; te deja la taza vacía. Agachado y usándola la avientas (de broma).",
+   "como_conseguir": "Máquina de Café con granos de cacao; se sirve en una Taza de Café (Vacía), que sale con 3 Arcillas de Porcelana en la Mesa de Taller",
+   "receta": null
+  },
+  {
+   "id": "ff:rope",
+   "nombre": "Cuerda",
+   "que_hace": "Cuélgala de un bloque y tócala con más cuerda para alargarla hacia abajo; agachado y tocándola la recoges toda. Se puede trepar: salta para subir, agáchate para quedarte quieto; cerca de ella caes lento.",
+   "como_conseguir": "Mesa de crafteo normal (1 hilo = 1 cuerda)",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "S"
+    ],
+    "clave": {
+     "S": "minecraft:string"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:rope",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "bloques": [
+  {
+   "id": "ff:workshop_table",
+   "nombre": "Mesa de Taller",
+   "que_hace": "LA mesa de este addon: una mesa de crafteo 3x3 donde salen casi todos los muebles (545 recetas).",
+   "como_conseguir": "Mesa de crafteo normal",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "PS",
+     "SS"
+    ],
+    "clave": {
+     "P": "minecraft:iron_ingot",
+     "S": "minecraft:planks"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:workshop_table",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:stove",
+   "nombre": "Estufa",
+   "que_hace": "Préndela con un encendedor (no gasta carbón) y pon encima una Sartén o una Olla de Hierro. Agachado y tocándola la apagas.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     " S ",
+     "SCS",
+     " S "
+    ],
+    "clave": {
+     "S": "minecraft:iron_ingot",
+     "C": "minecraft:furnace"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:stove",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:pan",
+   "nombre": "Sartén",
+   "que_hace": "Sobre estufa prendida: échale Aceite Vegetal, luego un stack entero de carne, pescado, papa o alga crudos y se cocina TODO de una. A medio camino voltéalo con la Spatula; cuando esté listo sácalo con la mano vacía. Si te tardas se quema y te da carbón.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "SSG"
+    ],
+    "clave": {
+     "S": "minecraft:iron_ingot",
+     "G": "minecraft:oak_planks"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:pan",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:iron_pot",
+   "nombre": "Olla de Hierro",
+   "que_hace": "Sobre estufa prendida y con una cubeta de agua hace 3 porciones de: estofado de conejo (conejo cocido + zanahoria + champiñón + papa), estofado de champiñones (champiñón café + rojo), sopa de betabel (1 betabel) o Aceite Vegetal (cualquier flor). A la mitad pide que lo menees con la Cuchara de Madera. Sácalo con tazones (o botellas para el aceite).",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "I I",
+     "III"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:iron_pot",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:wooden_cutting_board_oak",
+   "nombre": "Tabla de Cortar de Madera de Roble",
+   "que_hace": "Pon algo encima (tocando la cara de arriba) y córtalo con un cuchillo: pan → 2-4 rebanadas, bloque de sandía → 4-6 rebanadas, caña → 2-4 azúcar, flores → tintes, telaraña → hilo, pasto → semillas. Pan tostado encima + mermelada en la mano izquierda + cuchillo = Pan con Mermelada. Con la mano vacía recuperas lo que pusiste.",
+   "como_conseguir": "Mesa de Taller (hay de las 14 maderas)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "SS"
+    ],
+    "clave": {
+     "S": "minecraft:oak_slab"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:wooden_cutting_board_oak",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:toaster",
+   "nombre": "Tostadora",
+   "que_hace": "Métele 1 o 2 Rebanadas de Pan, agáchate y tócala: al rato saltan las tostadas.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "SPS"
+    ],
+    "clave": {
+     "S": "minecraft:iron_ingot",
+     "P": "minecraft:redstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:toaster",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:blender",
+   "nombre": "Licuadora",
+   "que_hace": "Échale 2 frutas o verduras distintas (manzana, zanahoria, sandía, papa, betabel, bayas, cacao, fruta coral, pastel, manzana o zanahoria doradas...) y sácalo con un Vaso de Vidrio: licuado que llena y da efectos. Extras opcionales: azúcar (velocidad), redstone (+30 s de efecto), polvo de glowstone (+1 nivel). Con 2 bayas iguales hace mermelada (sácala con Frasco de Vidrio). Con una cubeta la vacías. No necesita electricidad.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     " X ",
+     "SPS"
+    ],
+    "clave": {
+     "X": "minecraft:glass",
+     "S": "minecraft:iron_ingot",
+     "P": "minecraft:redstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:blender",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:coffee_machine",
+   "nombre": "Máquina de Café",
+   "que_hace": "Ponle un Frasco de Vidrio para Café (Vacío), échale granos de cacao, espera a que se llene y sirve con una Taza de Café (Vacía). Agachado le sacas el frasco.",
+   "como_conseguir": "Mesa de Taller (el frasco: 5 vidrios + tinte negro, salen 2)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "SCS",
+     "SPS"
+    ],
+    "clave": {
+     "S": "minecraft:iron_ingot",
+     "C": "minecraft:black_dye",
+     "P": "minecraft:redstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:coffee_machine",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:mortar_and_pestle",
+   "nombre": "Mortero y Maja",
+   "que_hace": "Pon trigo (→ Harina) o caña de azúcar (→ azúcar) y tócalo con la Maja. Un ingrediente a la vez.",
+   "como_conseguir": "Mesa de Taller (la Maja: 1 piedra)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "WIW",
+     "WWW"
+    ],
+    "clave": {
+     "I": "ff:pestle",
+     "W": "minecraft:stone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:mortar_and_pestle",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:fridge_white",
+   "nombre": "Refrigerador Blanco",
+   "que_hace": "Mide 2 bloques (necesita aire arriba). Abajo guarda 28 cosas; arriba el congelador (5 espacios) convierte la carne y el pescado crudos en congelados. Lo congelado se vuelve a crudo en la Sartén. También hay negro (con Arcilla de Porcelana Negra).",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "III",
+     "IDS",
+     "III"
+    ],
+    "clave": {
+     "I": "ff:porcelain_clay",
+     "D": "minecraft:chest",
+     "S": "minecraft:iron_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:fridge_white",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:wooden_cabinet_oak",
+   "nombre": "Gabinete de Madera de Roble",
+   "que_hace": "Guarda cosas: 2 compartimentos de 5 espacios (arriba y abajo). Tocar la puerta la abre. Tócalo con tablones de otra madera para cambiarle la cubierta (agachado con la mano vacía se la quitas). Si lo rompes suelta todo lo de adentro. Igual: Gabinete de Pared, Gabinete de Porcelana y Mesita de Noche.",
+   "como_conseguir": "Mesa de Taller (hay de las 14 maderas)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "SSS",
+     "SCS",
+     "SSS"
+    ],
+    "clave": {
+     "S": "minecraft:oak_planks",
+     "C": "minecraft:chest"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:wooden_cabinet_oak",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:kitchen_sink_marble_oak",
+   "nombre": "Fregadero de Cocina de Porcelana de Roble",
+   "que_hace": "Tócalo para abrir la llave; con la llave abierta tócalo con una cubeta vacía y te da una cubeta de agua. Agua infinita en tu casa. Los Lavabos del baño hacen lo mismo.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "SWS",
+     "CCC"
+    ],
+    "clave": {
+     "W": "minecraft:cauldron",
+     "C": "ff:porcelain_clay",
+     "S": "minecraft:oak_planks"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:kitchen_sink_marble_oak",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:toilet",
+   "nombre": "Inodoro",
+   "que_hace": "Te sientas tocándolo. Agachado y tocándolo: abre la tapa, jala la cadena (con sonido) y la cierra.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "F ",
+     "FCF",
+     "FF "
+    ],
+    "clave": {
+     "F": "ff:porcelain_clay",
+     "C": "minecraft:cauldron"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:toilet",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:wooden_oak_chair",
+   "nombre": "Silla de Madera de Roble",
+   "que_hace": "Tócala con la mano vacía y te sientas; salta para pararte. Ponle un Cojín Blanco y luego píntalo con un pincel.",
+   "como_conseguir": "Mesa de Taller (hay de las 14 maderas)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "S  ",
+     "SS ",
+     "LL "
+    ],
+    "clave": {
+     "S": "minecraft:oak_planks",
+     "L": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:wooden_oak_chair",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ef:wooden_oak_couch",
+   "nombre": "Sofá de Madera de Roble",
+   "que_hace": "Para sentarse (tócalo con la mano vacía). Se puede pintar con pincel.",
+   "como_conseguir": "Mesa de Taller (hay de las 14 maderas)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "SWS",
+     "LSL"
+    ],
+    "clave": {
+     "W": "minecraft:wool",
+     "S": "minecraft:oak_planks",
+     "L": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ef:wooden_oak_couch",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:generator",
+   "nombre": "Generador de Energía",
+   "que_hace": "El corazón de la electricidad. Ábrelo y pon combustible en su ranura: carbón o carbón vegetal, bloque de carbón, cubeta de lava, vara o polvo de blaze, o feldespato (una estrella del Nether = energía infinita). Préndelo/apágalo con el botón de su menú. Se conecta (con el Wrench) a interruptores y tomacorrientes; aguanta 8 conexiones. Gasta 1 de energía por conexión cada 2 segundos: un carbón con 1 conexión dura casi 4 horas.",
+   "como_conseguir": "Mesa de Taller (sin forma)",
+   "receta": {
+    "tipo": "sin_forma",
+    "estacion": "ff:workshop_table",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:iron_block",
+     "minecraft:iron_ingot",
+     "minecraft:iron_ingot",
+     "minecraft:iron_ingot",
+     "minecraft:iron_ingot",
+     "minecraft:iron_ingot",
+     "minecraft:lightning_rod",
+     "minecraft:lightning_rod",
+     "minecraft:redstone"
+    ],
+    "resultado": {
+     "id": "ff:generator",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:modern_switch",
+   "nombre": "Interruptor Moderno",
+   "que_hace": "Va conectado al Generador y prende/apaga hasta 10 Luces de Techo o Ventiladores de Techo. Agachado con la mano vacía ves y quitas sus conexiones.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     " I ",
+     " R ",
+     " I "
+    ],
+    "clave": {
+     "I": "ff:porcelain_clay",
+     "R": "minecraft:redstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:modern_switch",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:outlet",
+   "nombre": "Tomacorriente",
+   "que_hace": "Va conectado al Generador y le da luz a Lámparas de Madera y teles. Ya conectados, toca la lámpara o la tele para prenderla.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "SP"
+    ],
+    "clave": {
+     "S": "minecraft:redstone",
+     "P": "minecraft:quartz"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:outlet",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:ceiling_light_oak",
+   "nombre": "Luz de Techo de Madera de Roble",
+   "que_hace": "Luz que cuelga del techo (alumbra 12). Necesita Interruptor conectado a un Generador con energía. El Ventilador de Techo funciona igual y además gira.",
+   "como_conseguir": "Mesa de Taller (hay de las 14 maderas)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "S",
+     "C"
+    ],
+    "clave": {
+     "S": "minecraft:oak_planks",
+     "C": "minecraft:glowstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:ceiling_light_oak",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:lamp_off_oak",
+   "nombre": "Lámpara de Madera de Roble",
+   "que_hace": "Lámpara de pie (alumbra 13 prendida). Se apilan para hacerlas más altas y se pintan con pincel. Necesita Tomacorriente con electricidad.",
+   "como_conseguir": "Mesa de Taller (hay de las 14 maderas)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "W W",
+     "WCW",
+     " S "
+    ],
+    "clave": {
+     "W": "minecraft:white_wool",
+     "C": "minecraft:glowstone",
+     "S": "minecraft:oak_planks"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:lamp_off_oak",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:wooden_lantern_oak",
+   "nombre": "Linterna de Madera de Roble",
+   "que_hace": "Alumbra siempre (13), sin electricidad. La opción fácil.",
+   "como_conseguir": "Mesa de Taller (hay de las 14 maderas)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     " N ",
+     "NTN",
+     " P "
+    ],
+    "clave": {
+     "N": "minecraft:iron_nugget",
+     "T": "minecraft:torch",
+     "P": "minecraft:oak_planks"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:wooden_lantern_oak",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:feldspar_lamp",
+   "nombre": "Lámpara de Feldespato",
+   "que_hace": "Bloque que alumbra al máximo (15) siempre. Con tinte blanco sale la versión blanca.",
+   "como_conseguir": "Mesa de crafteo normal",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " W ",
+     "WFW",
+     " W "
+    ],
+    "clave": {
+     "F": "minecraft:redstone_lamp",
+     "W": "ff:feldspar"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:feldspar_lamp",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:wooden_rustic_oak_tv",
+   "nombre": "TV Rústica de Madera de Roble",
+   "que_hace": "Tele que se prende con Tomacorriente + Generador. El canal cambia con el clima: soleado, lluvia, tormenta o nieve. También hay TV de Plasma (con concreto negro).",
+   "como_conseguir": "Mesa de Taller (hay de las 14 maderas)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "WPW",
+     "WSW",
+     " W "
+    ],
+    "clave": {
+     "P": "minecraft:glass",
+     "S": "minecraft:redstone",
+     "W": "minecraft:oak_planks"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:wooden_rustic_oak_tv",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:rustic_radio_oak",
+   "nombre": "Radio Rústica de Roble",
+   "que_hace": "Tócala y escoge cualquiera de los 20 discos de música del juego (no necesitas tenerlos). Se oye a 25 bloques. Agachado y tocándola la apagas. No necesita electricidad.",
+   "como_conseguir": "Mesa de Taller (hay de las 14 maderas)",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "PPP",
+     "RIG",
+     "P P"
+    ],
+    "clave": {
+     "P": "minecraft:oak_planks",
+     "R": "minecraft:redstone",
+     "I": "minecraft:iron_nugget",
+     "G": "minecraft:glass_pane"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:rustic_radio_oak",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:trampoline",
+   "nombre": "Trampolín",
+   "que_hace": "Rebotas, y cada rebote seguido te avienta más alto. Se juntan varios para hacer uno grande y se pinta.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "PSP",
+     "W W"
+    ],
+    "clave": {
+     "P": "minecraft:string",
+     "S": "minecraft:slime",
+     "W": "minecraft:iron_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:trampoline",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:garden_gnome",
+   "nombre": "Gnomo de Jardín",
+   "que_hace": "Tócalo y te dice una frase (en inglés). A veces te regala algo (pan, semillas, hierro, oro, esmeralda, perla, manzana dorada y hasta un diamante), a veces te da un efecto bueno (velocidad, fuerza, visión nocturna...) y a veces te hace maldades: ceguera, levitación, veneno, te avienta para arriba, te explota (no rompe bloques) o cambia el clima para todo el server. También llama a sus amigos (aparecen más gnomos). Con el Workshop Hammer le cambias el modelo. Si le pegas con una flecha se rompe.",
+   "como_conseguir": "Mesa de crafteo normal (la lana de arriba puede ser roja, rosa, naranja o verde lima)",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " R ",
+     "TCT",
+     "BBB"
+    ],
+    "clave": {
+     "R": "minecraft:red_wool",
+     "T": "minecraft:hardened_clay",
+     "C": "minecraft:clay_ball",
+     "B": "minecraft:brick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:garden_gnome",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "sd:gift_box_white",
+   "nombre": "Caja de Regalo Blanca",
+   "que_hace": "Guarda 5 cosas. Al romperla se queda todo adentro (la caja dice de quién es): ponla en otro lado y sale lo que guardaste. Ideal para regalarle algo a un camarada. Se puede pintar.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "SSS",
+     "SCS",
+     "SSS"
+    ],
+    "clave": {
+     "S": "minecraft:paper",
+     "C": "minecraft:chest"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "sd:gift_box_white",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:paperbin",
+   "nombre": "Papelera",
+   "que_hace": "Tócala con algo en la mano y lo borra (uno por toque). Sirve para tirar basura sin dejar items en el piso.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "S S",
+     " S "
+    ],
+    "clave": {
+     "S": "minecraft:iron_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:paperbin",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:paint_bucket_empty",
+   "nombre": "Cubo de Pintura Vacío",
+   "que_hace": "Ponlo en el piso y tócalo con un tinte: se llena de ese color (16 colores, 8 usos). Mete un Empty brush para pintar. Agachado, si no lo has usado, te regresa el tinte.",
+   "como_conseguir": "Mesa de Taller",
+   "receta": {
+    "tipo": "otro",
+    "estacion": "ff:workshop_table",
+    "patron": [
+     "W W",
+     "W W",
+     " W "
+    ],
+    "clave": {
+     "W": "minecraft:iron_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ff:paint_bucket_empty",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "ff:feldspar_ore",
+   "nombre": "Mineral de Feldespato",
+   "que_hace": "Mineral nuevo (también hay versión de pizarra profunda). Suelta 1 a 4 Feldespatos y experiencia.",
+   "como_conseguir": "Se genera en cuevas de todo el Overworld, desde la capa -64 hasta la 96, en vetas chicas. Solo en terreno nuevo.",
+   "receta": null
+  }
+ ],
+ "mecanicas": [
+  "Casi todo se craftea en la Mesa de Taller: 545 de sus 611 recetas. Funciona como la mesa de crafteo (3x3) y sale en el libro de recetas.",
+  "Cada mueble viene en 14 maderas: roble, abeto, abedul, jungla, acacia, roble oscuro, mangle, cerezo, roble pálido, carmesí, distorsionada, ceniza (nueva) y además arce y spicewood (ver dudas). La madera de la receta decide el color.",
+  "Sentarse: toca con la mano vacía (sin agacharte) sillas, taburetes, sofás, bancos o el inodoro. Para pararte, salta.",
+  "Cojín y pintura: ponle un Cojín Blanco a la silla o taburete; llena un Cubo de Pintura con un tinte, mete el pincel y pinta. Se pintan sofás, sillas y taburetes con cojín, lámparas, persianas, estantes, alfombras, cortinas, manteles, azulejos, trampolín y caja de regalo. El pincel blanco borra la pintura.",
+  "Guardar cosas: Gabinete y Mesita de Noche (2 x 5 espacios), Gabinete de Pared (5), Refrigerador (28 + congelador de 5), Caja de Regalo (5). Al romperlos sueltan todo; la Caja de Regalo se lo lleva adentro.",
+  "Cocina paso a paso: Estufa prendida con encendedor (no gasta combustible) → encima la Olla con agua y una flor → 3 Aceites Vegetales → Sartén encima de otra estufa → aceite → stack de comida cruda → voltear con Spatula → recoger con la mano vacía antes de que se queme.",
+  "La Sartén cocina cualquier carne o pescado crudo, papa y alga; también convierte carne podrida en cuero, rebanada de sandía en sandía reluciente y carne congelada en cruda. Si le metes comida ya cocida, la quema y te da carbón.",
+  "La Olla de Hierro hace estofado de conejo, estofado de champiñones, sopa de betabel o aceite vegetal; una cubeta de agua = 3 porciones. A la mitad hay que menearla con la Cuchara de Madera y se saca con tazones. Si la dejas mucho tiempo, se quema (carbón vegetal).",
+  "Mortero y Maja: trigo → Harina, caña → azúcar. Tostadora: pan rebanado → tostado. Máquina de Café: cacao → café. Licuadora: 2 frutas → licuado con efectos, o 2 bayas iguales → mermelada.",
+  "Licuados: zanahoria dorada = visión nocturna, manzana dorada = regeneración, carne podrida = hambre, azúcar = velocidad, fruta coral = te teletransporta cerca. Redstone le suma 30 s y glowstone le sube un nivel. Entre más alimento lleve, más saturación da.",
+  "Tabla de Cortar + cuchillo: pan, sandía, caña, flores, telaraña, pasto, raíces de mangle y más se vuelven rebanadas, azúcar, tintes, hilo, semillas o palos. Pan tostado + mermelada en la mano izquierda = Pan con Mermelada.",
+  "Electricidad: Generador (con carbón y prendido) → con el Wrench tócalo y luego toca un Interruptor Moderno o un Tomacorriente para conectarlos → con el Wrench conecta el Interruptor a luces y ventiladores de techo, y el Tomacorriente a lámparas y teles → ya sin Wrench, toca el interruptor, la lámpara o la tele para prenderla. Solo funciona en el Overworld.",
+  "Agua infinita: abre la llave de un fregadero o lavabo y tócalo con una cubeta vacía.",
+  "El Woodwright Chisel cambia el diseño de tablones puestos (7 diseños por madera) y de los azulejos de porcelana (4 diseños). El Workshop Hammer cambia el dibujo de los Marcos de Madera y Tablones Cincelados.",
+  "Persianas, cortinas, puertas y trampillas nuevas se abren y cierran tocándolas. Las cortinas de al lado se abren juntas.",
+  "Gabinetes: tócalos con tablones de otra madera y les cambias la cubierta (agachado con la mano vacía la quitas).",
+  "Radio Rústica: menú con 20 discos del juego, se oye a 25 bloques. Tele: el canal cambia solo según el clima. Laptop: tócala para prenderla y escoger una 'app' (puro adorno). Reloj de Pared: hace tic-tac cuando estás cerca.",
+  "Cuerda: se alarga hacia abajo tocándola con más cuerda, se trepa (salta para subir) y cerca de ella caes lento.",
+  "Madera de Ceniza: troncos al ahumador o alto horno → Tronco de Ceniza. Además, un tronco que queda junto a fuego cerca de un jugador se vuelve Tronco de Ceniza solito.",
+  "Calabazas decorativas: con tijeras las tallas y con encendedor las prendes, como calabaza de Halloween.",
+  "Macetas (normal y colgante): ponles flores, arbolitos, azalea o arbustos de bayas.",
+  "Gnomo de Jardín: cada toque es una frase al azar (más de 360); unas 40 hacen algo, bueno o malo."
+ ],
+ "tips": [
+  "Primero la Mesa de Taller: sin ella no sale casi nada. Es barata (1 hierro + 3 tablones).",
+  "Cuando una receta pide 'tablones' o 'lana' en general (Mesa de Taller, Cuchara de Madera, Cojín, Pincel, Sofá), usa tablones de roble y lana blanca para ir a la segura.",
+  "La Sartén cocina un stack completo de una vez y sin carbón: más rápido que un horno. Truco: carne podrida → cuero.",
+  "Pan rinde más: 1 pan = 3 rebanadas; tostadas llenan 4 cada una y con mermelada 8 cada una.",
+  "La sopa de betabel en la Olla pide solo 1 betabel por 3 sopas (normal son 6 betabeles por una).",
+  "Cortar caña en la Tabla de Cortar da 2 a 4 azúcares en vez de 1.",
+  "¿No quieres batallar con cables? Linternas de Madera (luz 13) y Lámpara de Feldespato (luz 15) alumbran siempre.",
+  "Para cocina y baño bonitos necesitas Arcilla de Porcelana: cuarzo del Nether + 2 bolas de arcilla + 1 feldespato. Junta cuarzo cuando vayas al Nether.",
+  "El fregadero te da agua infinita sin hacer pozo.",
+  "La Caja de Regalo es perfecta para dejarle una sorpresa a un camarada.",
+  "Con el cincel, agáchate y toca el diseño que te gustó: así todo lo que toques después queda igual y no tienes que dar vueltas.",
+  "Concursos de construcción: estos muebles hacen que tu casa se vea mucho más pro."
+ ],
+ "ojo": [
+  "NO metas el Tenedor al Tomacorriente: a los pocos segundos explota y prende fuego (no rompe bloques, pero el fuego quema tu casa de madera).",
+  "El Generador aguanta 8 conexiones. Si sigues intentando conectarle más, al 5º intento EXPLOTA, rompe bloques y prende fuego.",
+  "El Gnomo de Jardín puede hacerte maldades: ceguera, veneno, levitación, aventarte para arriba (cuidado con la caída) o explotarte. También cambia el clima para TODO el server (lluvia, tormenta o sol).",
+  "La Papelera borra para siempre lo que le metes. Fíjate qué traes en la mano.",
+  "La radio se oye a 25 bloques: no la dejes prendida pegada a la casa de otro.",
+  "Si dejas la comida mucho tiempo en la Sartén o la Olla, se quema y solo te da carbón.",
+  "Chimeneas: los troncos que quedan junto a fuego (estando tú cerca) se vuelven Tronco de Ceniza.",
+  "Caja de Regalo: solo recuerda el tipo, la cantidad, los encantamientos y la descripción de cada cosa. No metas mochilas, shulkers ni cosas con nombre: lo de adentro o el nombre se pierde.",
+  "El Mineral de Feldespato solo aparece en terreno nuevo (lugares que nadie había visitado antes de que se abriera el addon). Si no encuentras, ve a minar lejos.",
+  "La electricidad solo funciona en el Overworld.",
+  "Las luces de techo, ventiladores, lámparas de pie y teles NO prenden sin Generador con combustible.",
+  "(Para el admin) El Gnomo no tiene tiempo de espera: tocándolo muchas veces se sacan diamantes, manzanas doradas y hierro gratis, y además se multiplican los gnomos.",
+  "(Para el admin) La Tabla de Cortar y la Caja de Regalo regresan las herramientas como nuevas (no guardan el desgaste): sirven para reparar gratis.",
+  "(Para el admin) Apagar la Estufa con una botella de agua (o cualquier poción) te da una cubeta de hierro. Cortar un bloque de magma en la tabla da 9 cremas de magma (el bloque se hace con 4)."
+ ],
+ "conteo": "Unos 790 bloques (646 en el catálogo del juego) y 98 items (unos 30 son internos). 611 recetas: 545 en la Mesa de Taller, 61 en la mesa de crafteo normal, 2 de horno, 1 de ahumador, 1 de alto horno y 1 de cortadora de piedra. Cerca de 40 tipos de mueble en 14 maderas cada uno. No trae mobs ni estructuras: lo único que genera en el mundo es Mineral de Feldespato."
+}

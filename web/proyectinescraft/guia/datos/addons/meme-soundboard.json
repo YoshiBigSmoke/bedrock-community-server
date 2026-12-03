@@ -1,0 +1,115 @@
+{
+ "slug": "meme-soundboard",
+ "nombre": "Meme Soundboard",
+ "autor": "Flappyguy",
+ "categoria": "rol",
+ "lema": "Una botonera con 33 sonidos meme que oyen todos los que estén cerca",
+ "resumen": "Agrega una botonera (Meme Soundboard) que toca sonidos meme: Vine Boom, Fahhh!, la muerte de GTA V, 67, Tung Tung Tung Sahur y más. Lo oyen todos los jugadores cercanos. Puedes elegir el sonido, ponerlo en modo aleatorio y cambiarle la velocidad.",
+ "empezar": [
+  "Consigue 3 fragmentos de eco (salen en los cofres de las Ciudades Antiguas, en la Oscuridad Profunda).",
+  "En la mesa de crafteo pon los 3 fragmentos de eco en una columna (uno arriba de otro).",
+  "Agáchate y usa la botonera para abrir el menú y elegir un sonido.",
+  "Sin agacharte, úsala (toca / clic derecho) para tocar el sonido elegido."
+ ],
+ "grupos": [
+  {
+   "nombre": "Sonidos del menú",
+   "cuantos": 33,
+   "ejemplos": [
+    "Audience Clapping",
+    "Vine Boom",
+    "Fahhh!",
+    "Chinese Meme Ringtone",
+    "Oh My God",
+    "Wut Da Heeeell",
+    "Cat Laughing Sound",
+    "Sad Trumpet Meme",
+    "Oi Oi Oi",
+    "GTA V Death Sound",
+    "Rizz Sound Effect",
+    "67",
+    "Fart",
+    "Goofy Android Music",
+    "Wah Wah Wah",
+    "Drumroll Joke Sound",
+    "Auhhhhhh",
+    "Hell Naw",
+    "Oh My God Hell No!",
+    "Laughing",
+    "Victory!",
+    "TNT Explosion",
+    "Get Out!",
+    "Disgusting!",
+    "Ayy 67!",
+    "Fnaf Jumpscare",
+    "Skeleton Shield Banging",
+    "Tung Tung Tung Sahur",
+    "Among Us Sus",
+    "Say That Again?",
+    "What The F!!!",
+    "Say Wallahi",
+    "Warden"
+   ],
+   "como_conseguir": "Agachado + usar la botonera abre el menú con todos. Al elegir uno se toca de prueba."
+  },
+  {
+   "nombre": "Velocidades",
+   "cuantos": 6,
+   "ejemplos": [
+    "0.25x",
+    "0.5x",
+    "1x (Normal)",
+    "2x",
+    "3x",
+    "4x"
+   ],
+   "como_conseguir": "Botón SPEED al final del menú. Cambia la velocidad y el tono (más lento = más grave)."
+  }
+ ],
+ "items": [
+  {
+   "id": "flappyguy:meme_soundboard",
+   "nombre": "Meme Soundboard",
+   "que_hace": "Usarla toca tu sonido elegido (o uno al azar). Agachado + usar abre el menú de sonidos, modo aleatorio y velocidad.",
+   "como_conseguir": "Mesa de crafteo: 3 fragmentos de eco en columna.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "A",
+     "A",
+     "A"
+    ],
+    "clave": {
+     "A": "minecraft:echo_shard"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "flappyguy:meme_soundboard",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "mecanicas": [
+  "Usar (sin agacharte): toca el sonido que elegiste. Si nunca elegiste, toca \"Audience Clapping\".",
+  "Agachado + usar: abre el menú con los 33 sonidos, el botón RANDOM MODE (encender/apagar) y el botón SPEED.",
+  "RANDOM MODE: cada vez que uses la botonera toca un sonido al azar y te dice en el chat cuál fue. Elegir un sonido del menú lo apaga.",
+  "SPEED: 0.25x, 0.5x, 1x, 2x, 3x o 4x. Cambia velocidad y tono del sonido.",
+  "El sonido sale desde donde estás parado y lo oyen todos los jugadores cerca de ti (no solo tú).",
+  "No tiene tiempo de espera: cada toque suena.",
+  "Tu sonido, el modo aleatorio y la velocidad se guardan solo mientras el server está prendido: después de un reinicio vuelven a lo normal (Audience Clapping, 1x).",
+  "En ProyectinesCraft le quitamos un sonido ofensivo del menú (parche nuestro), por eso hay 33 y no 34."
+ ],
+ "tips": [
+  "Ideal para festejar en la noche de boss (Victory!) o para cuando alguien se muere (GTA V Death Sound, Sad Trumpet Meme).",
+  "A 0.25x el Vine Boom suena todavía más dramático.",
+  "\"Warden\" es el sonido de cuando sale el Warden: úsalo para asustar a tus amigos en una cueva."
+ ],
+ "ojo": [
+  "Los fragmentos de eco solo salen en Ciudades Antiguas (Oscuridad Profunda, muy abajo): cuidado con el Warden. Es la parte difícil del addon.",
+  "No abuses: no tiene límite y los demás lo oyen. Si alguien te pide que le bajes, bájale.",
+  "Cada vez que entras o reapareces te sale un mensaje en inglés del soundboard en el chat, aunque no lo tengas.",
+  "El menú y los mensajes están en inglés."
+ ],
+ "conteo": "1 item (la botonera), 1 receta de mesa, 33 sonidos en el menú (32 meme + el del Warden), modo aleatorio y 6 velocidades."
+}

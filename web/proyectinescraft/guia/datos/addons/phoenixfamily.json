@@ -1,0 +1,735 @@
+{
+ "slug": "phoenixfamily",
+ "nombre": "Phoenix Family",
+ "autor": "Dharkcraft",
+ "categoria": "rol",
+ "lema": "Aldeas de humanos: hazte su amigo, cásate y ten bebés",
+ "resumen": "Agrega aldeas con humanos de verdad (PNJ) que tienen nombre, personalidad, oficio y memoria: recuerdan si los ayudaste o si les pegaste. Puedes platicar, darles regalos, hacerles misiones, contratarlos para trabajar o cuidarte, casarte y tener bebés que crecen. También trae elotes, chiles, tortillas y tacos.",
+ "empezar": [
+  "Al entrar por primera vez el addon te da la 'Guía Phoenix Family' (un libro). Si no la tienes, craftéala: libro en medio y un lingote de oro a cada lado.",
+  "Busca una aldea Phoenix: solo salen en llanuras (normales o de girasoles) y solo en terreno NUEVO. Se reconocen por sus caminos de piedra (con musgo y grava), no de tierra como las aldeas normales.",
+  "Dale clic (interactuar) a un humano con la mano vacía. Se abre su menú: Interactuar, Charlar, Comerciar, Misiones, Cambiar movimiento, Especial, etc.",
+  "Primero sube tu reputación: pídele una Misión, junta lo que te pide y regrésala (te da 2 esmeraldas y 5 de reputación). Charlar también da puntos a veces.",
+  "Con interacciones que salen bien (broma, abrazo, historia, regalo...) ganas puntos de amor (0 a 100). Revisa su personalidad para saber qué le gusta.",
+  "Craftea un Anillo de matrimonio, entra a 'Pedir matrimonio' y úsalo en el PNJ: la probabilidad de que diga que sí es igual a tus puntos de amor (con 100 es seguro).",
+  "Ya casados, en su menú Especial está 'Embarazar'. Deja VACÍO el primer espacio de tu barra: ahí aparece el bebé y tarda unos 15 minutos en llegar a 100%. Ten listo biberón y chupete."
+ ],
+ "grupos": [
+  {
+   "nombre": "Cosas de familia",
+   "cuantos": 7,
+   "ejemplos": [
+    "Anillo de matrimonio",
+    "Poción de amor",
+    "Biberón",
+    "Chupete",
+    "Registro familiar",
+    "Localizador familiar",
+    "Divorcio"
+   ],
+   "como_conseguir": "Mesa de crafteo normal (la Poción de amor sale en el soporte para pociones). El Divorcio también se lo compras al Clérigo por 1 esmeralda."
+  },
+  {
+   "nombre": "Juguetes y necesidades de tus hijos",
+   "cuantos": 10,
+   "ejemplos": [
+    "Osito de peluche",
+    "Pelota",
+    "Balón de fútbol",
+    "Sonajero",
+    "Piano",
+    "Videojuego",
+    "Teléfono inteligente",
+    "Tarea",
+    "Desayuno",
+    "Refrigerio"
+   ],
+   "como_conseguir": "Mesa de crafteo; casi todos salen de a 4. Tus hijos te piden uno de estos (o biberón, libro o almuerzo) y se los das con 'Atender necesidad'."
+  },
+  {
+   "nombre": "Cultivos y comida mexicana",
+   "cuantos": 11,
+   "ejemplos": [
+    "Elote",
+    "Chile dulce verde",
+    "Chile dulce rojo",
+    "Chile habanero",
+    "Tortilla",
+    "Taco",
+    "Carne fresca"
+   ],
+   "como_conseguir": "Las semillas se las compras al Taquero (5 esmeraldas = 2 semillas) o salen de las matas del huerto de algunas aldeas. Se plantan en pasto o tierra. La tortilla se hace con elote en horno o ahumador, y el taco en la mesa."
+  },
+  {
+   "nombre": "Profesiones de los humanos",
+   "cuantos": 10,
+   "ejemplos": [
+    "Taquero",
+    "Granjero",
+    "Minero",
+    "Bibliotecario",
+    "Cartógrafo",
+    "Pastor",
+    "Pescador",
+    "Herrero",
+    "Clérigo",
+    "Flechero"
+   ],
+   "como_conseguir": "Cada humano nace con una al azar. Cada profesión tiene su comercio, sus misiones y un modo 'Trabajar' distinto."
+  }
+ ],
+ "items": [
+  {
+   "id": "pf:book_for_dummies",
+   "nombre": "Guía Phoenix Family",
+   "que_hace": "Libro con la explicación de todo (reputación, personalidades, regalos, bebés, trabajos). Úsalo para leerlo.",
+   "como_conseguir": "Te lo dan al entrar la primera vez, o en la mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "BAB"
+    ],
+    "clave": {
+     "A": "minecraft:book",
+     "B": "minecraft:gold_ingot"
+    },
+    "resultado": {
+     "id": "pf:book_for_dummies",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "pf:wedding_ring",
+   "nombre": "Anillo de matrimonio",
+   "que_hace": "Para pedirle matrimonio a un PNJ: entra a 'Pedir matrimonio' en su menú y úsalo en él. Probabilidad de que acepte = tus puntos de amor (menos de 11 = 0%, 100 = 100%).",
+   "como_conseguir": "Mesa de crafteo (salen 2).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "BCB",
+     "A A",
+     "ABA"
+    ],
+    "clave": {
+     "A": "minecraft:gold_ingot",
+     "B": "minecraft:gold_nugget",
+     "C": "minecraft:diamond"
+    },
+    "resultado": {
+     "id": "pf:wedding_ring",
+     "cantidad": 2
+    }
+   }
+  },
+  {
+   "id": "pf:love_potion",
+   "nombre": "Poción de amor",
+   "que_hace": "Pon a dos PNJ en modo Socializar y úsala en ellos: tienen un bebé PNJ entre ellos (20% de que sean gemelos). También se puede tomar.",
+   "como_conseguir": "Soporte para pociones: poción rara + bloque de paja.",
+   "receta": {
+    "tipo": "otro",
+    "ingredientes": [
+     "minecraft:potion (rara / awkward)",
+     "minecraft:hay_block"
+    ],
+    "resultado": {
+     "id": "pf:love_potion",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "pf:feeding_bottle",
+   "nombre": "Biberón",
+   "que_hace": "Cuando tu bebé llora (tiene hambre) deja de crecer: dale el biberón.",
+   "como_conseguir": "Mesa de crafteo (salen 4 y te regresa la cubeta).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "A",
+     "B",
+     "C"
+    ],
+    "clave": {
+     "A": "minecraft:bucket",
+     "B": "minecraft:sugar",
+     "C": "minecraft:potion (botella de agua)"
+    },
+    "resultado": {
+     "id": "pf:feeding_bottle",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "pf:pacifier",
+   "nombre": "Chupete",
+   "que_hace": "Cuando tu bebé se enoja (se le rompió el chupete) deja de crecer: dale uno nuevo.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "A",
+     "B"
+    ],
+    "clave": {
+     "A": "minecraft:kelp",
+     "B": "minecraft:melon_slice"
+    },
+    "resultado": {
+     "id": "pf:pacifier",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "pf:civil_certificate",
+   "nombre": "Registro familiar",
+   "que_hace": "Convierte a otro jugador en pariente de tu bebé (tío, tía, abuelo, primo...). Ese jugador tiene el mismo menú especial que los papás, y nadie más puede andar enamorando a tu hijo PNJ.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAA",
+     "ABC",
+     "AAA"
+    ],
+    "clave": {
+     "A": "minecraft:paper",
+     "B": "minecraft:feather",
+     "C": "minecraft:ink_sac"
+    },
+    "resultado": {
+     "id": "pf:civil_certificate",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "pf:call_family",
+   "nombre": "Localizador familiar",
+   "que_hace": "Sirve para encontrar o llamar a tu familia PNJ (no se pudo confirmar exactamente qué hace).",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " B ",
+     "CAE",
+     " B "
+    ],
+    "clave": {
+     "A": "minecraft:redstone",
+     "B": "minecraft:coal",
+     "C": "minecraft:stone_button",
+     "E": "minecraft:lever"
+    },
+    "resultado": {
+     "id": "pf:call_family",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "pf:divorce",
+   "nombre": "Divorcio",
+   "que_hace": "Termina tu matrimonio. Úsalo cerca de tu pareja; si ya murió, úsalo donde sea.",
+   "como_conseguir": "Mesa de crafteo, o cómpraselo al Clérigo por 1 esmeralda.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAA",
+     "ABC",
+     "AAA"
+    ],
+    "clave": {
+     "A": "minecraft:paper",
+     "B": "minecraft:potion (botella de agua)",
+     "C": "minecraft:ink_sac"
+    },
+    "resultado": {
+     "id": "pf:divorce",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "pf:customizer_spawn_egg",
+   "nombre": "Huevo generador de Barbería",
+   "que_hace": "Pone un 'puesto de barbero'. Súbele un PNJ (opción 'Montar a personalizador') y le cambias color de piel, cabello, ropa de arriba y de abajo: 25 estilos de cada uno.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " B ",
+     "CAE",
+     "REZ"
+    ],
+    "clave": {
+     "A": "minecraft:redstone_block",
+     "B": "minecraft:saddle",
+     "C": "minecraft:stone_button",
+     "E": "minecraft:iron_block",
+     "R": "minecraft:brush",
+     "Z": "minecraft:shears"
+    },
+    "resultado": {
+     "id": "pf:customizer_spawn_egg",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "pf:taco",
+   "nombre": "Taco",
+   "que_hace": "Comida buenísima: llena 16 de hambre (8 muslitos) con mucha saturación, y se puede comer aunque estés lleno.",
+   "como_conseguir": "Mesa de crafteo (de res o de cerdo), el Taquero te lo vende por 15 esmeraldas, o un Taquero en modo trabajo te hace uno cada 2 minutos.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ABC",
+     "EEE",
+     " D "
+    ],
+    "clave": {
+     "A": "pf:pepper_green",
+     "B": "pf:pepper_red",
+     "C": "pf:habanero",
+     "E": "minecraft:cooked_beef (o minecraft:cooked_porkchop)",
+     "D": "pf:tortilla"
+    },
+    "resultado": {
+     "id": "pf:taco",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "pf:tortilla",
+   "nombre": "Tortilla",
+   "que_hace": "Ingrediente del taco. También se come (3 de hambre).",
+   "como_conseguir": "Elote en el horno o en el ahumador.",
+   "receta": {
+    "tipo": "horno",
+    "ingredientes": [
+     "pf:corn"
+    ],
+    "resultado": {
+     "id": "pf:tortilla",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "pf:corn",
+   "nombre": "Elote",
+   "que_hace": "Se come (2 de hambre) y con él haces tortillas.",
+   "como_conseguir": "Cosechando la mata de elote cuando tiene fruto.",
+   "receta": null
+  },
+  {
+   "id": "pf:pepper_green",
+   "nombre": "Chile dulce verde",
+   "que_hace": "Ingrediente del taco. Se come (3 de hambre).",
+   "como_conseguir": "Cosechando la mata de chile verde.",
+   "receta": null
+  },
+  {
+   "id": "pf:pepper_red",
+   "nombre": "Chile dulce rojo",
+   "que_hace": "Ingrediente del taco. Se come (3 de hambre).",
+   "como_conseguir": "Cosechando la mata de chile rojo (sus semillas solo las vende el Taquero: esta mata no sale en las aldeas).",
+   "receta": null
+  },
+  {
+   "id": "pf:habanero",
+   "nombre": "Chile habanero",
+   "que_hace": "Ingrediente del taco. Se come (2 de hambre).",
+   "como_conseguir": "Cosechando la mata de habanero.",
+   "receta": null
+  },
+  {
+   "id": "pf:breakfast",
+   "nombre": "Desayuno",
+   "que_hace": "Lo pide tu hijo como necesidad, pero tú también te lo puedes comer: 10 de hambre y mucha saturación.",
+   "como_conseguir": "Mesa de crafteo (salen 4).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ABD"
+    ],
+    "clave": {
+     "A": "minecraft:egg",
+     "B": "minecraft:bread",
+     "D": "minecraft:porkchop"
+    },
+    "resultado": {
+     "id": "pf:breakfast",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "pf:snack",
+   "nombre": "Refrigerio",
+   "que_hace": "Necesidad de tu hijo; también se come (5 de hambre).",
+   "como_conseguir": "Mesa de crafteo (salen 4).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAA",
+     "BBB"
+    ],
+    "clave": {
+     "A": "minecraft:baked_potato",
+     "B": "minecraft:paper"
+    },
+    "resultado": {
+     "id": "pf:snack",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "pf:teddy",
+   "nombre": "Osito de peluche",
+   "que_hace": "Necesidad de tu hijo.",
+   "como_conseguir": "Mesa de crafteo (salen 4).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAA",
+     "BAB",
+     "AAA"
+    ],
+    "clave": {
+     "A": "minecraft:brown_wool",
+     "B": "minecraft:black_wool"
+    },
+    "resultado": {
+     "id": "pf:teddy",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "pf:ball",
+   "nombre": "Pelota",
+   "que_hace": "Necesidad de tu hijo.",
+   "como_conseguir": "Mesa de crafteo (salen 4).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "CAD",
+     "BEB",
+     "CAD"
+    ],
+    "clave": {
+     "A": "minecraft:white_wool",
+     "B": "minecraft:blue_wool",
+     "C": "minecraft:red_wool",
+     "D": "minecraft:yellow_wool",
+     "E": "minecraft:orange_wool"
+    },
+    "resultado": {
+     "id": "pf:ball",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "pf:soccer_ball",
+   "nombre": "Balón de fútbol",
+   "que_hace": "Necesidad de tu hijo.",
+   "como_conseguir": "Mesa de crafteo (salen 4).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAA",
+     "BDB",
+     "DAD"
+    ],
+    "clave": {
+     "A": "minecraft:leather",
+     "B": "minecraft:white_wool",
+     "D": "minecraft:black_wool"
+    },
+    "resultado": {
+     "id": "pf:soccer_ball",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "pf:rattle",
+   "nombre": "Sonajero",
+   "que_hace": "Necesidad de tu hijo.",
+   "como_conseguir": "Mesa de crafteo (salen 4).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " D ",
+     " B ",
+     " A "
+    ],
+    "clave": {
+     "A": "minecraft:light_blue_wool",
+     "B": "minecraft:stick",
+     "D": "minecraft:yellow_wool"
+    },
+    "resultado": {
+     "id": "pf:rattle",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "pf:piano",
+   "nombre": "Piano",
+   "que_hace": "Necesidad de tu hijo.",
+   "como_conseguir": "Mesa de crafteo (salen 4).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "DED",
+     "DBD",
+     "A A"
+    ],
+    "clave": {
+     "A": "minecraft:light_blue_wool",
+     "B": "minecraft:iron_ingot",
+     "D": "minecraft:black_wool",
+     "E": "minecraft:white_wool"
+    },
+    "resultado": {
+     "id": "pf:piano",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "pf:videogame",
+   "nombre": "Videojuego",
+   "que_hace": "Necesidad de tu hijo.",
+   "como_conseguir": "Mesa de crafteo (salen 4).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "BDB",
+     "A A"
+    ],
+    "clave": {
+     "A": "minecraft:lever",
+     "B": "minecraft:iron_ingot",
+     "D": "minecraft:redstone"
+    },
+    "resultado": {
+     "id": "pf:videogame",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "pf:smartphone",
+   "nombre": "Teléfono inteligente",
+   "que_hace": "Necesidad de tu hijo (no es el celular del addon Mobile Phones).",
+   "como_conseguir": "Mesa de crafteo (salen 4).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "BA"
+    ],
+    "clave": {
+     "A": "minecraft:iron_ingot",
+     "B": "minecraft:redstone"
+    },
+    "resultado": {
+     "id": "pf:smartphone",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "pf:homework",
+   "nombre": "Tarea",
+   "que_hace": "Necesidad de tu hijo ('necesito ayuda con la tarea').",
+   "como_conseguir": "Mesa de crafteo (salen 4).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "BA",
+     "D"
+    ],
+    "clave": {
+     "A": "minecraft:paper",
+     "B": "minecraft:stick",
+     "D": "minecraft:coal"
+    },
+    "resultado": {
+     "id": "pf:homework",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "pf:fresh_flesh",
+   "nombre": "carne fresca",
+   "que_hace": "Carne podrida 'curada' por el Clérigo. Cruda da 3 de hambre; cocinada (horno, ahumador o fogata) da 6.",
+   "como_conseguir": "Pon al Clérigo en modo trabajo y dale carne podrida.",
+   "receta": null
+  },
+  {
+   "id": "pf:custom",
+   "nombre": "Configuración de administrador",
+   "que_hace": "Menú de ajustes del addon (límite de matrimonios, espera entre embarazos, tiempo de crecimiento de bebés, reputación de jugadores, cambiar género). Solo funciona si tienes el tag pf:admin.",
+   "como_conseguir": "Mesa de crafteo, pero solo le sirve a los admins.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "B B",
+     " B ",
+     " A "
+    ],
+    "clave": {
+     "A": "minecraft:iron_block",
+     "B": "minecraft:iron_ingot"
+    },
+    "resultado": {
+     "id": "pf:custom",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "bloques": [
+  {
+   "id": "pf:corn_bush",
+   "nombre": "Elote (mata)",
+   "que_hace": "Mata que da elotes. Se planta en pasto, tierra, tierra con raíces o podzol, le da fruto cada 2.5 a 5 minutos aprox. y acepta polvo de hueso.",
+   "como_conseguir": "Semillas (Granos de maíz) del Taquero: 5 esmeraldas por 2. También aparece en el huerto de algunas aldeas.",
+   "receta": null
+  },
+  {
+   "id": "pf:pepper_green_bush",
+   "nombre": "Chile dulce verde (mata)",
+   "que_hace": "Mata que da chiles verdes. Igual que la del elote.",
+   "como_conseguir": "Semillas del Taquero (5 esmeraldas por 2) o del huerto de algunas aldeas.",
+   "receta": null
+  },
+  {
+   "id": "pf:pepper_red_bush",
+   "nombre": "Chile dulce rojo (mata)",
+   "que_hace": "Mata que da chiles rojos.",
+   "como_conseguir": "Solo con semillas del Taquero (5 esmeraldas por 2): no sale en las aldeas.",
+   "receta": null
+  },
+  {
+   "id": "pf:habanero_bush",
+   "nombre": "Chile habanero (mata)",
+   "que_hace": "Mata que da habaneros.",
+   "como_conseguir": "Semillas del Taquero (5 esmeraldas por 2) o del huerto de algunas aldeas.",
+   "receta": null
+  },
+  {
+   "id": "pf:gravestone",
+   "nombre": "Lápida",
+   "que_hace": "Lápida decorativa a la que se le puede poner un nombre. No tiene receta: parece que la pone el addon cuando muere un PNJ.",
+   "como_conseguir": "No se craftea (sale sola o en creativo).",
+   "receta": null
+  }
+ ],
+ "mobs": [
+  {
+   "id": "pf:humanoid",
+   "nombre": "Humanoide (PNJ)",
+   "donde": "En las aldeas Phoenix (1 o 2 por casa). También nacen de bebés, del modo Socializar o con huevo generador (solo creativo).",
+   "que_hace": "Humano con nombre, género, personalidad, fobia y oficio. Platica, comercia, da misiones, trabaja para ti, te defiende, se casa y tiene bebés. No desaparece solo. Los monstruos lo atacan como si fuera jugador.",
+   "vida": 40,
+   "suelta": "Nada (no tiene tabla de botín)."
+  },
+  {
+   "id": "pf:knight_guard",
+   "nombre": "Guardia",
+   "donde": "En las aldeas Phoenix: cada casa tiene 1 de 3 de traer un guardia junto al humano.",
+   "que_hace": "Cuida la aldea: ataca monstruos (menos creepers) con espada de hierro o arco. Si le pegas se enoja y avisa a los demás guardias a 20 bloques. Se puede contratar: te sigue y ataca a lo que te ataque, hasta que se acaba el contrato.",
+   "vida": 1000,
+   "suelta": "Nada (su espada o arco no se cae)."
+  },
+  {
+   "id": "pf:zombie_humanoid",
+   "nombre": "Zombie humanoide",
+   "donde": "Cuando un zombi mata a un humano (50% en normal, siempre en difícil), según la configuración de la entidad.",
+   "que_hace": "Zombi hostil con la ropa del humano. Pega 3.",
+   "vida": 20,
+   "suelta": "Lo mismo que un zombi normal."
+  },
+  {
+   "id": "pf:customizer",
+   "nombre": "Barbería",
+   "donde": "La pones tú con su huevo (se craftea).",
+   "que_hace": "Asiento para cambiarle la apariencia a un PNJ: 25 pieles, 25 peinados, 25 playeras y 25 pantalones (390,625 combinaciones por género).",
+   "vida": 1,
+   "suelta": "Nada."
+  }
+ ],
+ "estructuras": [
+  {
+   "id": "pf:village",
+   "nombre": "Aldea Phoenix",
+   "donde": "Superficie del Overworld, solo en Llanuras y Llanuras de girasoles. Solo en terreno generado después de instalar el addon.",
+   "que_tiene": "Caminos de piedra de 3 bloques de ancho (con piedra musgosa, grava y bloques de musgo al azar). Hasta 10 tipos de casa de madera de roble y abeto con camas, cofres, barriles, hornos y libreros, cada una con 1 o 2 humanos. Decoraciones: corral con 4 vacas, faroles con antorchas de cobre, fuente de toba con agua, huerto con matas de elote y chiles, letrero con estandarte, árbol de azalea, árboles con luces y pacas de paja. La casa con libreros cincelados trae 3 libros encantados (Protección contra el fuego I, Filo I, Caída de pluma I).",
+   "rareza": "Rara: como mucho una por cada cuadro de 384 x 384 bloques (24 chunks) y solo si ahí cae una llanura. Ocupan hasta unos 160 bloques de lado."
+  }
+ ],
+ "mecanicas": [
+  "Menú del PNJ (clic con la mano vacía y sin agacharte): Interactuar, Charlar, Comerciar, Misiones, Cambiar movimiento, Montar una entidad, Trabajar, Modo guardián, Equipar, Socializar, Especial y Estadísticas (amor, reputación, trabajo y estado civil).",
+  "Interactuar: Broma, Abrazo, Historia, Coqueteo, Apretón de manos, Regalo y Beso. Que salga bien depende de la personalidad del PNJ y de tu reputación. Si sale bien ganas puntos de amor.",
+  "Personalidad emocional (para broma, abrazo, historia y apretón): Amable, Tímido, Valiente, Vanidoso, Grosero, Teme a los gérmenes, Extraño, Sonriente, Bromista, Aburrido, Inteligente. Ej: al Bromista una broma le funciona 95%; al que le teme a los gérmenes, un abrazo o apretón solo 1%.",
+  "Personalidad física (para coqueteo y beso): Fuerte, Atractivo, Poco atractivo, Ágil, Alto, Bajo, Delgado, Gordito, Torpe. Con más de 10 corazones el PNJ te dice su personalidad ('Decir mi personalidad').",
+  "Regalos: cada personalidad física tiene cosas que le encantan y que odia. Ej: al Fuerte le gustan espadas de hierro o diamante, hachas, escudos y yunques, y odia palos, flores y semillas; al Bajo le gustan galletas, bayas, zanahorias y manzanas; al Robusto pasteles, pan, carne cocida y miel. Un regalo equivocado te baja amor y popularidad.",
+  "Los PNJ también tienen fobias: a las gallinas, abejas, gatos, arañas o sapos.",
+  "Reputación (contigo, en todo el mundo): Rechazado, Indiferente, Respetado o Venerado. Sube al conocer a alguien por primera vez, al hacer misiones, al matar mobs que lastimaron a un PNJ y la primera vez que te dan Héroe de la aldea. Baja si golpeas o matas a un PNJ, y se acuerdan. Cada 10 puntos dan +2% de éxito al interactuar.",
+  "Puntos de amor: de 0 a 100 con cada PNJ. Para casarte necesitas al menos 11 (10% de que acepte); con 100 acepta seguro.",
+  "Charlar: platica casual. No da amor, pero a veces da 1 de reputación y, si te quieren, a veces te regalan cosas. Con mala reputación te puede bajar.",
+  "Misiones: según su oficio te pide items (ej. Taquero: 14 chuletas, 12 tortillas o 8 elotes; Minero: 20 de carbón o 12 de cobre crudo; Pastor: 16 de lana blanca). Al entregarla te da 2 esmeraldas y 5 de reputación. El mismo PNJ da otra misión cada 10 minutos.",
+  "Comerciar: al apretar el botón, el SIGUIENTE clic abre su tienda. Para salir de ese modo, agáchate y dale clic.",
+  "Trabajar (según oficio): Granjero cultiva y cosecha (mejor cercarlo); Minero te avisa cada 30 s si hay minerales a 6 bloques, o por 4 esmeraldas te da las coordenadas; Bibliotecario clona un libro encantado por 10 niveles; Flechero caza el animal que elijas; Clérigo convierte carne podrida en carne fresca y reparte pociones; Taquero hace un taco cada 2 minutos; Herrero repara 1 de durabilidad cada 3 s a lo que tenga en su inventario; Pastor tiñe, trasquila y regenera ovejas; Pescador pesca algo cada 40 minutos junto al agua; Cartógrafo, con un mapa y 4 niveles, en 1 minuto te trae botín de una estructura (bastión, ciudad del End, puesto de saqueadores, portal en ruinas, naufragio, fortaleza, cámaras de prueba o ruina submarina).",
+  "Cambiar movimiento: Moverse libremente, Quedarse quieto o Sígueme (hay un límite de acompañantes por jugador).",
+  "Hogar: 'Establecer hogar' guarda donde estás; 'Vete a casa' lo teletransporta ahí (si el lugar está cargado).",
+  "Montar: le dices que se suba a un caballo o camello cercano, o que se baje.",
+  "Modo guardián: cuerpo a cuerpo (con cualquier herramienta) o a distancia (necesita arco, ballesta o tridente). Ataca monstruos menos creepers y a lo que te ataque. Se cura dándole comida (carne cocida, pan, papas, etc.).",
+  "Equipar: dale armadura, espada, arco o tridente. Para quitarle algo, mano vacía; para salir de este modo, agáchate y dale clic.",
+  "Socializar: dos PNJ solteros en este modo + Poción de amor = bebé PNJ (20% gemelos).",
+  "Bebés: tu pareja te pone el bebé en el primer espacio de la barra (queda trabado ahí). Tarda unos 15 minutos en llegar a 100%. Si llora quiere biberón; si se enoja quiere chupete; mientras tanto no crece. Al 100% lo colocas en el suelo y le pones nombre. Luego crece: niño, adolescente y adulto.",
+  "Tus hijos te piden cosas ('Atender necesidad'): biberón, juguetes, tarea, desayuno, almuerzo, etc. Puedes elegir cómo te dicen (Mamá, Papá, Mami, Papi...) y hacer parientes a otros jugadores con el Registro familiar.",
+  "Divorcio con su item; si tu pareja murió se hace 'divorcio póstumo'.",
+  "Guardias: se pueden contratar (te siguen y te defienden hasta que se vence el contrato).",
+  "Matas de elote y chiles: le dan fruto solas cada 2.5 a 5 minutos aprox. y aceptan polvo de hueso. Con sus frutos y la tortilla haces tacos.",
+  "Comercio por oficio: Taquero (semillas y tacos), Granjero (pan, galletas, pastel, zanahorias doradas), Minero (vende 8 lingotes de hierro por 5 esmeraldas, compra 1 diamante por 10 esmeraldas, vende picos), Herrero (herramientas de cobre, hierro y diamante), Clérigo (Divorcio, ender perlas, botellas de experiencia), Bibliotecario (etiqueta de nombre), Cartógrafo (mapas), Flechero (flechas, arcos, ballestas), Pescador (pescado cocido, caña) y Pastor (estandartes, cuadros)."
+ ],
+ "tips": [
+  "Lo más rápido para caerles bien a todos: misiones. Cada una da 5 de reputación y 2 esmeraldas.",
+  "Antes de coquetear o besar, revisa la personalidad física: hay PNJ con los que el beso casi nunca sale bien.",
+  "Junta 100 puntos de amor antes de usar el anillo y te dice que sí seguro. El anillo sale de a 2.",
+  "El taco es de la mejor comida del server: 16 de hambre y se come aunque estés lleno. Un Taquero trabajando te regala uno cada 2 minutos.",
+  "Cómprale al Taquero los 4 tipos de semilla y arma tu huerto de tacos.",
+  "El Minero en modo trabajo es un detector de minerales portátil: llévatelo a la mina con 'Sígueme'.",
+  "Si te llevas un PNJ a tu base, usa 'Establecer hogar' ahí y 'Quedarse quieto' para que no se pierda.",
+  "El Bibliotecario clona libros encantados: dos Fortuna II se juntan en Fortuna III.",
+  "Cuida a tus PNJ de noche: los zombis y esqueletos los atacan como si fueran jugadores.",
+  "En la casa con libreros cincelados hay 3 libros encantados gratis."
+ ],
+ "ojo": [
+  "NO le pegues a un Guardia: tiene 1000 de vida, pega de 7 a 21 y avisa a todos los guardias a 20 bloques. Para un jugador casual es muerte segura.",
+  "Golpear o matar a un PNJ te baja la reputación y lo recuerdan cuando platicas con ellos.",
+  "Las aldeas SOLO salen en terreno nuevo y solo en llanuras: cerca del spawn no hay.",
+  "Los cofres y barriles de las aldeas vienen vacíos: no hay botín que saquear.",
+  "El bebé queda trabado en el primer espacio de tu barra unos 15 minutos. El server tiene dos inventarios (spawn y survival) y eso NO está probado con el bebé: mejor no vayas al spawn mientras esperas uno.",
+  "En modo Comerciar no hay botón de salir: agáchate y dale clic. No es bug.",
+  "Un Granjero o Flechero trabajando jala los items tirados a 4.5 bloques y se los queda en su inventario. Para quitarle el trabajo primero hay que vaciarle el inventario.",
+  "Si un zombi mata a un humano, este puede volverse Zombie humanoide.",
+  "El item 'Configuración de administrador' se puede craftear, pero solo funciona con el tag pf:admin (solo admins).",
+  "Los diálogos dicen 'tonto' y cosas así en broma; hay filtro de malas palabras para los nombres."
+ ],
+ "conteo": "1 estructura (aldea por piezas: 10 casas, 7 decoraciones, 12 piezas de camino y un árbol de azalea), 4 mobs (humano, guardia, zombi humanoide y barbería) más 5 entidades internas, 39 items, 5 bloques, 24 recetas, 10 profesiones que salen al azar (13 definidas), 10 tablas de comercio, 11 personalidades emocionales y 9 físicas, y unas 7,400 líneas de diálogo en español."
+}

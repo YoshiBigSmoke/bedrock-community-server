@@ -1,0 +1,839 @@
+# mapa.toml — QUÉ lugares marca el mapa de la web y CÓMO se reconocen en el mundo guardado.
+#
+# Lo lee scripts/mapa.py (lo llama scripts/mapa.sh). El código solo sabe buscar estos TIPOS de pista;
+# para marcar algo nuevo (la estructura de otro addon) basta con agregar un [[lugar]] aquí:
+#
+#   estructuras     nombre de la estructura que el juego anota en cada chunk (clave 0x77 de la LevelDB).
+#                   Es la pista más segura. Acepta comodines: "trek:village_*". Lo que caiga dentro de su
+#                   caja (cofres, spawners) se le suma al marcador.
+#   botin           texto que contiene la LootTable de un cofre/barril/carrito SIN ABRIR ("chests/village/").
+#                   Al abrir un cofre el juego borra ese campo: así el mapa sabe cuánto botín queda.
+#   bloques         ids de bloques que solo salen ahí ("bomd:chiseled_stone_altar")
+#   entidades       ids de entidades ("pf:knight_guard")
+#   block_entities  tipo de block entity ("Bell" = la campana del centro de una aldea)
+#   spawners        el mob de un spawner ("minecraft:zombie")
+#   hardcoded       cajas con mobs especiales que guarda el juego: 1 fortaleza del Nether, 2 cabaña de
+#                   bruja, 3 monumento submarino, 5 puesto de saqueadores
+#
+# Lo demás: nombre (el que se ve), grupo (el filtro de la web), icono (emoji: en la web sí se ven),
+# radio (bloques para juntar pistas sueltas en un solo marcador), minimo (cuántas pistas sueltas hacen
+# falta para marcar; ej. 3 humanos Phoenix juntos = aldea), addon (slug: la web dice desde qué semana),
+# que (una línea de qué hay ahí), guia (a qué parte de la guía lleva).
+#
+# El orden importa: una pista se queda con el PRIMER lugar que la reconoce.
+
+margen = 160         # bloques que se dibujan más allá del borde más grande de la temporada
+
+[nether]
+corte = 100          # el Nether se dibuja como si le quitaras el techo a esta altura
+
+# ====================================================================== vanilla
+[[lugar]]
+id = "aldea"
+nombre = "Aldea"
+grupo = "Aldeas"
+icono = "🏘️"
+estructuras = ["minecraft:village*"]
+botin = ["chests/village/"]
+block_entities = ["Bell"]
+radio = 80
+que = "Aldeanos para comerciar, camas, comida y un herrero con botín."
+guia = "aldeas"
+
+[[lugar]]
+id = "templo_desierto"
+nombre = "Templo del desierto"
+grupo = "Templos y ruinas"
+icono = "🏜️"
+estructuras = ["minecraft:desert_pyramid", "minecraft:desert_temple"]
+botin = ["chests/desert_pyramid", "archaeology/desert_pyramid"]
+que = "4 cofres escondidos abajo del centro. Ojo: el piso tiene TNT."
+
+[[lugar]]
+id = "templo_jungla"
+nombre = "Templo de la jungla"
+grupo = "Templos y ruinas"
+icono = "🗿"
+estructuras = ["minecraft:jungle_pyramid", "minecraft:jungle_temple"]
+botin = ["chests/jungle_temple"]
+que = "Trampas con flechas y una palanca secreta. 2 cofres."
+
+[[lugar]]
+id = "iglu"
+nombre = "Iglú"
+grupo = "Templos y ruinas"
+icono = "🧊"
+estructuras = ["minecraft:igloo"]
+botin = ["chests/igloo"]
+que = "A veces tiene un sótano secreto bajo la alfombra con un cofre y un aldeano zombi."
+
+[[lugar]]
+id = "cabana_bruja"
+nombre = "Cabaña de bruja"
+grupo = "Templos y ruinas"
+icono = "🧙"
+estructuras = ["minecraft:swamp_hut", "minecraft:witch_hut"]
+hardcoded = [2]
+que = "En el pantano. Ahí aparecen brujas sin parar."
+
+[[lugar]]
+id = "ruinas_senderos"
+nombre = "Ruinas de senderos"
+grupo = "Templos y ruinas"
+icono = "🏺"
+estructuras = ["minecraft:trail_ruins"]
+botin = ["archaeology/trail_ruins"]
+que = "Enterradas: usa la brocha en la grava sospechosa. Salen fragmentos de cerámica y patrones de armadura."
+
+[[lugar]]
+id = "portal_ruinas"
+nombre = "Portal en ruinas"
+grupo = "Templos y ruinas"
+icono = "🌀"
+estructuras = ["minecraft:ruined_portal*"]
+botin = ["chests/ruined_portal"]
+radio = 24
+que = "Portal al Nether roto. El cofre suele traer oro y obsidiana para repararlo."
+
+[[lugar]]
+id = "puesto"
+nombre = "Puesto de saqueadores"
+grupo = "Peligro y botín"
+icono = "🏹"
+estructuras = ["minecraft:pillager_outpost"]
+botin = ["chests/pillager_outpost"]
+hardcoded = [5]
+que = "Torre llena de saqueadores. Arriba hay un cofre (a veces ballesta)."
+
+[[lugar]]
+id = "mansion"
+nombre = "Mansión del bosque"
+grupo = "Peligro y botín"
+icono = "🏚️"
+estructuras = ["minecraft:mansion", "minecraft:woodland_mansion"]
+botin = ["chests/woodland_mansion"]
+radio = 96
+que = "Enorme y peligrosa: evocadores (tótem de la inmortalidad) y vindicadores."
+
+[[lugar]]
+id = "mazmorra"
+nombre = "Mazmorra con spawner"
+grupo = "Bajo tierra"
+icono = "💀"
+botin = ["chests/simple_dungeon"]
+spawners = ["minecraft:zombie", "minecraft:skeleton", "minecraft:spider"]
+radio = 16
+que = "Cuartito bajo tierra con un spawner y 1-2 cofres. Sirve para granja de XP."
+
+[[lugar]]
+id = "fortaleza"
+nombre = "Fortaleza (stronghold)"
+grupo = "Peligro y botín"
+icono = "👁️"
+estructuras = ["minecraft:stronghold"]
+botin = ["chests/stronghold"]
+radio = 96
+que = "Aquí está el portal al End. Biblioteca con libros encantados."
+
+[[lugar]]
+id = "ciudad_antigua"
+nombre = "Ciudad antigua"
+grupo = "Peligro y botín"
+icono = "🦴"
+estructuras = ["minecraft:ancient_city"]
+botin = ["chests/ancient_city"]
+radio = 96
+que = "En lo más profundo (y -51). Botín buenísimo, pero NO hagas ruido: el Warden te mata de 2 golpes."
+
+[[lugar]]
+id = "camaras"
+nombre = "Cámaras de desafío"
+grupo = "Peligro y botín"
+icono = "🗝️"
+estructuras = ["minecraft:trial_chambers"]
+botin = ["trial_chambers/", "chests/trial_chambers"]
+block_entities = ["Vault"]
+radio = 64
+que = "Spawners de desafío y bóvedas con llaves. Aquí sale la maza (mace)."
+
+[[lugar]]
+id = "mina"
+nombre = "Mina abandonada"
+grupo = "Bajo tierra"
+icono = "⛏️"
+estructuras = ["minecraft:mineshaft*"]
+botin = ["chests/abandoned_mineshaft"]
+spawners = ["minecraft:cave_spider"]
+radio = 64
+que = "Túneles con rieles y carritos con cofre. Cuidado con las arañas de cueva."
+
+[[lugar]]
+id = "naufragio"
+nombre = "Naufragio"
+grupo = "Agua e islas"
+icono = "🚢"
+estructuras = ["minecraft:shipwreck*"]
+botin = ["chests/shipwreck"]
+radio = 24
+que = "Barco hundido: mapa del tesoro, esmeraldas y hierro."
+
+[[lugar]]
+id = "ruinas_mar"
+nombre = "Ruinas submarinas"
+grupo = "Agua e islas"
+icono = "🏛️"
+estructuras = ["minecraft:ocean_ruin*"]
+botin = ["chests/underwater_ruin", "archaeology/ocean_ruin"]
+radio = 24
+que = "Ruinas en el fondo del mar con ahogados. Cofre chico y grava sospechosa."
+
+[[lugar]]
+id = "tesoro"
+nombre = "Tesoro enterrado"
+grupo = "Agua e islas"
+icono = "💰"
+estructuras = ["minecraft:buried_treasure"]
+botin = ["chests/buried_treasure"]
+radio = 8
+que = "Cofre enterrado en la playa: corazón del mar, hierro, oro y a veces diamantes."
+
+[[lugar]]
+id = "monumento"
+nombre = "Monumento submarino"
+grupo = "Agua e islas"
+icono = "🔱"
+estructuras = ["minecraft:ocean_monument", "minecraft:monument"]
+hardcoded = [3]
+radio = 64
+que = "Guardianes y 8 bloques de oro escondidos. Lleva pociones de respiración."
+
+[[lugar]]
+id = "fortaleza_nether"
+nombre = "Fortaleza del Nether"
+grupo = "Nether"
+icono = "🔥"
+estructuras = ["minecraft:fortress", "minecraft:nether_fortress", "minecraft:nether_bridge"]
+botin = ["chests/nether_bridge"]
+hardcoded = [1]
+spawners = ["minecraft:blaze"]
+radio = 96
+que = "Blazes (varas para pociones) y verruga del Nether. Esqueletos wither."
+
+[[lugar]]
+id = "bastion"
+nombre = "Bastión"
+grupo = "Nether"
+icono = "🐷"
+estructuras = ["minecraft:bastion*"]
+botin = ["chests/bastion"]
+radio = 64
+que = "Lleno de piglins. Lleva algo de oro puesto. Botín con netherita."
+
+[[lugar]]
+id = "campamento"
+nombre = "Campamento abandonado"
+grupo = "Casas y campamentos"
+icono = "🔥"
+estructuras = ["minecraft:abandoned_camp*"]
+radio = 24
+que = "Restos de un campamento: fogata, tienda y algo de botín."
+
+# ====================================================================== addons de estructuras
+[[lugar]]
+id = "aldea_phoenix"
+nombre = "Aldea Phoenix"
+grupo = "Aldeas"
+icono = "🏡"
+addon = "phoenixfamily"
+estructuras = ["pf:village*"]
+entidades = ["pf:dummy_villager", "pf:knight_guard", "pf:humanoid"]
+bloques = ["pf:corn_bush", "pf:habanero_bush"]
+radio = 80
+minimo = 3
+que = "Gente con la que platicas, haces amigos, te casas y tienes familia. El guardia tiene 1000 de vida: no le pegues."
+guia = "phoenixfamily"
+
+[[lugar]]
+id = "cocina"
+nombre = "Cocina abandonada"
+grupo = "Casas y campamentos"
+icono = "🍲"
+addon = "kaleidoscope-cookery-unofficial"
+botin = ["kaleidoscope_cookery/village"]
+radio = 16
+que = "Casita con estufa y 2 cofres de cocina: semillas y utensilios para empezar a cocinar."
+guia = "kaleidoscope-cookery-unofficial"
+
+[[lugar]]
+id = "trek_aldea"
+nombre = "Aldea (Trek)"
+grupo = "Aldeas"
+icono = "🏘️"
+addon = "trek-structures"
+estructuras = ["trek:village_*", "trek:igloo_village", "trek:sunken_city"]
+que = "Aldeas con estilo nuevo: cerezo, desierto, sabana, nieve, pantano, taiga..."
+guia = "trek-structures"
+
+[[lugar]]
+id = "trek_castillo"
+nombre = "Castillo (Trek)"
+grupo = "Peligro y botín"
+icono = "🏰"
+addon = "trek-structures"
+estructuras = ["trek:abandoned_castle_pillager", "trek:birch_fort", "trek:castle", "trek:fort", "trek:ice_fort",
+               "trek:villager_castle", "trek:villager_fortress", "trek:wooden_manor", "trek:stronghold_big"]
+que = "Castillos y fuertes; varios con botín bueno y guardias."
+guia = "trek-structures"
+
+[[lugar]]
+id = "trek_pillager"
+nombre = "Base pillager (Trek)"
+grupo = "Peligro y botín"
+icono = "⚔️"
+addon = "trek-structures"
+estructuras = ["trek:*pillager*", "trek:*outpost*", "trek:claw_pillager"]
+que = "Campamentos, granjas y torres de saqueadores. Van armados."
+guia = "trek-structures"
+
+[[lugar]]
+id = "trek_templo"
+nombre = "Templo (Trek)"
+grupo = "Templos y ruinas"
+icono = "⛩️"
+addon = "trek-structures"
+estructuras = ["trek:church", "trek:graveyard", "trek:lush_ice", "trek:maya", "trek:pyramide_of_anubis", "trek:ritual",
+               "trek:small_pyramide", "trek:stonehedge"]
+que = "Pirámides, iglesias, cementerios y templos mayas."
+guia = "trek-structures"
+
+[[lugar]]
+id = "trek_ruina"
+nombre = "Ruina (Trek)"
+grupo = "Templos y ruinas"
+icono = "🧱"
+addon = "trek-structures"
+estructuras = ["trek:all_abandoned", "trek:buried_village", "trek:destroyed_house", "trek:frozen_remains", "trek:orbital",
+               "trek:ruine_cabane", "trek:ruine_tour", "trek:ruins", "trek:small_desert_ruins", "trek:small_swamp_ruins",
+               "trek:well"]
+que = "Casas destruidas, pozos y aldeas enterradas."
+guia = "trek-structures"
+
+[[lugar]]
+id = "trek_torre"
+nombre = "Torre (Trek)"
+grupo = "Templos y ruinas"
+icono = "🗼"
+addon = "trek-structures"
+estructuras = ["trek:mangrove_watchtower", "trek:square_tower", "trek:tour", "trek:tour_desert", "trek:tower",
+               "trek:tower_of_ice", "trek:witch_tower"]
+que = "Torres para subir y ver lejos; la de bruja tiene sorpresa."
+guia = "trek-structures"
+
+[[lugar]]
+id = "trek_casa"
+nombre = "Casa (Trek)"
+grupo = "Casas y campamentos"
+icono = "🏠"
+addon = "trek-structures"
+estructuras = ["trek:base_1", "trek:beehive_house", "trek:cold_hideout", "trek:desert_ranch", "trek:dirt_hut",
+               "trek:enchanter", "trek:explorer_cabin", "trek:farm", "trek:haunted_house", "trek:hobbit_hole",
+               "trek:jungle_treehouse", "trek:maison", "trek:mushroom_house", "trek:plains_cottag*", "trek:*house*",
+               "trek:*cabin*", "trek:*cottage*", "trek:*hut*"]
+que = "Casitas, granjas, cabañas y hasta una casa encantada."
+guia = "trek-structures"
+
+[[lugar]]
+id = "trek_campamento"
+nombre = "Campamento (Trek)"
+grupo = "Casas y campamentos"
+icono = "⛺"
+addon = "trek-structures"
+estructuras = ["trek:base_2", "trek:camp_*", "trek:cooking_pork", "trek:railroad", "trek:spruce_camp",
+               "trek:street_vendor_stall", "trek:wandering_trader_*"]
+que = "Campamentos, puestos de comida y vendedores ambulantes."
+guia = "trek-structures"
+
+[[lugar]]
+id = "trek_isla"
+nombre = "Isla o barco (Trek)"
+grupo = "Agua e islas"
+icono = "🏝️"
+addon = "trek-structures"
+estructuras = ["trek:cottage_island", "trek:coves", "trek:farm_island", "trek:floating_farm_large", "trek:mushroom_island",
+               "trek:sleepy_island", "trek:tower_island", "trek:villager_island", "trek:*_trade", "trek:ruine_bateaux"]
+que = "Islas con casa, granjas flotantes y barcos de comercio."
+guia = "trek-structures"
+
+[[lugar]]
+id = "trek_rareza"
+nombre = "Rareza (Trek)"
+grupo = "Rarezas"
+icono = "✨"
+addon = "trek-structures"
+estructuras = ["trek:bone_dragon", "trek:elven_pillars", "trek:elven_tree", "trek:portal_sword", "trek:smoldering_altar",
+               "trek:underwater_sword"]
+que = "Monumentos raros: un dragón de huesos, una espada gigante, un árbol élfico..."
+guia = "trek-structures"
+
+[[lugar]]
+id = "trek_paisaje"
+nombre = "Paisaje (Trek)"
+grupo = "Paisajes"
+icono = "🪨"
+addon = "trek-structures"
+estructuras = ["trek:claw_spike", "trek:frozen_tree", "trek:oasis", "trek:plains", "trek:rocks", "trek:star_spike",
+               "trek:strange_stone", "trek:termite_hill", "trek:three_finger_ice", "trek:two_woods", "trek:wild_stone"]
+que = "Detalles del paisaje: rocas, oasis, picos de hielo, árboles raros. Sin botín casi siempre."
+guia = "trek-structures"
+
+[[lugar]]
+id = "ug_aldea"
+nombre = "Aldea subterránea"
+grupo = "Aldeas"
+icono = "🍄"
+addon = "underground-expansion"
+estructuras = ["voxen:ug_village_*"]
+que = "Aldeas dentro de cuevas grandes: de hongos, de pizarra profunda o frondosa."
+guia = "underground-expansion"
+
+[[lugar]]
+id = "ug_mina"
+nombre = "Mina o túneles (Underground)"
+grupo = "Bajo tierra"
+icono = "🪨"
+addon = "underground-expansion"
+estructuras = ["voxen:ug_mineshaft", "voxen:ug_deep_mineshaft", "voxen:ug_tunnels"]
+que = "Minas y túneles más grandes que los normales, con botín."
+guia = "underground-expansion"
+
+[[lugar]]
+id = "ug_fortaleza"
+nombre = "Fortaleza subterránea"
+grupo = "Peligro y botín"
+icono = "🏯"
+addon = "underground-expansion"
+estructuras = ["voxen:ug_fortress"]
+que = "Fortaleza enterrada con buen botín."
+guia = "underground-expansion"
+
+# ====================================================================== para viajar
+[[lugar]]
+id = "waystone"
+nombre = "Waystone"
+grupo = "Viaje"
+icono = "🔮"
+addon = "simple-waystone"
+estructuras = ["simple_waystone:*"]
+bloques = ["ws:waystone_*"]
+radio = 6
+que = "Piedra de viaje. Tócala para guardarla y después viaja a ella desde cualquier otra waystone."
+guia = "simple-waystone"
+
+[[lugar]]
+id = "portal_nether"
+nombre = "Portal al Nether"
+grupo = "Viaje"
+icono = "🟪"
+bloques = ["minecraft:portal"]
+radio = 12
+que = "Un portal prendido (hecho por alguien). En el Nether sale el otro lado."
+
+# ====================================================================== mazmorras (Alylica's Dungeons)
+# Cada guarida tiene a su jefe DORMIDO (entidad dungeons:<jefe>_resting) hasta que alguien llega.
+
+[[lugar]]
+id = "aly_abyssal_monument"
+estructuras = ["dungeons:abyssal_monument*"]
+nombre = "Abyssal Monument (Ancient Guardian)"
+grupo = "Bosses"
+icono = "🔱"
+addon = "alylicas-dungeons-addon-2-2"
+botin = ["structures/monument_chest.json", "entities/monument_sand.json"]
+entidades = ["dungeons:ancient_guardian_resting"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_ancient_portal"
+estructuras = ["dungeons:ancient_portal*"]
+nombre = "Ruina del Portal Ancestral"
+grupo = "Peligro y botín"
+icono = "🌋"
+addon = "alylicas-dungeons-addon-2-2"
+botin = ["structures/ancient_portal_chest.json", "structures/ancient_portal_chest_chance.json"]
+bloques = ["dungeons:ancient_portal_frame", "dungeons:netherite_grindstone", "dungeons:mob_piglin_merchant"]
+entidades = ["dungeons:piglin_merchant"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_arch_castle"
+estructuras = ["dungeons:arch_castle*"]
+nombre = "Arch Castle (Arch-Illager)"
+grupo = "Bosses"
+icono = "🏰"
+addon = "alylicas-dungeons-addon-2-2"
+entidades = ["dungeons:arch_illager_resting"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_corrupt_coven"
+estructuras = ["dungeons:corrupt_coven*"]
+nombre = "Corrupt Coven (Corrupted Cauldron)"
+grupo = "Bosses"
+icono = "🧪"
+addon = "alylicas-dungeons-addon-2-2"
+entidades = ["dungeons:corrupted_cauldron_resting"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_endersent_lair"
+estructuras = ["dungeons:*_eye_lair", "dungeons:endersent_totem"]
+nombre = "Buried Enchanted Lair (ojos del Endersent)"
+grupo = "Bosses"
+icono = "👁️"
+addon = "alylicas-dungeons-addon-2-2"
+bloques = ["dungeons:void_fluid"]
+entidades = ["dungeons:binding_eye_resting", "dungeons:blight_eye_resting", "dungeons:ravenous_eye_resting", "dungeons:reaping_eye_resting", "dungeons:savage_eye_resting", "dungeons:spiked_eye_resting"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_fiery_forge"
+estructuras = ["dungeons:fiery_forge*", "dungeons:buried_forge*"]
+nombre = "Fiery Forge (Redstone Monstrosity)"
+grupo = "Bosses"
+icono = "⚒️"
+addon = "alylicas-dungeons-addon-2-2"
+botin = ["structures/fiery_forge_chest.json", "structures/fiery_forge_barrel.json"]
+bloques = ["dungeons:redstone_core_block", "dungeons:redstone_golem_head"]
+entidades = ["dungeons:redstone_monstrosity_resting", "dungeons:redstone_golem_resting"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_gale_sanctum"
+estructuras = ["dungeons:gale_sanctum*"]
+nombre = "Gale Sanctum (Tempest Golem)"
+grupo = "Bosses"
+icono = "🌪️"
+addon = "alylicas-dungeons-addon-2-2"
+botin = ["structures/gale_sanctum.json"]
+entidades = ["dungeons:tempest_golem_resting", "dungeons:squall_golem_resting", "dungeons:wind_totem_left", "dungeons:wind_totem_right"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_illager_camp"
+estructuras = ["dungeons:illager_camp*"]
+nombre = "Illager Camp"
+grupo = "Peligro y botín"
+icono = "🎯"
+addon = "alylicas-dungeons-addon-2-2"
+botin = ["structures/illager_camp.json"]
+entidades = ["dungeons:target_dummy"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_lone_fortress"
+estructuras = ["dungeons:lone_fortress*"]
+nombre = "Lone Fortress (Wretched Wraith)"
+grupo = "Bosses"
+icono = "👻"
+addon = "alylicas-dungeons-addon-2-2"
+botin = ["structures/fortress_barrel.json"]
+entidades = ["dungeons:wretched_wraith_resting"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_mycelia_ruin"
+estructuras = ["dungeons:mycelia_ruin*"]
+nombre = "Mycelia Ruin (Mooshroom Monstrosity)"
+grupo = "Bosses"
+icono = "🍄"
+addon = "alylicas-dungeons-addon-2-2"
+entidades = ["dungeons:mooshroom_monstrosity_resting"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_nameless_ruins"
+estructuras = ["dungeons:nameless_ruins*"]
+nombre = "Nameless Ruins (Nameless One)"
+grupo = "Bosses"
+icono = "🏺"
+addon = "alylicas-dungeons-addon-2-2"
+bloques = ["dungeons:desert_brick_pillar", "dungeons:desert_brick_pillar_base", "dungeons:desert_brick_pillar_base_gilded", "dungeons:desert_bricks", "dungeons:sandy_desert_bricks", "dungeons:desert_brick_slab"]
+entidades = ["dungeons:nameless_one_resting"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_nether_arena"
+estructuras = ["dungeons:nether_arena*"]
+nombre = "Nether Arena (Hovering Inferno)"
+grupo = "Bosses"
+icono = "🔥"
+addon = "alylicas-dungeons-addon-2-2"
+entidades = ["dungeons:boss_wildfire_resting"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_obsidian_pinnacle"
+estructuras = ["dungeons:obsidian_pinnacle*"]
+nombre = "Obsidian Pinnacle (Obsidian Monstrosity)"
+grupo = "Bosses"
+icono = "🗻"
+addon = "alylicas-dungeons-addon-2-2"
+entidades = ["dungeons:obsidian_monstrosity_resting"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_overgrown_temple"
+estructuras = ["dungeons:overgrown_temple*"]
+nombre = "Overgrown Temple (Jungle Abomination)"
+grupo = "Bosses"
+icono = "🌿"
+addon = "alylicas-dungeons-addon-2-2"
+entidades = ["dungeons:jungle_abomination_resting"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+[[lugar]]
+id = "aly_trial_arena"
+estructuras = ["dungeons:*trial_arena"]
+nombre = "Trial Arena (overworld: bosque, desierto, jungla, montaña, nieve, cueva)"
+grupo = "Peligro y botín"
+icono = "🏟️"
+addon = "alylicas-dungeons-addon-2-2"
+botin = ["trial_arena/vault/basic.json", "trial_arena/vault/desert.json", "trial_arena/vault/jungle.json", "trial_arena/vault/mountains.json", "trial_arena/vault/snowy.json", "trial_arena/stone_key.json", "trial_arena/mossy_key.json", "trial_arena/calcite_key.json"]
+bloques = ["dungeons:trial_totem_stone", "dungeons:trial_totem_mossy_stone", "dungeons:trial_totem_calcite"]
+radio = 64
+guia = "alylicas-dungeons-addon-2-2"
+
+# ====================================================================== bosses (BOMD)
+[[lugar]]
+id = "night_lich"
+nombre = "Torre del Night Lich"
+grupo = "Bosses"
+icono = "💀"
+addon = "bosses-of-mass-destruction-unofficial-port"
+bloques = ["bomd:chiseled_stone_altar"]
+entidades = ["bomd:night_lich_anchor"]
+radio = 32
+que = "Boss: Night Lich. Llega con una Estrella de almas (mata 50 no-muertos) y ponla en los altares."
+guia = "bosses-of-mass-destruction-unofficial-port"
+
+[[lugar]]
+id = "void_blossom"
+nombre = "Caverna del Void Blossom"
+grupo = "Bosses"
+icono = "🌸"
+addon = "bosses-of-mass-destruction-unofficial-port"
+bloques = ["bomd:void_blossom_cavern_seed"]
+entidades = ["bomd:void_blossom_anchor"]
+radio = 48
+que = "Boss: Void Blossom, en el fondo del mundo (y -60). Se encuentra con el Lirio del Vacío."
+guia = "bosses-of-mass-destruction-unofficial-port"
+
+[[lugar]]
+id = "gauntlet"
+nombre = "Arena del Nether Gauntlet"
+grupo = "Bosses"
+icono = "🧤"
+addon = "bosses-of-mass-destruction-unofficial-port"
+bloques = ["bomd:gauntlet_blackstone", "bomd:sealed_blackstone"]
+entidades = ["bomd:nether_gauntlet"]
+radio = 48
+que = "Boss: Nether Gauntlet, en una arena enterrada del Nether (y 15-41)."
+guia = "bosses-of-mass-destruction-unofficial-port"
+
+# ====================================================================== lo que no se reconoce
+# Una estructura con nombre que ninguna regla de arriba reconoce: sale con su id, para que se vea qué falta.
+[[lugar]]
+id = "estructura"
+nombre = "Estructura"
+grupo = "Rarezas"
+icono = "📍"
+que = "Algo que el mapa todavía no conoce."
+
+# ====================================================================== nombres bonitos
+# id de estructura (clave 0x77) → como sale en el mapa. Si falta, se ve el nombre del lugar.
+[nombres]
+"pf:village" = "Aldea Phoenix"
+"trek:abandoned_castle_pillager" = "Castillo abandonado"
+"trek:all_abandoned" = "Casita abandonada de montaña"
+"trek:base_1" = "Base del bosque"
+"trek:base_2" = "Tienda de exploradores"
+"trek:base_pillager" = "Base pillager"
+"trek:beehive_house" = "Casa colmena"
+"trek:birch_fort" = "Fuerte de abedul"
+"trek:bone_dragon" = "Altar del dragón de huesos"
+"trek:buried_village" = "Casa enterrada del desierto"
+"trek:camp_1" = "Campamento con estandartes"
+"trek:camp_2" = "Fogata en el bosque"
+"trek:camp_3" = "Campamento de la cabeza"
+"trek:camp_4" = "Campamento grande"
+"trek:castle" = "Castillo nevado"
+"trek:church" = "Iglesia"
+"trek:claw_pillager" = "Garra pillager"
+"trek:claw_spike" = "Garra de hielo"
+"trek:cold_hideout" = "Escondite helado"
+"trek:cold_red_trade" = "Barco mercante rojo"
+"trek:cooking_pork" = "Asador del bosque"
+"trek:cottage_island" = "Isla de la cabaña"
+"trek:coves" = "Calas escondidas"
+"trek:dark_oak_trade" = "Barco mercante de roble oscuro"
+"trek:desert_outpost" = "Puesto pillager del desierto"
+"trek:desert_ranch" = "Rancho del desierto"
+"trek:destroyed_house" = "Casa destruida"
+"trek:dirt_hut" = "Choza de tierra"
+"trek:elven_pillars" = "Pilares élficos"
+"trek:elven_tree" = "Árbol élfico"
+"trek:enchanter" = "Rincón del encantador"
+"trek:explorer_cabin" = "Cabaña del explorador"
+"trek:farm" = "Granja"
+"trek:farm_island" = "Isla granja flotante"
+"trek:farm_pillager" = "Granja tomada por pillagers"
+"trek:floating_farm_large" = "Granja flotante gigante"
+"trek:fort" = "Fuerte de piedra"
+"trek:frozen_remains" = "Restos congelados"
+"trek:frozen_tree" = "Árbol de hielo"
+"trek:graveyard" = "Cementerio"
+"trek:haunted_house" = "Casa embrujada"
+"trek:hobbit_hole" = "Madriguera hobbit"
+"trek:ice_fort" = "Fuerte de hielo"
+"trek:igloo_village" = "Aldea de iglús"
+"trek:jungle_outpost" = "Puesto pillager de la jungla"
+"trek:jungle_trade" = "Barco mercante de la jungla"
+"trek:jungle_treehouse" = "Casa del árbol"
+"trek:lush_ice" = "Templete de hielo frondoso"
+"trek:maison" = "Casona"
+"trek:mangrove_watchtower" = "Atalaya de mangle"
+"trek:maya" = "Templo maya"
+"trek:mushroom_house" = "Casa hongo"
+"trek:mushroom_island" = "Isla hongo"
+"trek:oasis" = "Oasis"
+"trek:offshore_platform_pillager" = "Plataforma pillager en el mar"
+"trek:orbital" = "Ruina circular"
+"trek:pillager_mansion" = "Mansión pillager"
+"trek:pillager_old_camp" = "Campamento pillager viejo"
+"trek:pillager_outpost_dark_forest" = "Puesto pillager del bosque oscuro"
+"trek:pillager_outpost_forest" = "Puesto pillager del bosque"
+"trek:pillager_outpost_mangrove" = "Puesto pillager del manglar"
+"trek:pillager_outpost_swamp" = "Puesto pillager del pantano"
+"trek:pillager_weapons" = "Armería pillager"
+"trek:plains" = "Huertitos"
+"trek:plains_cottage" = "Casa de campo grande"
+"trek:portal_sword" = "Espada del portal"
+"trek:pyramide_of_anubis" = "Pirámide de Anubis"
+"trek:railroad" = "Estación de tren"
+"trek:ritual" = "Círculo ritual"
+"trek:rocks" = "Rocas"
+"trek:ruine_bateaux" = "Barcos en ruinas"
+"trek:ruine_cabane" = "Cabaña en ruinas"
+"trek:ruine_tour" = "Torre en ruinas"
+"trek:ruins" = "Ruinas de piedra"
+"trek:ship_pillager" = "Barco pillager"
+"trek:sleepy_island" = "Isla dormida"
+"trek:small_desert_ruins" = "Ruinitas del desierto"
+"trek:small_pyramide" = "Pirámide chica"
+"trek:small_red_trade" = "Barquito mercante rojo"
+"trek:small_swamp_ruins" = "Ruinitas del pantano"
+"trek:smoldering_altar" = "Altar humeante"
+"trek:snow_cottage" = "Cabaña nevada"
+"trek:snowman" = "Muñeco de nieve gigante"
+"trek:sorcerers_house" = "Casa del hechicero"
+"trek:spruce_camp" = "Campamento de abeto"
+"trek:spruce_cottage" = "Cabaña de abeto"
+"trek:square_tower" = "Torre cuadrada"
+"trek:star_spike" = "Estrella de hielo"
+"trek:stelzen" = "Casa en zancos"
+"trek:stonehedge" = "Círculo de piedras"
+"trek:strange_house" = "Casa extraña"
+"trek:strange_stone" = "Piedra extraña"
+"trek:street_vendor_pillager" = "Puesto ambulante pillager"
+"trek:street_vendor_stall" = "Puesto ambulante"
+"trek:stronghold_big" = "Fortaleza gigante"
+"trek:sunken_city" = "Ciudad subterránea"
+"trek:termite_hill" = "Termitero"
+"trek:three_finger_ice" = "Tres dedos de hielo"
+"trek:tour" = "Torre de piedra"
+"trek:tour_desert" = "Torre del desierto"
+"trek:tower" = "Torre vigía"
+"trek:tower_island" = "Isla de la torre"
+"trek:tower_of_ice" = "Torre de hielo"
+"trek:two_woods" = "Troncos caídos"
+"trek:underwater_sword" = "Espada bajo el mar"
+"trek:village_cherry" = "Aldea Trek del cerezal"
+"trek:village_desert" = "Aldea Trek del desierto"
+"trek:village_plains" = "Aldea Trek de llanura"
+"trek:village_savanna" = "Aldea Trek de sabana"
+"trek:village_snowy" = "Aldea Trek nevada"
+"trek:village_swamp_vanilla" = "Aldea Trek del pantano"
+"trek:village_taiga" = "Aldea Trek de taiga"
+"trek:villager_castle" = "Castillo de aldeanos"
+"trek:villager_fortress" = "Fortín de aldeanos"
+"trek:villager_island" = "Isla de aldeanos con faro"
+"trek:wandering_trader_dark_oak" = "Carreta de comerciante (roble oscuro)"
+"trek:wandering_trader_oak" = "Carreta de comerciante (roble)"
+"trek:wandering_trader_spruce" = "Carreta de comerciante (abeto)"
+"trek:water_reservoir_pillager" = "Tanque de agua pillager"
+"trek:well" = "Pozo del desierto"
+"trek:well_pillager_medium" = "Pozo pillager"
+"trek:well_pillager_small" = "Pocito pillager"
+"trek:wild_stone" = "Roca salvaje"
+"trek:witch_tower" = "Torre de la bruja"
+"trek:wooden_manor" = "Mansión de madera"
+"voxen:ug_mineshaft" = "Mina subterránea"
+"voxen:ug_deep_mineshaft" = "Mina profunda de deepslate"
+"voxen:ug_tunnels" = "Red de túneles"
+"voxen:ug_fortress" = "Fortaleza enana de la forja"
+"voxen:ug_village_deepslate" = "Aldea de deepslate"
+"voxen:ug_village_mushroom" = "Aldea de hongos"
+"voxen:ug_village_lush" = "Aldea de la cueva frondosa"
+"dungeons:nameless_ruins" = "Nameless Ruins (Ruinas del Sin Nombre)"
+"dungeons:corrupt_coven" = "Corrupt Coven (Aquelarre Corrupto)"
+"dungeons:overgrown_temple" = "Overgrown Temple (Templo Cubierto)"
+"dungeons:gale_sanctum" = "Gale Sanctum (Santuario del Vendaval)"
+"dungeons:lone_fortress" = "Lone Fortress (Fortaleza Solitaria)"
+"dungeons:mycelia_ruin" = "Mycelia Ruin (Ruina de Micelio)"
+"dungeons:fiery_forge" = "Fiery Forge / Buried Forge (Forja Ardiente)"
+"dungeons:illager_camp" = "Illager Camp (Campamento Illager)"
+"dungeons:abyssal_monument" = "Abyssal Monument (Monumento Abisal)"
+"dungeons:obsidian_pinnacle" = "Obsidian Pinnacle (Pináculo de Obsidiana)"
+"dungeons:arch_castle" = "Arch Castle (Castillo del Arch-Illager)"
+"dungeons:binding_eye_lair" = "Buried Enchanted Lair: Binding Eye (Guarida del Endersent)"
+"dungeons:blight_eye_lair" = "Buried Enchanted Lair: Blight Eye (Guarida del Endersent)"
+"dungeons:ravenous_eye_lair" = "Buried Enchanted Lair: Ravenous Eye (Guarida del Endersent)"
+"dungeons:reaping_eye_lair" = "Buried Enchanted Lair: Reaping Eye (Guarida del Endersent)"
+"dungeons:savage_eye_lair" = "Buried Enchanted Lair: Savage Eye (Guarida del Endersent)"
+"dungeons:spiked_eye_lair" = "Buried Enchanted Lair: Spiked Eye (Guarida del Endersent)"
+"dungeons:endersent_totem" = "Endersent Totem (Tótem de la guarida)"
+"dungeons:broken_citadel" = "Broken Citadel (Ciudadela Rota)"
+"dungeons:nether_arena" = "Nether Arena (Arena del Nether)"
+"dungeons:ancient_portal" = "Ancient Portal (Ruina del Portal Ancestral)"
+"dungeons:trial_arena" = "Trial Arenas (Arenas de Prueba / Trial Totems)"
+"dungeons:end_trial_arena" = "End Trial Arena (Arena de Prueba del End)"
+"dungeons:cave_trial_arena" = "Arena de prueba (cueva)"
+"dungeons:jungle_trial_arena" = "Arena de prueba (jungla)"
+"dungeons:desert_trial_arena" = "Arena de prueba (desierto)"
+"dungeons:forest_trial_arena" = "Arena de prueba (bosque)"
+"dungeons:mountain_trial_arena" = "Arena de prueba (montaña)"
+"dungeons:snowy_trial_arena" = "Arena de prueba (nieve)"
+"simple_waystone:default_waystone" = "Waystone natural"
+"simple_waystone:desert_waystone" = "Waystone del desierto"
+"simple_waystone:taiga_waystone" = "Waystone de la taiga"
+"simple_waystone:ocean_waystone" = "Waystone del océano"
+"simple_waystone:nether_waystone" = "Waystone del Nether"
+"simple_waystone:crimson_waystone" = "Waystone carmesí"
+"simple_waystone:basalt_waystone" = "Waystone de basalto"
+"simple_waystone:house_teleporter_pad" = "Casita con plataforma de teletransporte (te manda lejísimos)"
+"minecraft:trial_chambers" = "Cámaras de desafío"
+"minecraft:igloo" = "Iglú"

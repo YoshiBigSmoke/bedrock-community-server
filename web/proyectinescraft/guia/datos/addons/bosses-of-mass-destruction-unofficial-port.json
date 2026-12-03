@@ -1,0 +1,479 @@
+{
+ "slug": "bosses-of-mass-destruction-unofficial-port",
+ "nombre": "Bosses of Mass Destruction (BOMD)",
+ "autor": "Rossetti (port a Bedrock) y Barribob (mod original de Java)",
+ "categoria": "bosses",
+ "lema": "Cuatro jefes legendarios, cada uno con su guarida y su ritual",
+ "resumen": "Trae 4 bosses enormes, uno por zona: el Night Lich en una torre de hielo, el Nether Gauntlet enterrado en el Nether, el Obsidilith en las islas lejanas del End y el Void Blossom en una caverna en lo más hondo del mundo. Cada uno se encuentra con una pista distinta (estrellas, lirios o un 'temblor' que te avisa) y suelta materiales para craftear objetos que no hay en vanilla. Pelean mejor en equipo: su vida crece con cuántos jugadores haya cerca.",
+ "empezar": [
+  "Night Lich (Overworld): mata no-muertos (zombies, esqueletos, ahogados, husks, phantoms, strays, piglins zombie...). Cada 50 te cae una Estrella de almas; ocupas 4 (las pueden juntar entre amigos).",
+  "Usa una Estrella de almas en el aire: un destello vuela hacia la torre del Lich y te dice la dirección y los bloques. La estrella cae unos bloques adelante: recógela.",
+  "Void Blossom (Overworld, bajo tierra): craftea un Lirio del Vacío (lirio de los valles + fragmento de amatista), ponlo en el piso y tócalo: te dice hacia dónde y a cuántos bloques está la caverna. Hay que bajar hasta Y -59.",
+  "Nether Gauntlet (Nether): solo pasea por el Nether. Cuando estés a 320 bloques o menos de una arena te sale en pantalla 'Resonancia del Guantelete' con dirección, distancia y Y 15. Excava hacia abajo hasta la arena.",
+  "Obsidilith (End): vete a las islas exteriores (a más de 768 bloques del centro del End). A 512 bloques te sale 'Resonancia del Obsidilith' con la dirección. Sube a la torre y usa un Ojo de Ender o Perla de Ender en el marco de arriba.",
+  "Lleva armadura buena, comida, pociones de curación, arco y bloques. Los bosses atacan a jugadores en Supervivencia y Aventura; en Creativo te ignoran."
+ ],
+ "mobs": [
+  {
+   "id": "bomd:night_lich",
+   "nombre": "Night Lich",
+   "es_boss": true,
+   "donde": "Overworld, en su torre (Torre del Night Lich). Aparece flotando a 15-30 bloques del centro de la torre.",
+   "que_hace": "Brujo que vuela y no tiene gravedad. Ataques normales: cometa (explota; si la regla mobGriefing está activa rompe unos cuantos bloques), ráfaga de 5 misiles mágicos (6 de daño cada uno + lentitud), invoca Fantasmas del Night Lich (máximo 3 a la vez) y se teletransporta a 20-35 bloques si no te ve, si se atora o si te le acercas a menos de 6 bloques. Fases: al bajar a 75%, 50% y 25% de vida entra en furia y hace en cadena lluvia de cometas, ráfaga de misiles y 9 fantasmas. Mientras está vivo deja el mundo en medianoche (noche eterna para todo el server). Si nadie está a 64 bloques por 10 segundos se cura completo y regresa a su lugar.",
+   "vida": 300,
+   "suelta": "2 Ánimas ancestrales, 3-6 huesos, 5-7 diamantes, 5 libros encantados (nivel 30, pueden traer encantamientos de tesoro) y 1500 de experiencia.",
+   "como_aparece": "Pon una Estrella de almas en cada uno de los 4 Altares de piedra cincelada de la torre (están en cruz, a 6 bloques del centro, en el piso del ritual unos 15 bloques arriba del suelo). Clic al altar con la estrella en la mano. Al poner la cuarta, los altares desaparecen y sale el Lich. Su vida crece con los jugadores a 64 bloques: 300 (1), 465 (2), 630 (3), 795 (4), 960 (5), 1125 (6), 1290 (7), 1455 (8)."
+  },
+  {
+   "id": "bomd:nether_gauntlet",
+   "nombre": "Nether Gauntlet",
+   "es_boss": true,
+   "donde": "Nether, en una arena enterrada de piedra negra pulida (47x47 bloques, de Y 15 a Y 41).",
+   "que_hace": "Un guante gigante flotante. SOLO recibe daño en el ojo, de frente, cuando lo tiene abierto; si le pegas en otro lado el golpe rebota. Ataques: puñetazo (10 de daño), puñetazo giratorio con energía (11, cuando le queda menos de 70%), láser que te sigue con retraso (7, desde menos de 85%) y ceguera de 7 segundos a todos a 64 bloques (desde menos de 50%). Sus puñetazos y el láser rompen bloques (si mobGriefing está activo). Tiene armadura alta. Si todos se van, se cura poco a poco.",
+   "vida": 250,
+   "suelta": "Al morir explota (rompe bloques si mobGriefing está activo), deja un cofre con 1 Ojo ardiente y 5 vetas de netherrack que terminan en Escombros ancestrales (ancient debris) alrededor. Da 1000 de experiencia en 20 tandas al jugador más cercano.",
+   "como_aparece": "En el centro de la arena hay una jaula de Piedra negra sellada (no se puede romper) con 5 bloques de Piedra negra del Gauntlet en cruz. Pica uno (tarda unos 5 s): la jaula se abre y sale el Gauntlet dormido con el ojo cerrado. Pégale en el ojo para despertarlo. Vida según jugadores: 250 (1), 388 (2), 525 (3), 663 (4), 800 (5), 938 (6), 1075 (7), 1213 (8)."
+  },
+  {
+   "id": "bomd:obsidilith",
+   "nombre": "Obsidilith",
+   "es_boss": true,
+   "donde": "The End, islas exteriores (a más de 768 bloques del centro). Arriba de su torre de ladrillo del End, purpur y obsidiana (Y 90 a 136).",
+   "que_hace": "Un monolito que casi no se mueve (si lo alejas más de 42 bloques regresa a su lugar). Ataques: estallido (si estás a menos de 6 bloques), ola de grietas que te prende fuego 5 s, picos que salen del piso donde vas a estar (con lentitud) y el 'yunque': se teletransporta 24 bloques arriba de ti y cae con una explosión que SÍ rompe bloques. Cada golpe de grieta quita 16. Cada vez que baja de 75%, 50% y 25% levanta 4 pilares de obsidiana a unos 13 bloques con una Runa de Obsidilith arriba y se vuelve INVENCIBLE hasta que rompan todas las runas. Es inmune a veneno y wither. Tiene armadura alta.",
+   "vida": 300,
+   "suelta": "Al morir hace una explosión chica, levanta un pilar de obsidiana de 16 bloques y arriba pone una caja de shulker con: 1 Corazón de obsidiana, botín de cofre de End City, 64 bloques de purpur y 64 de obsidiana. Da 1000 de experiencia en 20 tandas.",
+   "como_aparece": "Sube a la cima de la torre (Y 136). Con un Ojo de Ender o una Perla de Ender en la mano, dale clic al Marco de Obsidilith: hay un ritual de 5 segundos y aparece. Su vida NO crece con más jugadores. Con un Corazón de obsidiana puedes craftear otro marco y volver a invocarlo donde lo pongas."
+  },
+  {
+   "id": "bomd:void_blossom",
+   "nombre": "Void Blossom",
+   "es_boss": true,
+   "donde": "Overworld, bajo tierra hasta abajo (Y -64 a -32), en el centro de la Caverna del Void Blossom (65x65 bloques de deepslate, toba, musgo, flores de esporas y amatista).",
+   "que_hace": "Una flor gigante enraizada: no se mueve. Ataques: picos que salen del piso, olas de picos (si estás a 21 bloques o menos), bola de esporas que deja una nube de veneno de 7 s (desde menos de 75%) y pétalos cortantes que vuelan (desde menos de 50%). Cada ataque quita 12. Si le pegas con espada al tallo o raíz te regresa daño de espinas (8): pégale a la flor o usa arco. Al bajar a 75%, 50% y 25% planta 8 Flores curativas del Vacío a 15 bloques que la curan 10 cada 3 segundos: rómpanlas rápido. Desde 50% tres vienen rodeadas de Muros de enredaderas y desde 25% seis. Si todos se alejan 10 s, se cura y se reinicia.",
+   "vida": 350,
+   "suelta": "2 Espinas del Vacío, 2-3 Frutas cristalinas y 1000 de experiencia.",
+   "como_aparece": "Ya está ahí esperando: cuando la caverna se crea (al llegar a 24 bloques en horizontal del punto, o cuando se carga una caverna natural) aparece el Void Blossom en el centro. Usa el Lirio del Vacío para encontrarla. Vida según jugadores: 350 (1), 543 (2), 735 (3), 928 (4), 1120 (5), 1313 (6), 1505 (7), 1698 (8)."
+  },
+  {
+   "id": "bomd:lich_phantom",
+   "nombre": "Fantasma del Night Lich (Night Lich Phantom)",
+   "es_boss": false,
+   "donde": "Solo junto al Night Lich: él los invoca.",
+   "que_hace": "Phantom invocado que te persigue y muerde (6 de daño). Hasta 3 en ataques normales y 9 en la furia.",
+   "vida": 14,
+   "suelta": "0-1 membrana de phantom.",
+   "como_aparece": "Lo invoca el Night Lich durante la pelea. Al morir el Lich se borran los que queden."
+  },
+  {
+   "id": "minecraft:skeleton",
+   "nombre": "Guardián de la torre (Tower Guardian)",
+   "es_boss": false,
+   "donde": "Dentro de la Torre del Night Lich (2 guardias: uno en el sótano y otro en el piso del ritual).",
+   "que_hace": "Esqueleto normal con espada de piedra, casco y pechera de malla.",
+   "vida": 20,
+   "suelta": "Lo de un esqueleto normal.",
+   "como_aparece": "Aparecen cuando la torre se 'registra' (al acercarte). Se borran cuando matan al Lich."
+  }
+ ],
+ "items": [
+  {
+   "id": "bomd:soul_star",
+   "nombre": "Estrella de almas (Soul Star)",
+   "que_hace": "Úsala en el aire (en el Overworld) y te dice hacia dónde está la torre del Night Lich y a cuántos bloques; la estrella sale volando 12 bloques en esa dirección y cae: recógela. Si le das clic a un altar de la torre, se queda ahí (se gasta). Se necesitan 4 para invocar al Lich.",
+   "como_conseguir": "Cada jugador lleva su propia cuenta: cada 50 no-muertos que mates (zombie, esqueleto, ahogado, husk, phantom, stray, aldeano zombie, piglin zombie, zoglin, wither esqueleto, wither, caballos zombie y esqueleto) te cae una. Cuentan también con arco. Los zombies de otros addons NO cuentan.",
+   "receta": null
+  },
+  {
+   "id": "bomd:ancient_anima",
+   "nombre": "Ánima ancestral (Ancient Anima)",
+   "que_hace": "No se usa sola: es ingrediente de la Perla de Ender cargada, la Mesa de elevación y el Guardián de criaturas.",
+   "como_conseguir": "Suelta 2 el Night Lich.",
+   "receta": null
+  },
+  {
+   "id": "bomd:blazing_eye",
+   "nombre": "Ojo ardiente (Blazing Eye)",
+   "que_hace": "Ingrediente de la Mesa de elevación y del Amplificador de explosiones. No se quema en lava.",
+   "como_conseguir": "Viene en el cofre que aparece al matar al Nether Gauntlet (1 por pelea).",
+   "receta": null
+  },
+  {
+   "id": "bomd:void_thorn",
+   "nombre": "Espina del Vacío (Void Thorn)",
+   "que_hace": "Ingrediente de la Perla de Ender cargada y de la Lanza de inmersión terrestre.",
+   "como_conseguir": "Suelta 2 el Void Blossom.",
+   "receta": null
+  },
+  {
+   "id": "bomd:crystal_fruit",
+   "nombre": "Fruta cristalina (Crystal Fruit)",
+   "que_hace": "Comida que siempre puedes comer: 4 de hambre, Regeneración II por 15 s, Curación instantánea y Resistencia I por 30 s. Ideal para pelear bosses.",
+   "como_conseguir": "Suelta 2-3 el Void Blossom.",
+   "receta": null
+  },
+  {
+   "id": "bomd:obsidian_heart",
+   "nombre": "Corazón de obsidiana (Obsidian Heart)",
+   "que_hace": "Ingrediente de la Lanza de inmersión terrestre, el Guardián de criaturas, el Amplificador de explosiones, el Marco de Obsidilith y la Runa de Obsidilith.",
+   "como_conseguir": "Viene en la caja de shulker que deja el Obsidilith al morir (1 por pelea).",
+   "receta": null
+  },
+  {
+   "id": "bomd:charged_ender_pearl",
+   "nombre": "Perla de Ender cargada (Charged Ender Pearl)",
+   "que_hace": "Perla que NO se gasta: la avientas y te teletransporta a donde caiga, te da Resistencia II por 6 s y empuja a los mobs que estén cerca. Recarga de 9 segundos.",
+   "como_conseguir": "Crafteo (mesa, sin forma).",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": [],
+    "clave": {},
+    "ingredientes": [
+     "bomd:void_thorn",
+     "minecraft:ender_pearl",
+     "bomd:ancient_anima"
+    ],
+    "resultado": {
+     "id": "bomd:charged_ender_pearl",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bomd:earthdive_spear",
+   "nombre": "Lanza de inmersión terrestre (Earthdive Spear)",
+   "que_hace": "Arma de 9 de daño (250 de durabilidad). Mantén usar medio segundo viendo a una pared y te atraviesa: te teletransporta al primer hueco libre del otro lado (hasta 32 bloques de pared). Gasta 1 de durabilidad por uso, recarga de 1 s.",
+   "como_conseguir": "Crafteo en mesa.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "H",
+     "V",
+     "S"
+    ],
+    "clave": {
+     "H": "bomd:obsidian_heart",
+     "V": "bomd:void_thorn",
+     "S": "minecraft:stick"
+    },
+    "ingredientes": [
+     "bomd:obsidian_heart",
+     "bomd:void_thorn",
+     "minecraft:stick"
+    ],
+    "resultado": {
+     "id": "bomd:earthdive_spear",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bomd:brimstone_nectar",
+   "nombre": "Néctar de azufre (Brimstone Nectar)",
+   "que_hace": "Revive la guarida de un boss que ya mataron (a 48 bloques o menos): la torre del Lich vuelve a tener sus altares, el Void Blossom vuelve a aparecer en su caverna, la jaula del Gauntlet se vuelve a sellar y la arena del Obsidilith se reconstruye. Sirve para repetir la pelea. Se gasta.",
+   "como_conseguir": "Crafteo (mesa, sin forma).",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": [],
+    "clave": {},
+    "ingredientes": [
+     "minecraft:netherite_scrap",
+     "minecraft:dragon_breath",
+     "minecraft:ghast_tear"
+    ],
+    "resultado": {
+     "id": "bomd:brimstone_nectar",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bomd:void_lily",
+   "nombre": "Lirio del Vacío (Void Lily)",
+   "que_hace": "Bloque-flor localizador: ponlo en el Overworld y suelta polen que apunta hacia la Caverna del Void Blossom más cercana. Dale clic y te dice la dirección y los bloques. Brilla un poquito.",
+   "como_conseguir": "Crafteo (mesa, sin forma). A veces sale en el cofre de la caverna.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": [],
+    "clave": {},
+    "ingredientes": [
+     "minecraft:lily_of_the_valley",
+     "minecraft:amethyst_shard"
+    ],
+    "resultado": {
+     "id": "bomd:void_lily",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bomd:levitation_block",
+   "nombre": "Mesa de elevación (Table of Elevation)",
+   "que_hace": "Bloque que te deja volar: si estás a 3.5 bloques (en horizontal) de ella, tienes caída lenta; saltando subes y agachándote bajas. Sirve como elevador sin límite de altura. Da luz.",
+   "como_conseguir": "Crafteo en mesa.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " A ",
+     "GHG",
+     "CCC"
+    ],
+    "clave": {
+     "A": "bomd:ancient_anima",
+     "G": "minecraft:gold_ingot",
+     "H": "bomd:blazing_eye",
+     "C": "minecraft:obsidian"
+    },
+    "ingredientes": [
+     "bomd:ancient_anima",
+     "minecraft:gold_ingot",
+     "minecraft:gold_ingot",
+     "bomd:blazing_eye",
+     "minecraft:obsidian",
+     "minecraft:obsidian",
+     "minecraft:obsidian"
+    ],
+    "resultado": {
+     "id": "bomd:levitation_block",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bomd:mob_ward",
+   "nombre": "Guardián de criaturas (Mob Ward)",
+   "que_hace": "Borra a cualquier monstruo que aparezca a 64 bloques o menos de él (mientras su chunk esté cargado). Tu base queda libre de mobs hostiles.",
+   "como_conseguir": "Crafteo en mesa.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "A",
+     "H",
+     "C"
+    ],
+    "clave": {
+     "A": "bomd:ancient_anima",
+     "H": "bomd:obsidian_heart",
+     "C": "minecraft:obsidian"
+    },
+    "ingredientes": [
+     "bomd:ancient_anima",
+     "bomd:obsidian_heart",
+     "minecraft:obsidian"
+    ],
+    "resultado": {
+     "id": "bomd:mob_ward",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bomd:monolith",
+   "nombre": "Amplificador de explosiones (Blast Amplifier)",
+   "que_hace": "Cada explosión a 64 bloques o menos de él suelta un segundo golpe extra (más daño a los mobs, sin romper más bloques).",
+   "como_conseguir": "Crafteo en mesa.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "CCC",
+     "CEC",
+     "CHC"
+    ],
+    "clave": {
+     "C": "minecraft:obsidian",
+     "E": "bomd:blazing_eye",
+     "H": "bomd:obsidian_heart"
+    },
+    "ingredientes": [
+     "minecraft:obsidian",
+     "minecraft:obsidian",
+     "minecraft:obsidian",
+     "minecraft:obsidian",
+     "minecraft:obsidian",
+     "minecraft:obsidian",
+     "minecraft:obsidian",
+     "bomd:blazing_eye",
+     "bomd:obsidian_heart"
+    ],
+    "resultado": {
+     "id": "bomd:monolith",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bomd:obsidilith_end_frame",
+   "nombre": "Marco de Obsidilith (Obsidilith End Frame)",
+   "que_hace": "Altar para invocar al Obsidilith: clic con Ojo de Ender o Perla de Ender, 5 s de ritual y sale el boss. Funciona donde lo pongas.",
+   "como_conseguir": "Viene uno arriba de cada arena del Obsidilith (desaparece al invocarlo). También se craftea.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "EOE",
+     "ESE",
+     "EEE"
+    ],
+    "clave": {
+     "E": "minecraft:end_stone",
+     "O": "minecraft:obsidian",
+     "S": "bomd:obsidian_heart"
+    },
+    "ingredientes": [
+     "minecraft:end_stone",
+     "minecraft:end_stone",
+     "minecraft:end_stone",
+     "minecraft:end_stone",
+     "minecraft:end_stone",
+     "minecraft:end_stone",
+     "minecraft:end_stone",
+     "minecraft:obsidian",
+     "bomd:obsidian_heart"
+    ],
+    "resultado": {
+     "id": "bomd:obsidilith_end_frame",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "bomd:obsidilith_rune",
+   "nombre": "Runa de Obsidilith (Obsidilith Rune)",
+   "que_hace": "Bloque decorativo que brilla un poco. En la pelea, son las runas que hay que romper para quitarle el escudo al Obsidilith.",
+   "como_conseguir": "Crafteo en mesa (o las que pone el boss en sus pilares).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " O ",
+     "OHO",
+     " O "
+    ],
+    "clave": {
+     "O": "minecraft:obsidian",
+     "H": "bomd:obsidian_heart"
+    },
+    "ingredientes": [
+     "minecraft:obsidian",
+     "minecraft:obsidian",
+     "minecraft:obsidian",
+     "minecraft:obsidian",
+     "bomd:obsidian_heart"
+    ],
+    "resultado": {
+     "id": "bomd:obsidilith_rune",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "bloques": [
+  {
+   "id": "bomd:chiseled_stone_altar",
+   "nombre": "Altar de piedra cincelada",
+   "que_hace": "Los 4 altares del ritual del Night Lich. Se encienden al ponerles una Estrella de almas. Desaparecen cuando sale el Lich.",
+   "como_conseguir": "Solo en la torre del Night Lich (no tiene receta)."
+  },
+  {
+   "id": "bomd:gauntlet_blackstone",
+   "nombre": "Piedra negra del Gauntlet",
+   "que_hace": "Los 5 sellos en cruz de la jaula del Nether Gauntlet. Romper uno libera al boss.",
+   "como_conseguir": "Solo en la arena del Gauntlet."
+  },
+  {
+   "id": "bomd:sealed_blackstone",
+   "nombre": "Piedra negra sellada",
+   "que_hace": "Las paredes de la jaula del Gauntlet. No se pueden romper (ni con explosiones); se quitan solas al liberarlo.",
+   "como_conseguir": "Solo en la arena del Gauntlet."
+  },
+  {
+   "id": "bomd:void_blossom_healer",
+   "nombre": "Flor curativa del Vacío",
+   "que_hace": "Las planta el Void Blossom en la pelea y lo curan. Se rompen de un golpe.",
+   "como_conseguir": "Solo durante la pelea; se borran al terminar."
+  },
+  {
+   "id": "bomd:vine_wall",
+   "nombre": "Muro de enredaderas",
+   "que_hace": "Protege algunas flores curativas del Void Blossom. Se rompe en 1 s.",
+   "como_conseguir": "Solo durante la pelea; se borran al terminar."
+  },
+  {
+   "id": "bomd:void_blossom_cavern_seed",
+   "nombre": "Semilla de caverna del Vacío",
+   "que_hace": "Bloque invisible para el jugador que se convierte en la caverna completa del Void Blossom cuando alguien se acerca.",
+   "como_conseguir": "No se consigue (lo pone la generación del mundo a Y -60)."
+  },
+  {
+   "id": "bomd:night_lich_tower_seed",
+   "nombre": "Semilla de Torre del Night Lich",
+   "que_hace": "Bloque que se convierte en una torre del Lich al cargarse. La generación normal no lo usa.",
+   "como_conseguir": "No se consigue."
+  }
+ ],
+ "estructuras": [
+  {
+   "id": "bomd:night_lich_tower",
+   "nombre": "Torre del Night Lich",
+   "familia": "night_lich",
+   "donde": "Overworld. Sola en biomas fríos o nevados (solo en terreno nuevo) o donde apunte la Estrella de almas: hay un punto reservado por cada cuadro de 1600x1600 bloques y la torre aparece cuando llegas a 24 bloques de él, en el bioma que sea.",
+   "que_tiene": "Torre de hielo, hielo compacto, basalto y ladrillo de piedra de 30x30 y 79 de alto (empieza 8 bloques bajo el suelo). 5 cofres (2 en el sótano y 3 en los pisos de arriba) con diamantes, manzanas doradas (a veces encantadas), libros encantados, discos, etiquetas, armaduras de caballo y materiales; 2 esqueletos guardianes; 2 generadores de mobs; y en el piso del ritual los 4 altares del Lich.",
+   "rareza": "Muy rara de forma natural; con la Estrella de almas siempre hay una a menos de ~1600 bloques."
+  },
+  {
+   "id": "bomd:gauntlet_arena",
+   "nombre": "Arena del Nether Gauntlet",
+   "familia": "nether_gauntlet",
+   "donde": "Nether, enterrada: de Y 15 a Y 41. Una por cada cuadro de 512x512 bloques; se construye cuando un jugador pasa a 48 bloques del punto.",
+   "que_tiene": "Sala de 47x47 de ladrillo de piedra negra pulida, piedra negra, basalto y piedra negra dorada. En el centro, la jaula sellada con el Gauntlet adentro (sale al romper un sello).",
+   "rareza": "Común: hay varias dentro del borde del Nether; el aviso de 'Resonancia' te guía desde 320 bloques."
+  },
+  {
+   "id": "bomd:obsidilith_arena",
+   "nombre": "Arena del Obsidilith",
+   "familia": "obsidilith",
+   "donde": "The End, islas exteriores: a más de 768 bloques del centro. Una por cada cuadro de 1024x1024; se construye cuando llegas a 80 bloques. Base en Y 90, cima en Y 136.",
+   "que_tiene": "Torre de 33x33 y 47 de alto de ladrillo del End, purpur, obsidiana y varas del End, con el Marco de Obsidilith en la cima.",
+   "rareza": "Hay una por zona de 1024 bloques en el End exterior; el aviso de 'Resonancia' te guía desde 512 bloques."
+  },
+  {
+   "id": "bomd:void_blossom_cavern",
+   "nombre": "Caverna del Void Blossom",
+   "familia": "void_blossom",
+   "donde": "Overworld, en lo más hondo: de Y -64 a Y -32. Algunas nacen solas en terreno nuevo; además hay un punto por cada cuadro de 1024x1024 que el Lirio del Vacío te señala. Se construye al llegar a 24 bloques (en horizontal).",
+   "que_tiene": "Cueva de 65x65 de deepslate, toba, calcita, musgo, flores de esporas, amatista que crece y enredaderas con bayas brillantes. 1 cofre con amatista, bayas, manzanas doradas, diamantes y a veces un Lirio del Vacío. El Void Blossom esperando en el centro.",
+   "rareza": "Rara de forma natural; con el Lirio del Vacío siempre hay una a menos de ~1000 bloques."
+  }
+ ],
+ "mecanicas": [
+  "Vida que escala: el Lich, el Gauntlet y el Void Blossom ganan +55% de vida por cada jugador extra cerca (hasta 8). El Obsidilith siempre tiene 300.",
+  "Perfil de balance: por default 'bedrock_balanced' (vida escalada y explosiones más suaves). Un admin lo cambia con /scriptevent bomd:balance java_exact (original de Java, sin escalar) o bedrock_balanced.",
+  "Los bosses atacan a jugadores en Supervivencia y Aventura; a los de Creativo y Espectador los ignoran. También le pegan a cualquier mob que les pegue.",
+  "Reinicio: si nadie está cerca por 10 segundos (200 ticks), el Lich y el Void Blossom se curan completo y vuelven a su lugar. Todos se curan poco a poco cuando no tienen a quién pegarle, pero solo hasta el tope de la fase en la que van (75/50/25%).",
+  "Las guaridas del Lich, Gauntlet, Obsidilith y Void Blossom (las de las pistas) se reservan por coordenadas y el script las construye de golpe cuando un jugador llega cerca; la estructura incluye su aire, así que reemplaza lo que haya en ese espacio.",
+  "Pistas automáticas: en el Nether y en el End exterior te salen avisos de 'Resonancia' cada 5 s con dirección y distancia (320 bloques para el Gauntlet, 512 para el Obsidilith). En el Overworld se usan la Estrella de almas y el Lirio del Vacío.",
+  "Las Estrellas de almas se cuentan por jugador (contador guardado en el jugador); cuenta solo quien da el golpe final.",
+  "Al invocar al Lich se pone la medianoche y se mantiene de noche en TODO el mundo mientras esté vivo.",
+  "El Néctar de azufre permite repetir cualquier boss en su misma guarida.",
+  "Comandos de admin: /scriptevent bomd:locate nether_gauntlet (en el Nether), /scriptevent bomd:locate obsidilith (en el End), /scriptevent bomd:spawn_lich, /scriptevent bomd:reset_tower y las funciones /function bomd/<boss>/help, spawn, build_arena, cleanup."
+ ],
+ "tips": [
+  "Junten las Estrellas de almas entre todos: con 4 amigos, 50 no-muertos cada uno y ya tienen las 4.",
+  "Una noche cazando zombies y esqueletos con arco cuenta igual que con espada.",
+  "Gauntlet: apunta SIEMPRE al ojo de frente. Un arco ayuda cuando cierra el puño. Cuando lance ceguera, quédate quieto atrás de algo.",
+  "Void Blossom: lleven a alguien que se dedique solo a romper las flores curativas. Pégale a la flor de arriba, no al tallo, o usa arco para no comerte las espinas.",
+  "Obsidilith: cuando levante los 4 pilares, repártanse y rompan las runas de arriba lo más rápido posible; mientras tenga escudo no le hace nada ningún golpe. Lleven bloques para subir a los pilares.",
+  "Obsidilith: si lo ves desaparecer, mira hacia arriba y muévete: va a caer encima de ti.",
+  "Lleven Frutas cristalinas del Void Blossom a las demás peleas: curan y dan resistencia.",
+  "La Mesa de elevación y el Guardián de criaturas son de lo mejor para la base: elevador mágico y cero monstruos en 64 bloques."
+ ],
+ "ojo": [
+  "Los cometas del Night Lich y los puñetazos/láser del Nether Gauntlet rompen bloques con script (no es una explosión), así que la protección del spawn que cancela explosiones NO los detiene. Solo pasa si la regla mobGriefing está activa (viene activa por default). No respetan bedrock ni barreras, pero sí todo lo demás.",
+  "El 'yunque' del Obsidilith y su explosión al morir SÍ rompen bloques siempre (aunque mobGriefing esté apagado). Sus pilares ponen obsidiana y runas encima de lo que haya.",
+  "La explosión de muerte del Gauntlet rompe bloques (con mobGriefing) y el premio cambia bloques alrededor por netherrack y ancient debris (respeta cofres, bedrock y lava).",
+  "Las guaridas se construyen encima de lo que haya: si una torre del Lich, una arena del Gauntlet (Y 15-41 en el Nether), una caverna del Void Blossom (Y -64 a -32) o una arena del Obsidilith cae donde alguien construyó o minó, se lo come.",
+  "El punto que reserva la Estrella de almas o el Lirio del Vacío puede quedar fuera del borde del mundo si estás cerca de la orilla; prueben desde más al centro.",
+  "El Guardián de criaturas borra TODO monstruo que aparezca a 64 bloques, incluidos mobs de otros addons (invasiones, mazmorras) y hasta el Obsidilith. No lo pongan cerca de la arena de bosses.",
+  "La Lanza de inmersión terrestre atraviesa paredes de hasta 32 bloques: sirve para meterse a bases cerradas.",
+  "Mientras viva el Night Lich se queda de noche para todos (salen más mobs en todo el mundo).",
+  "Casi todos los mensajes del addon (pistas, avisos) salen en inglés."
+ ],
+ "conteo": "4 bosses, 2 mobs de apoyo (Fantasma del Lich y guardias esqueleto), 9 items, 13 bloques (6 crafteables), 9 recetas, 4 estructuras."
+}

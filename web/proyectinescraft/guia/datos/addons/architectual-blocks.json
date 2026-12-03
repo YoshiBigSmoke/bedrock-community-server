@@ -1,0 +1,377 @@
+{
+ "slug": "architectual-blocks",
+ "nombre": "Architectual Blocks",
+ "autor": "DungeonStudio (Francisco1893, axos_mc) y Squared Creations (Chewawiii)",
+ "categoria": "construccion",
+ "lema": "Más de 500 variantes de piedra para construir en serio, todas en la cortadora",
+ "resumen": "Agrega 547 bloques de construcción hechos de 17 piedras de vanilla: ladrillos, baldosas, adoquines, versiones musgosas, oscuras, grabadas, más columnas (base, pilar y capitel) y sus losas, escaleras y muros. Todo sale de la cortadora de piedra normal: no hay mesas especiales ni recetas raras.",
+ "empezar": [
+  "Haz una cortadora de piedra vanilla (3 de piedra lisa abajo y 1 lingote de hierro arriba al centro).",
+  "Junta bloques del material que te guste: piedra lisa, andesita, diorita, granito, toba, calcita, arenisca, basalto, ladrillos, barro, resina, prismarina, pizarra abismal, etc.",
+  "Abre la cortadora, pon 1 bloque y elige la variante que quieras de la lista (cada bloque da 1 variante, o 2 si es losa).",
+  "Las recetas se desbloquean solas en cuanto traes ese material en el inventario.",
+  "Columnas: pon una Base abajo, Pilares en medio y un Capitel arriba. El pilar y el capitel giran según la cara donde los pongas, como los troncos."
+ ],
+ "grupos": [
+  {
+   "nombre": "Piedra",
+   "cuantos": 19,
+   "ejemplos": [
+    "Baldosas de Piedra",
+    "Capitel de Piedra",
+    "Pilar de Piedra",
+    "Grabada de Piedra",
+    "Oscura de Piedra",
+    "Pulida de Piedra"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Piedra (la lisa: cocina adoquín en el horno)."
+  },
+  {
+   "nombre": "Andesita",
+   "cuantos": 34,
+   "ejemplos": [
+    "Ladrillos de Andesita",
+    "Ladrillos de Andesita Musgosa",
+    "Adoquín de Andesita",
+    "Baldosas de Andesita",
+    "Capitel de Andesita",
+    "Lisa de Andesita"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Andesita (el Muro de Pulida de Andesita sale de Andesita pulida)."
+  },
+  {
+   "nombre": "Diorita",
+   "cuantos": 34,
+   "ejemplos": [
+    "Ladrillos de Diorita",
+    "Ladrillos de Diorita Musgosa",
+    "Baldosas de Diorita",
+    "Capitel de Diorita",
+    "Cincelada de Diorita"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Diorita (el muro pulido sale de Diorita pulida)."
+  },
+  {
+   "nombre": "Granito",
+   "cuantos": 34,
+   "ejemplos": [
+    "Ladrillos de Granito",
+    "Ladrillos de Granito Musgoso",
+    "Baldosas de Granito",
+    "Capitel de Granito",
+    "Cincelado de Granito"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Granito (el muro pulido sale de Granito pulido)."
+  },
+  {
+   "nombre": "Toba",
+   "cuantos": 27,
+   "ejemplos": [
+    "Ladrillos de Toba Musgosa",
+    "Adoquín de Toba",
+    "Adoquín de Toba Musgosa",
+    "Baldosas de Toba",
+    "Pilar de Toba"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Toba (sale abajo de la capa 0, junto a la pizarra abismal)."
+  },
+  {
+   "nombre": "Pizarra abismal",
+   "cuantos": 21,
+   "ejemplos": [
+    "Ladrillos de Pizarra Profunda Sculk",
+    "Adoquín de Pizarra Profunda Sculk",
+    "Capitel de Pizarra Profunda",
+    "Pilar de Pizarra Profunda",
+    "Cortada de Pizarra Profunda"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Pizarra abismal normal (no la rocosa: cocina la pizarra abismal rocosa en el horno o pícala con Toque de seda)."
+  },
+  {
+   "nombre": "Calcita",
+   "cuantos": 40,
+   "ejemplos": [
+    "Ladrillos de Calcita",
+    "Ladrillos de Calcita Musgosa",
+    "Baldosas de Calcita",
+    "Grabada de Calcita",
+    "Capitel de Calcita"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Calcita (la capa blanca de las geodas de amatista)."
+  },
+  {
+   "nombre": "Piedra goteante (estalactita)",
+   "cuantos": 40,
+   "ejemplos": [
+    "Ladrillos de Piedra Goteante",
+    "Ladrillos de Piedra Goteante Musgosa",
+    "Baldosas de Piedra Goteante",
+    "Pilar de Piedra Goteante",
+    "Grabada de Piedra Goteante"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Bloque de espeleotema / piedra goteante (cuevas de estalactitas)."
+  },
+  {
+   "nombre": "Basalto",
+   "cuantos": 40,
+   "ejemplos": [
+    "Ladrillos de Basalto",
+    "Ladrillos de Basalto Musgoso",
+    "Baldosas de Basalto",
+    "Grabado de Basalto",
+    "Liso de Basalto"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Basalto (Nether, deltas de basalto)."
+  },
+  {
+   "nombre": "Ladrillo",
+   "cuantos": 33,
+   "ejemplos": [
+    "Capitel de Ladrillo",
+    "Pilar de Ladrillo",
+    "Adoquín de Ladrillo",
+    "Musgoso de Ladrillo",
+    "Cortado de Ladrillo",
+    "Baldosas de Ladrillo"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Ladrillos (el bloque que se hace con 4 ladrillos de barro cocido)."
+  },
+  {
+   "nombre": "Barro",
+   "cuantos": 36,
+   "ejemplos": [
+    "Adoquín de Barro",
+    "Ladrillos de Barro Musgoso",
+    "Pulido de Barro",
+    "Grabado de Barro",
+    "Oscuro de Barro"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Barro (moja tierra con una botella de agua; sale en los manglares)."
+  },
+  {
+   "nombre": "Arenisca",
+   "cuantos": 34,
+   "ejemplos": [
+    "Ladrillos de Arenisca",
+    "Ladrillos de Arenisca Seca",
+    "Baldosas de Arenisca",
+    "Capitel de Arenisca",
+    "Pilar de Arenisca"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Arenisca (desierto, o 4 de arena en la mesa)."
+  },
+  {
+   "nombre": "Arenisca roja",
+   "cuantos": 34,
+   "ejemplos": [
+    "Ladrillos de Arenisca Roja",
+    "Ladrillos de Arenisca Roja Seca",
+    "Baldosas de Arenisca Roja",
+    "Capitel de Arenisca Roja",
+    "Pulida de Arenisca Roja"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Arenisca roja (badlands/mesa, o 4 de arena roja)."
+  },
+  {
+   "nombre": "Prismarina",
+   "cuantos": 31,
+   "ejemplos": [
+    "Ladrillos de Prismarina de Alga",
+    "Adoquín de Prismarina de Alga",
+    "Baldosas de Prismarina",
+    "Pilar de Prismarina",
+    "Muro de Ladrillos de Prismarina"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Prismarina (casi todo), Ladrillos de prismarina o Prismarina oscura (sus muros). Sale de los monumentos del océano."
+  },
+  {
+   "nombre": "Resina",
+   "cuantos": 32,
+   "ejemplos": [
+    "Ladrillos de Resina Pálida Musgosa",
+    "Adoquín de Resina Pálida Musgosa",
+    "Baldosas de Resina",
+    "Pulida de Resina",
+    "Capitel de Resina"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Resina (9 grumos de resina; los grumos salen del corazón de creaking en el Jardín pálido)."
+  },
+  {
+   "nombre": "Cinabrio",
+   "cuantos": 29,
+   "ejemplos": [
+    "Ladrillos de Cinabrio Musgoso",
+    "Baldosas de Cinabrio",
+    "Pilar de Cinabrio",
+    "Grabado de Cinabrio",
+    "Capitel de Cinabrio"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Cinabrio (bloque nuevo de vanilla, de las cuevas de azufre)."
+  },
+  {
+   "nombre": "Azufre",
+   "cuantos": 29,
+   "ejemplos": [
+    "Ladrillos de Azufre Musgoso",
+    "Adoquín de Azufre",
+    "Baldosas de Azufre",
+    "Grabado de Azufre",
+    "Capitel de Azufre"
+   ],
+   "como_conseguir": "Cortadora de piedra (vanilla) con 1 bloque de Azufre (bloque nuevo de vanilla, de las cuevas de azufre). En el libro de recetas el grupo sale como \"Sulfur\"."
+  }
+ ],
+ "bloques": [
+  {
+   "id": "archt:stone_capital",
+   "nombre": "Capitel de Piedra",
+   "que_hace": "Remate de columna (la parte de arriba). Gira según la cara donde lo pongas.",
+   "como_conseguir": "Cortadora de piedra con 1 Piedra.",
+   "receta": {
+    "tipo": "cortadora",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:stone"
+    ],
+    "resultado": {
+     "id": "archt:stone_capital",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "archt:stone_pillar",
+   "nombre": "Pilar de Piedra",
+   "que_hace": "Tramo de columna; se acuesta o se para según dónde lo pongas, como un tronco.",
+   "como_conseguir": "Cortadora de piedra con 1 Piedra.",
+   "receta": {
+    "tipo": "cortadora",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:stone"
+    ],
+    "resultado": {
+     "id": "archt:stone_pillar",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "archt:stone_base",
+   "nombre": "Base de Piedra",
+   "que_hace": "Pie de columna (la parte de abajo).",
+   "como_conseguir": "Cortadora de piedra con 1 Piedra.",
+   "receta": {
+    "tipo": "cortadora",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:stone"
+    ],
+    "resultado": {
+     "id": "archt:stone_base",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "archt:stone_tiles",
+   "nombre": "Baldosas de Piedra",
+   "que_hace": "Piso de baldosas; también hay losa, escalera y muro de baldosas.",
+   "como_conseguir": "Cortadora de piedra con 1 Piedra.",
+   "receta": {
+    "tipo": "cortadora",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:stone"
+    ],
+    "resultado": {
+     "id": "archt:stone_tiles",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "archt:andesite_bricks_slab",
+   "nombre": "Losa de Ladrillos de Andesita",
+   "que_hace": "Losa: pon otra igual encima (o debajo si es de arriba) y se vuelve losa doble. Al romper la doble te da las 2.",
+   "como_conseguir": "Cortadora de piedra: 1 Andesita = 2 losas.",
+   "receta": {
+    "tipo": "cortadora",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:andesite"
+    ],
+    "resultado": {
+     "id": "archt:andesite_bricks_slab",
+     "cantidad": 2
+    }
+   }
+  },
+  {
+   "id": "archt:deepslate_sculk_bricks",
+   "nombre": "Ladrillos de Pizarra Profunda Sculk",
+   "que_hace": "Ladrillo oscuro con manchas de sculk, ideal para bases tenebrosas.",
+   "como_conseguir": "Cortadora de piedra con 1 Pizarra abismal.",
+   "receta": {
+    "tipo": "cortadora",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:deepslate"
+    ],
+    "resultado": {
+     "id": "archt:deepslate_sculk_bricks",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "archt:polished_andesite_wall",
+   "nombre": "Muro de Pulida de Andesita",
+   "que_hace": "Muro que se conecta solo con los bloques de al lado, igual que los de vanilla.",
+   "como_conseguir": "Cortadora de piedra con 1 Andesita pulida.",
+   "receta": {
+    "tipo": "cortadora",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:polished_andesite"
+    ],
+    "resultado": {
+     "id": "archt:polished_andesite_wall",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "mecanicas": [
+  "Todas las 548 recetas son de cortadora de piedra (etiqueta \"stonecutter\"): 1 bloque de vanilla = 1 variante; las losas dan 2. No hay recetas de mesa ni bloques especiales de crafteo.",
+  "Formas que se repiten en casi cada material: Ladrillos, Ladrillos musgosos, Adoquín, Adoquín musgoso, Baldosas, Baldosas rotas, Ladrillos rotos, Cincelado, Cortado, Grabado, Liso, Pulido, Oscuro, y la columna Base + Pilar + Capitel.",
+  "De las 547 piezas: 235 bloques completos, 102 losas, 102 escaleras y 108 muros.",
+  "Variantes especiales por material: Sculk (pizarra abismal), de Alga (prismarina), Seca (arenisca y arenisca roja), Pálida musgosa (resina).",
+  "Losas: si pones una losa sobre otra igual se juntan en losa doble (lo hace un script del addon); al romperla sueltas 2.",
+  "Muros: un script los revisa seguido y los conecta solos con bloques sólidos de al lado y con escaleras que les den la espalda; no se pegan a antorchas, botones, letreros, alfombras, cercas, plantas, etc.",
+  "Escaleras: hacen esquinas automáticas con otras escaleras, como las de vanilla.",
+  "Los bloques completos aguantan explosiones mucho mejor que la piedra normal (resistencia 30 contra 6 de la piedra).",
+  "Con pico se pican rápido; a mano tardan bastante más."
+ ],
+ "tips": [
+  "Para ver todo lo que hay de un material, solo pon 1 bloque en la cortadora y desliza la lista.",
+  "Mezcla Ladrillos + Ladrillos musgosos + Ladrillos rotos del mismo material para paredes que se vean viejas y con textura.",
+  "Arma columnas de verdad: Base abajo, varios Pilares y Capitel arriba.",
+  "La Piedra goteante, la Calcita y el Basalto son los que más variantes tienen (40 cada uno).",
+  "La Piedra que pide la cortadora es la lisa: cocina adoquín en el horno para sacarla.",
+  "Real Vanilla Sit: te puedes sentar en las losas de este addon con la mano vacía (en sus escaleras probablemente no)."
+ ],
+ "ojo": [
+  "Varios nombres en español quedaron raros: \"Rota de Andesita\" puede ser los ladrillos rotos o las baldosas rotas (los dos se llaman igual), \"Oscura de...\" es la versión oscura y \"Cortada/Grabada/Lisa de...\" son los acabados. Si tienes el juego en inglés salen bien (Broken Andesite Tiles, Dark Andesite, etc.).",
+  "El grupo del Azufre sale como \"Sulfur\" en el libro de recetas (no está traducido).",
+  "Los Capiteles y Pilares se orientan según la cara donde apuntes al ponerlos: si quedan de lado, quítalos y ponlos apuntando arriba o abajo."
+ ],
+ "conteo": "547 bloques (235 completos, 102 losas, 102 escaleras, 108 muros) en 17 materiales; 548 recetas, todas de cortadora de piedra. Sin items, mobs ni estructuras."
+}

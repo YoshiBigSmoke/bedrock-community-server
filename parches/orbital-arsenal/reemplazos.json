@@ -1,0 +1,45 @@
+{
+  "descripcion": "Orbital Arsenal: nunca modificar bloques dentro de las zonas protegidas publicadas por el plugin (scoreboard zc_zonas).",
+  "reemplazos": [
+    {
+      "archivo": "scripts/lib/terra.js",
+      "buscar": "import { safe } from \"./util.js\";",
+      "reemplazar": "import { safe } from \"./util.js\";\nimport { restarZonas, intacta, enZona } from \"./zc_zonas.js\"; // parche ProyectinesCraft"
+    },
+    {
+      "archivo": "scripts/lib/terra.js",
+      "buscar": "  if (y1 > y2) return;\n  const dx = x2 - x1 + 1,",
+      "reemplazar": "  if (y1 > y2) return;\n  // parche ProyectinesCraft: le restamos las zonas protegidas y rellenamos solo lo que queda afuera\n  { const caja = [x1, y1, z1, x2, y2, z2], piezas = restarZonas(caja);\n    if (!intacta(caja, piezas)) { for (const q of piezas) fill(dim, { x: q[0], y: q[1], z: q[2] }, { x: q[3], y: q[4], z: q[5] }, block, grp, delay, mode); return; } }\n  const dx = x2 - x1 + 1,"
+    },
+    {
+      "archivo": "scripts/lib/terra.js",
+      "buscar": "  safe(() => dim.runCommand(`fill ${Math.floor(Math.min(a.x, b.x))} ${y1} ${Math.floor(Math.min(a.z, b.z))} ${Math.floor(Math.max(a.x, b.x))} ${y2} ${Math.floor(Math.max(a.z, b.z))} ${block}`));",
+      "reemplazar": "  // parche ProyectinesCraft: le restamos las zonas protegidas\n  const caja = [Math.floor(Math.min(a.x, b.x)), y1, Math.floor(Math.min(a.z, b.z)), Math.floor(Math.max(a.x, b.x)), y2, Math.floor(Math.max(a.z, b.z))];\n  for (const q of restarZonas(caja)) safe(() => dim.runCommand(`fill ${q[0]} ${q[1]} ${q[2]} ${q[3]} ${q[4]} ${q[5]} ${block}`));"
+    },
+    {
+      "archivo": "scripts/lib/terra.js",
+      "buscar": "          if (onlySolid && (blk.isAir || blk.isLiquid)) continue;",
+      "reemplazar": "          if (onlySolid && (blk.isAir || blk.isLiquid)) continue;\n          if (enZona(e.x, e.y, e.z)) continue; // parche ProyectinesCraft"
+    },
+    {
+      "archivo": "scripts/skills/cryo.js",
+      "buscar": "import { fill, job, topY, Group } from \"../lib/terra.js\";",
+      "reemplazar": "import { fill, job, topY, Group } from \"../lib/terra.js\";\nimport { enZona } from \"../lib/zc_zonas.js\"; // parche ProyectinesCraft"
+    },
+    {
+      "archivo": "scripts/skills/cryo.js",
+      "buscar": "          try { b.setType(to); } catch (err) { }",
+      "reemplazar": "          if (!enZona(x, ty, z)) try { b.setType(to); } catch (err) { } // parche ProyectinesCraft"
+    },
+    {
+      "archivo": "scripts/lib/launch.js",
+      "buscar": "import { holdZone, freeZone, whenLoaded, nearPlayer } from \"./zone.js\";",
+      "reemplazar": "import { holdZone, freeZone, whenLoaded, nearPlayer } from \"./zone.js\";\nimport { enZona } from \"./zc_zonas.js\"; // parche ProyectinesCraft"
+    },
+    {
+      "archivo": "scripts/lib/launch.js",
+      "buscar": "  const C = { x: T.x + 0.5, y: T.y + 1, z: T.z + 0.5 };",
+      "reemplazar": "  const C = { x: T.x + 0.5, y: T.y + 1, z: T.z + 0.5 };\n  // parche ProyectinesCraft: si el objetivo está DENTRO de una zona protegida, no sale\n  if (enZona(T.x, T.y, T.z)) {\n    try { p.onScreenDisplay.setActionBar(\"§c§lZona protegida: aquí no caen ataques orbitales\"); } catch (e) { }\n    freeZone(o.zone);\n    o.release();\n    return \"blocked\";\n  }"
+    }
+  ]
+}

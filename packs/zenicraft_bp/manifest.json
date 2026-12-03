@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "ProyectinesCraft",
+    "description": "Estructuras, items y bloques de ProyectinesCraft",
+    "uuid": "04ce4d11-3980-4f09-97ed-4b81e804f980",
+    "version": [1, 3, 1],
+    "min_engine_version": [1, 21, 50]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "fd210ca8-fa52-4b09-8584-718bbc387a08",
+      "version": [1, 0, 0]
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+# lucky.toml — LOS LUCKY BLOCKS de ProyectinesCraft. Fuente de verdad de QUÉ puede salir.
+#
+# El plugin zenicraft-minijuegos (lucky.py) sabe CÓMO hacer cada `tipo`; aquí se declara QUÉ sale y
+# qué tan seguido. ¿Otra suerte? → otro [[suerte]] con un `tipo` de la lista. Solo hay que programar
+# para un TIPO nuevo. Viaja dentro de la wheel: para cambiar algo, edita aquí → scripts/zeni.sh reiniciar.
+# Si algo está mal escrito (tipo que no existe, peso 0, id repetido) el plugin NO carga los lucky
+# blocks y lo dice en el log (scripts/zeni.sh logs).
+#
+# CÓMO SE ELIGE (selección con PESOS): una ruleta donde cada suerte tiene un pedazo del tamaño de su
+# `peso`. Probabilidad = peso / suma de los pesos. Suman 100 a propósito: el peso es (casi) el %.
+# Las de `desde` mayor a la semana actual no entran a la ruleta; cuando abren suman 1-2 más.
+# En el juego, un op ve los % de verdad con /lucky.
+#
+# REGLA DE LA CASA: las malas pueden doler (hasta matarte) pero NUNCA rompen construcciones. La TNT y
+# los creepers de un lucky block explotan "de mentira": partículas + sonido + daño, sin romper bloques.
+#
+# ECONOMÍA: en promedio un lucky block vale MENOS de lo que cuesta en la tienda (150 Pines, ver
+# economia.toml), contando los items a precio de tienda: ~140. Y casi nada regresa como Pines →
+# saca dinero de circulación. Si le subes a las buenas, súbele el precio.
+#
+# Campos de cada [[suerte]]:
+#   id        único (minúsculas y _)
+#   tipo      items | pines | mobs | mlg | efectos | escapa | comandos | nada   (detalle abajo)
+#   peso      qué tan seguido sale (entero > 0)
+#   mensaje   lo que ve quien lo rompió, en grande. {n} = la cantidad que salió (pines)
+#   anunciar  true = lo ve todo el server en el chat (para las MUY buenas o MUY malas)
+#   desde     semana desde la que puede salir (default 0 = siempre). Para items de addons.
+#   meme      sonido del addon meme-soundboard (se oye desde `memes_desde`, cuando abre el addon)
+#   sonido    sonido vanilla: el que suena si no hay meme o si el addon todavía no abre
+#   tablas    dónde sale: "survival" (default) y/o "guerra" (los lucky blocks de Lucky Block Wars)
+#
+# Los tipos:
+#   items     items = [{ id, cantidad = 3 o [min, max], encantamientos = { "minecraft:sharpness" = 3 } }]
+#             Los vanilla (minecraft:...) SALEN DEL BLOQUE; los de addons (y el propio lucky block) te
+#             llegan directo con /give (la API de Endstone falla con items de addon).
+#   pines     cantidad = [min, max]  → los paga el plugin de economía
+#   mobs      mob = "minecraft:husk", cantidad, nombre (letrero), altura (aparecen arriba y caen),
+#             explota = daño máximo de su explosión DE MENTIRA (para tnt y creeper; radio 5)
+#   mlg       te sube `altura` bloques y te pone una cubeta de agua en la mano. Solo a cielo abierto
+#             en el Overworld y con un espacio libre en la barra; si no se puede, sale otra suerte.
+#   efectos   efectos = [{ id = "levitation", segundos = 4, nivel = 1 }]   (nivel 0 = I, 1 = II...)
+#   escapa    el lucky block "se escapa": aparece otro a `radio` bloques. Si no hay dónde, sale otra.
+#   comandos  comandos = ["summon ... {x} {y} {z}"]  → se corren en la dimensión del bloque.
+#             {jugador} = su nombre, {x} {y} {z} = donde estaba el bloque.
+#   nada      solo el mensaje y el sonido.
+
+[lucky]
+memes_desde = 1          # semana en que abre meme-soundboard (config/temporada.toml)
+
+# =====================================================================
+#  BUENAS (50)
+# =====================================================================
+
+[[suerte]]
+id = "diamantes"
+tipo = "items"
+peso = 5
+mensaje = "§b§l¡Diamantes!"
+meme = "flappy.victorysoundeffect"
+sonido = "random.levelup"
+items = [{ id = "minecraft:diamond", cantidad = [1, 3] }]
+
+[[suerte]]
+id = "hierro"
+tipo = "items"
+peso = 7
+mensaje = "§f¡Hierro pa' la armadura!"
+sonido = "random.orb"
+items = [{ id = "minecraft:iron_ingot", cantidad = [6, 12] }]
+
+[[suerte]]
+id = "oro_esmeraldas"
+tipo = "items"
+peso = 5
+mensaje = "§6¡Oro y esmeraldas!"
+sonido = "random.orb"
+items = [{ id = "minecraft:gold_ingot", cantidad = [4, 8] }, { id = "minecraft:emerald", cantidad = [2, 5] }]
+
+[[suerte]]
+id = "pico_encantado"
+tipo = "items"
+peso = 2
+anunciar = true
+mensaje = "§b§l¡Pico de diamante encantado!"
+meme = "flappy.victorysoundeffect"
+sonido = "random.levelup"
+items = [{ id = "minecraft:diamond_pickaxe", encantamientos = { "minecraft:efficiency" = 3, "minecraft:unbreaking" = 2 } }]
+
+[[suerte]]
+id = "espada_encantada"
+tipo = "items"
+tablas = ["survival", "guerra"]
+peso = 2
+anunciar = true
+mensaje = "§b§l¡Espada de diamante encantada!"
+meme = "flappy.victorysoundeffect"
+sonido = "random.levelup"
+items = [{ id = "minecraft:diamond_sword", encantamientos = { "minecraft:sharpness" = 2, "minecraft:looting" = 1 } }]
+
+[[suerte]]
+id = "armadura_hierro"
+tipo = "items"
+tablas = ["survival", "guerra"]
+peso = 3
+mensaje = "§f§l¡Armadura de hierro completa!"
+sonido = "armor.equip_iron"
+items = [
+  { id = "minecraft:iron_helmet" }, { id = "minecraft:iron_chestplate" },
+  { id = "minecraft:iron_leggings" }, { id = "minecraft:iron_boots" },
+]
+
+[[suerte]]
+id = "manzanas_doradas"
+tipo = "items"
+tablas = ["survival", "guerra"]
+peso = 4
+mensaje = "§6¡Manzanas doradas!"
+sonido = "random.orb"
+items = [{ id = "minecraft:golden_apple", cantidad = [1, 2] }]
+
+[[suerte]]
+id = "manzana_encantada"
+tipo = "items"
+peso = 1
+anunciar = true
+mensaje = "§d§l¡MANZANA ENCANTADA!"
+meme = "flappy.ohmygodmeme"
+sonido = "random.totem"
+items = [{ id = "minecraft:enchanted_golden_apple" }]
+
+[[suerte]]
+id = "totem"
+tipo = "items"
+peso = 1
+anunciar = true
+mensaje = "§e§l¡Tótem de la inmortalidad!"
+meme = "flappy.ohmygodmeme"
+sonido = "random.totem"
+items = [{ id = "minecraft:totem_of_undying" }]
+
+[[suerte]]
+id = "pines"
+tipo = "pines"
+peso = 6
+mensaje = "§e+{n} Pines"
+sonido = "random.orb"
+cantidad = [40, 200]
+
+[[suerte]]
+id = "experiencia"
+tipo = "items"
+peso = 4
+mensaje = "§a¡Botellas de experiencia!"
+sonido = "random.orb"
+items = [{ id = "minecraft:experience_bottle", cantidad = [8, 16] }]
+
+[[suerte]]
+id = "dos_lucky"
+tipo = "items"
+tablas = ["survival", "guerra"]
+peso = 3
+mensaje = "§e§l¡Dos lucky blocks más!"
+meme = "flappy.drumrollsound"
+sonido = "random.levelup"
+items = [{ id = "zenicraft:lucky_block", cantidad = 2 }]
+
+[[suerte]]
+id = "taquiza"
+tipo = "items"
+peso = 5
+mensaje = "§6¡Taquiza!"
+sonido = "random.burp"
+items = [{ id = "minecraft:cooked_beef", cantidad = [8, 16] }, { id = "minecraft:cake" }]
+
+[[suerte]]
+id = "caballo"
+tipo = "comandos"
+peso = 2
+mensaje = "§6¡Un caballo con silla!"
+sonido = "mob.horse.idle"
+comandos = ['summon horse {x} {y} {z}', 'give "{jugador}" saddle 1']
+
+# De addons: solo desde la semana en que abre el addon (no entran a la ruleta antes)
+[[suerte]]
+id = "martillo"
+tipo = "items"
+peso = 1
+desde = 1
+anunciar = true
+mensaje = "§b§l¡Martillo de diamante 3x3!"
+meme = "flappy.victorysoundeffect"
+sonido = "random.levelup"
+items = [{ id = "capy:diamond_hammer" }]
+
+[[suerte]]
+id = "arco_ancestral"
+tipo = "items"
+peso = 1
+desde = 3
+anunciar = true
+mensaje = "§5§l¡Arco ancestral!"
+meme = "flappy.victorysoundeffect"
+sonido = "random.levelup"
+items = [{ id = "dungeons:ancient_bow" }]
+
+# =====================================================================
+#  MALAS (31) — duelen, pero nunca rompen construcciones
+# =====================================================================
+
+[[suerte]]
+id = "tnt"
+tipo = "mobs"
+tablas = ["survival", "guerra"]
+peso = 6
+mensaje = "§c§l¡CORRE!"
+meme = "flappy.ahhhhhhsound"
+sonido = "random.fuse"
+mob = "minecraft:tnt"
+cantidad = 3
+explota = 6              # pegado a la TNT: 3 corazones; a 5 bloques ya nada
+
+[[suerte]]
+id = "creeper"
+tipo = "mobs"
+tablas = ["survival", "guerra"]
+peso = 3
+mensaje = "§a¿Qué pasó, carnal?"
+meme = "flappy.whattheheeell"
+sonido = "random.fuse"
+mob = "minecraft:creeper"
+nombre = "§aCarnal"
+explota = 8
+
+[[suerte]]
+id = "sat"
+tipo = "mobs"
+tablas = ["survival", "guerra"]
+peso = 6
+anunciar = true
+mensaje = "§2§l¡Vienen los del SAT por ti!"
+meme = "flappy.hellnawsound"
+sonido = "mob.zombie.say"
+mob = "minecraft:husk"     # los husk no se queman con el sol
+nombre = "§2Los del SAT"
+cantidad = 4
+
+[[suerte]]
+id = "aranas"
+tipo = "mobs"
+tablas = ["survival", "guerra"]
+peso = 4
+mensaje = "§8¡Arañas!"
+meme = "flappy.fnafjumpscaresoundeffect"
+sonido = "mob.spider.say"
+mob = "minecraft:spider"
+nombre = "§8Don Arañas"
+cantidad = 3
+
+[[suerte]]
+id = "cucarachas"
+tipo = "mobs"
+peso = 3
+mensaje = "§5¡Cucarachas!"
+meme = "flappy.ahhhhhhsound"
+sonido = "mob.endermite.say"
+mob = "minecraft:endermite"
+nombre = "§5Cucaracha"
+cantidad = 6
+
+[[suerte]]
+id = "mlg"
+tipo = "mlg"
+tablas = ["survival", "guerra"]
+peso = 4
+mensaje = "§b§l¡MLG! Usa la cubeta"
+meme = "flappy.drumrollsound"
+sonido = "mob.ghast.charge"
+altura = 20              # 17 de daño: con la vida llena sobrevives con corazón y medio
+
+[[suerte]]
+id = "levitacion"
+tipo = "efectos"
+tablas = ["survival", "guerra"]
+peso = 3
+mensaje = "§d¡Pa' arriba!"
+meme = "flappy.fahhh"
+sonido = "mob.shulker.shoot"
+efectos = [{ id = "levitation", segundos = 4, nivel = 1 }]
+
+[[suerte]]
+id = "cruda"
+tipo = "efectos"
+peso = 2
+mensaje = "§7Amaneciste crudo"
+meme = "flappy.wahwahwah"
+sonido = "random.burp"
+efectos = [
+  { id = "nausea", segundos = 12, nivel = 0 },
+  { id = "slowness", segundos = 10, nivel = 1 },
+  { id = "hunger", segundos = 15, nivel = 2 },
+]
+
+# =====================================================================
+#  CHISTOSAS (19)
+# =====================================================================
+
+[[suerte]]
+id = "pollos"
+tipo = "mobs"
+tablas = ["survival", "guerra"]
+peso = 4
+mensaje = "§f¡Lluvia de pollos!"
+meme = "flappy.oioioeoiae"
+sonido = "mob.chicken.say"
+mob = "minecraft:chicken"
+cantidad = 8
+altura = 6
+
+[[suerte]]
+id = "oveja_arcoiris"
+tipo = "comandos"
+tablas = ["survival", "guerra"]
+peso = 3
+mensaje = "§d¡Una oveja arcoíris!"
+meme = "flappy.rizzsoundeffect"
+sonido = "mob.sheep.say"
+comandos = ['summon sheep {x} {y} {z} 0 0 minecraft:entity_spawned "jeb_"']
+
+[[suerte]]
+id = "se_escapo"
+tipo = "escapa"
+tablas = ["survival", "guerra"]
+peso = 4
+mensaje = "§e¡El lucky block se escapó!"
+meme = "flappy.vineboom"
+sonido = "mob.endermen.portal"
+radio = 4
+
+[[suerte]]
+id = "nada"
+tipo = "nada"
+tablas = ["survival", "guerra"]
+peso = 4
+mensaje = "§7...nada. Ni modo."
+meme = "flappy.sadtrumpetmeme"
+sonido = "mob.villager.no"
+
+[[suerte]]
+id = "vendedor"
+tipo = "comandos"
+peso = 2
+mensaje = "§a¡Llegó el vendedor ambulante!"
+sonido = "mob.wanderingtrader.yes"
+comandos = ['summon wandering_trader {x} {y} {z}']
+
+[[suerte]]
+id = "conejos"
+tipo = "mobs"
+tablas = ["survival", "guerra"]
+peso = 2
+mensaje = "§f¡Conejitos!"
+meme = "flappy.catlaughingsound"
+sonido = "mob.rabbit.idle"
+mob = "minecraft:rabbit"
+cantidad = 6
+
+# =====================================================================
+#  SOLO EN LUCKY BLOCK WARS (tabla "guerra"): para pelear. Ahí también salen las de arriba que
+#  dicen tablas = ["survival", "guerra"]. Lo que salga ahí se pierde al terminar la partida.
+# =====================================================================
+
+[[suerte]]
+id = "espada_hierro"
+tipo = "items"
+tablas = ["guerra"]
+peso = 8
+mensaje = "§f¡Espada de hierro!"
+sonido = "random.anvil_use"
+items = [{ id = "minecraft:iron_sword" }]
+
+[[suerte]]
+id = "arco"
+tipo = "items"
+tablas = ["guerra"]
+peso = 6
+mensaje = "§f¡Arco y flechas!"
+sonido = "random.bow"
+items = [{ id = "minecraft:bow" }, { id = "minecraft:arrow", cantidad = 16 }]
+
+[[suerte]]
+id = "puentes"
+tipo = "items"
+tablas = ["guerra"]
+peso = 6
+mensaje = "§6¡Material para puentes!"
+sonido = "dig.wood"
+items = [{ id = "minecraft:oak_planks", cantidad = 32 }]
+
+[[suerte]]
+id = "perlas"
+tipo = "items"
+tablas = ["guerra"]
+peso = 4
+mensaje = "§5¡Perlas de ender!"
+sonido = "mob.endermen.portal"
+items = [{ id = "minecraft:ender_pearl", cantidad = 2 }]
+
+[[suerte]]
+id = "armadura_diamante"
+tipo = "items"
+tablas = ["guerra"]
+peso = 2
+mensaje = "§b§l¡Armadura de diamante!"
+meme = "flappy.victorysoundeffect"
+sonido = "armor.equip_diamond"
+items = [{ id = "minecraft:diamond_helmet" }, { id = "minecraft:diamond_chestplate" }]
+
+[[suerte]]
+id = "escudo_hacha"
+tipo = "items"
+tablas = ["guerra"]
+peso = 3
+mensaje = "§f¡Escudo y hacha!"
+sonido = "armor.equip_iron"
+items = [{ id = "minecraft:shield" }, { id = "minecraft:iron_axe" }]
+
+[[suerte]]
+id = "velocidad"
+tipo = "efectos"
+tablas = ["guerra"]
+peso = 4
+mensaje = "§b¡Rápido y furioso!"
+sonido = "random.drink"
+efectos = [{ id = "speed", segundos = 20, nivel = 1 }, { id = "jump_boost", segundos = 20, nivel = 1 }]
+
+[[suerte]]
+id = "curacion"
+tipo = "efectos"
+tablas = ["guerra"]
+peso = 3
+mensaje = "§d¡Curación!"
+sonido = "random.drink"
+efectos = [{ id = "instant_health", segundos = 1, nivel = 1 }, { id = "regeneration", segundos = 8, nivel = 1 }]

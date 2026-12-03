@@ -1,0 +1,25 @@
+{
+  "descripcion": "Capytator: no regalar el martillo (capy:capytator) al entrar por primera vez. En ProyectinesCraft todos llegan al survival solo con lo básico (kit_inicial del hub); el martillo se fabrica. Tampoco el mensaje de bienvenida (\"Recibiste un Capytator\"), que ya era mentira sin el regalo. Y su comando capy:menu pasa a capy:capymenu: Bedrock le da también el alias sin namespace (/menu), carga antes que los plugins y se quedaba con el /menu del hub (\"Unable to register command 'menu'\"). Y el minero de vetas rompe máximo 8 bloques por agachada (Fernando, 2-nov): con 256 una veta grande de cobre/lapis/redstone daba un stack de un golpe. Va fijo en el código, no en el menú de op (ese da 64 como mínimo y lo puede subir cualquier op).",
+  "reemplazos": [
+    {
+      "archivo": "scripts/index.js",
+      "buscar": "        inv.addItem(new ItemStack(\"capy:capytator\", 1));\n",
+      "reemplazar": "        // parche ProyectinesCraft: sin martillo de regalo al entrar\n"
+    },
+    {
+      "archivo": "scripts/index.js",
+      "buscar": "        player.sendMessage({ rawtext: [{ translate: 'capy.msg.welcome' }] });\n",
+      "reemplazar": "        // parche ProyectinesCraft: sin \"Recibiste un Capytator\" (ya no se regala)\n"
+    },
+    {
+      "archivo": "scripts/index.js",
+      "buscar": "      name:            \"capy:menu\",\n",
+      "reemplazar": "      name:            \"capy:capymenu\",  // parche ProyectinesCraft: /menu es del hub\n"
+    },
+    {
+      "archivo": "scripts/veinminer.js",
+      "buscar": "  const maxOres    = getWorldConfig().maxOres ?? 256;\n",
+      "reemplazar": "  const maxOres    = Math.min(8, getWorldConfig().maxOres ?? 256);  // parche ProyectinesCraft: máximo 8 bloques por agachada\n"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# rocola.toml — las canciones de la rocola de ProyectinesCraft (plugin zenicraft-rol).
+#
+# Cómo agregar una canción:
+#   1. Pon el archivo (mp3, m4a, ogg, wav...) en musica/  (esa carpeta NO va en git).
+#   2. Agrégala abajo con un [[cancion]].
+#   3. scripts/zeni.sh reiniciar   → convierte a .ogg, arma packs/zenicraft_rp y reinicia.
+#      (Al entrar, los cels bajan el pack otra vez: cada canción pesa ~2 MB. No te pases.)
+#
+# En el juego: agáchate y toca un tocadiscos con la mano vacía → eliges canción.
+#
+# `id`: solo minúsculas, números y _ (es el nombre del sonido: zenicraft.rocola.<id>).
+#
+# [[cancion]]
+# id = "las_mananitas"
+# titulo = "Las Mañanitas"
+# archivo = "las_mananitas.mp3"
+# quien = "Fernando"
+#
+# (Copia pública: el catálogo va vacío. Las canciones son archivos con derechos de autor que no van en
+#  git (musica/), y rocola.py se detiene si una [[cancion]] apunta a un archivo que no existe.)

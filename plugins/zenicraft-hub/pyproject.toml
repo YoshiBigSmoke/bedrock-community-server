@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+# Endstone exige que la distribución se llame "endstone-" + el nombre del entry point
+name = "endstone-zenicraft-hub"
+version = "0.12.4"
+description = "Hub de ProyectinesCraft: spawn indestructible + brújula de menú"
+requires-python = ">=3.11"
+dependencies = []   # sin dependencias: Endstone instala la wheel con pip al arrancar
+
+[project.entry-points."endstone"]
+zenicraft_hub = "endstone_zenicraft_hub:ZeniHub"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/endstone_zenicraft_hub"]
+
+# La temporada (config/temporada.toml) viaja DENTRO de la wheel: la Guía la lee de ahí.
+# Así hay una sola fuente de verdad y el plugin no depende de rutas del server.
+[tool.hatch.build.targets.wheel.force-include]
+"../../config/temporada.toml" = "endstone_zenicraft_hub/temporada.toml"

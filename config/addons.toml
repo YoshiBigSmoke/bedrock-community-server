@@ -1,0 +1,141 @@
+# addons.toml — CATÁLOGO de addons de terceros de ProyectinesCraft: QUÉ addons hay y de dónde salen.
+# CUÁNDO se abre cada uno lo dice config/temporada.toml (sus [[semana]]). Un addon que no está en
+# ninguna semana se descarga pero no se carga (ej. TNT Addon).
+#
+#   python3 scripts/addons.py     baja lo que falte (CurseForge), verifica, extrae a packs/terceros/
+#                                 y valida que el catálogo y la temporada cuadren
+#
+# Cada addon fija su archivo EXACTO (file_id): nada se actualiza solo. Para actualizar uno:
+# file_id nuevo de https://api.cfwidget.com/minecraft-bedrock/addons/<slug> → probar en la PC → deploy.
+#
+# El ORDEN importa: el primero tiene la prioridad más alta si dos packs tocan el mismo archivo.
+# Licencias: casi todos son "All Rights Reserved" → server privado OK, NO resubir (packs/terceros/ fuera de git).
+
+[[addon]]
+slug = "capytator"
+nombre = "Capytator (vetas, talar árboles, martillos, auto-fundir) — ojo: desactiva el watchdog de scripts"
+file_id = 9088420
+
+[[addon]]
+slug = "simple-waystone"
+nombre = "Simple Waystone — /ws:adminpanel bloqueado a no-ops por el plugin"
+file_id = 9307087
+
+[[addon]]
+slug = "bony162backpacks"
+nombre = "BONY162's Backpacks (imán, páginas, candado, tumba) — modifica player.json"
+file_id = 9071077
+
+[[addon]]
+slug = "open-blocks-elevators"
+nombre = "OpenBlocks Elevator — /elevators:obeconfig bloqueado a no-ops por el plugin"
+file_id = 8942625
+
+[[addon]]
+slug = "fabulous-furnished"
+nombre = "Fabulous Furniture (muebles) — versión SIN biomas"
+file_id = 8968422
+
+[[addon]]
+slug = "architectual-blocks"
+nombre = "Architectual Blocks (500+ variantes de piedra en la cortadora)"
+file_id = 9260097
+
+[[addon]]
+slug = "kaleidoscope-cookery-unofficial"
+nombre = "Kaleidoscope Cookery (cocina, cultivos, comidas)"
+file_id = 9254837
+
+[[addon]]
+slug = "item-pets"
+nombre = "Item Pets (mascotas en la barra) — la mascota Cama salta la noche para TODOS"
+file_id = 9018161
+
+[[addon]]
+slug = "hartlogistics"
+nombre = "HartLogistics (clasificador con cofres vanilla)"
+file_id = 9218454
+
+# --- Rol (encuesta del 28-oct): se probaron solo leyendo sus archivos; FALTA probarlos jugando ---
+
+[[addon]]
+slug = "phoenixfamily"
+nombre = "Phoenix Family Golden (NPC humanos: platicar, regalos, casarte, bebés) — aldeas solo en terreno nuevo; PROBAR el bebé (slot 1) con los dos inventarios"
+file_id = 8968337
+
+[[addon]]
+slug = "real-vanilla-sit"
+nombre = "Real Vanilla Sit (sentarse en escaleras, losas y alfombras con la mano vacía)"
+file_id = 9055728
+
+[[addon]]
+slug = "mobile-phones"
+nombre = "Mobile Phones (celular: amigos, mensajes) — behavior y resource pack vienen en archivos separados"
+file_id = [9322370, 9322368]
+
+[[addon]]
+slug = "meme-soundboard"
+nombre = "Meme Soundboard (34 sonidos meme que oyen los cercanos)"
+file_id = 8821072
+
+[[addon]]
+slug = "utilitycraft"
+nombre = "UtilityCraft (máquinas, energía, fábricas) — PROBAR: exportadores pierden items al cambiar de dimensión"
+file_id = 9301425
+
+[[addon]]
+slug = "utilitycraft-digital-storage"
+nombre = "UtilityCraft: Digital Storage (almacenamiento digital, requiere UtilityCraft)"
+file_id = 8664965
+
+[[addon]]
+slug = "advanced-drills"
+nombre = "Advanced Drills (taladros) — sin marcar 26.50, probar"
+file_id = 8605731
+
+# BOMD va ANTES que Alylica's: los dos tocan ui/hud_screen.json y BOMD solo AGREGA su barra;
+# si Alylica's (que redefine todo el panel) queda arriba, las barras de BOMD podrían no verse.
+[[addon]]
+slug = "bosses-of-mass-destruction-unofficial-port"
+nombre = "Bosses of Mass Destruction (4 bosses) — sus golpes rompen bloques por script"
+file_id = 9113804
+
+[[addon]]
+slug = "alylicas-dungeons-addon-2-2"
+nombre = "Alylica's Dungeons (bosses + mazmorras) — toca ui/hud_screen.json"
+file_id = 9038263
+
+[[addon]]
+slug = "trek-structures"
+nombre = "Trek Structures (100+ estructuras, solo en terreno nuevo)"
+file_id = 9005895
+
+[[addon]]
+slug = "underground-expansion"
+nombre = "Underground Expansion (aldeas en cuevas, minas, fortaleza)"
+file_id = 9086771
+
+[[addon]]
+slug = "invasion-code-red-addon"
+nombre = "Invasion Code Red (invasiones con bosses) — muchos errores de contenido; mobs que rompen bloques"
+file_id = 9127957
+
+[[addon]]
+slug = "more-events-remastered"
+nombre = "More Events Remastered (meteoritos, luna de sangre) — archivo de feb 2026, probar"
+file_id = 7688088
+
+[[addon]]
+slug = "orbital-railgun"
+nombre = "Orbital Railgun — sin marcar 26.50, probar (¿también borra por script?)"
+file_id = 8517421
+
+[[addon]]
+slug = "orbital-arsenal"
+nombre = "Orbital Arsenal — PARCHEADO (parches/orbital-arsenal): no toca las zonas protegidas del scoreboard zc_zonas"
+file_id = 9308179
+
+[[addon]]
+slug = "tnt-addon"
+nombre = "TNT Addon — REQUIERE Beta APIs (@minecraft/server 2.11.0-beta); no está en ninguna semana"
+file_id = 9053927

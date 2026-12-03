@@ -1,0 +1,669 @@
+{
+"_nota": "Cómo le dice la banda a las cosas → cómo se llaman en el juego. El buscador de la guía busca las dos. Sin acentos y en minúsculas. Para agregar uno: \"como le dicen\": [\"como se llama\"].",
+"mesa de crafteo": [
+"mesa de trabajo"
+],
+"mesa de crafting": [
+"mesa de trabajo"
+],
+"crafting": [
+"mesa de trabajo"
+],
+"crafteo": [
+"mesa de trabajo"
+],
+"mesa": [
+"mesa de trabajo"
+],
+"fierro": [
+"hierro"
+],
+"fierros": [
+"hierro"
+],
+"dima": [
+"diamante"
+],
+"dimas": [
+"diamante"
+],
+"diamond": [
+"diamante"
+],
+"baul": [
+"cofre"
+],
+"caja": [
+"cofre",
+"barril"
+],
+"cajon": [
+"cofre",
+"barril"
+],
+"tnt": [
+"dinamita"
+],
+"bomba": [
+"dinamita"
+],
+"explosivo": [
+"dinamita"
+],
+"balde": [
+"cubeta"
+],
+"cubo": [
+"cubeta"
+],
+"bote de agua": [
+"cubeta con agua"
+],
+"carrito": [
+"vagon"
+],
+"vagoneta": [
+"vagon"
+],
+"tren": [
+"vagon",
+"riel"
+],
+"via": [
+"riel"
+],
+"vias": [
+"riel"
+],
+"vidrio": [
+"cristal"
+],
+"ventana": [
+"cristal",
+"panel de cristal"
+],
+"escalera de mano": [
+"escalera"
+],
+"escalon": [
+"escaleras"
+],
+"escalones": [
+"escaleras"
+],
+"cerca": [
+"valla"
+],
+"barda": [
+"valla",
+"muro"
+],
+"reja": [
+"barrotes",
+"valla"
+],
+"puerta de cerca": [
+"puerta de valla"
+],
+"lancha": [
+"bote"
+],
+"barco": [
+"bote"
+],
+"canoa": [
+"bote"
+],
+"cuerda": [
+"correa",
+"hilo"
+],
+"soga": [
+"correa"
+],
+"mecate": [
+"correa"
+],
+"encendedor": [
+"pedernal y acero"
+],
+"mechero": [
+"pedernal y acero"
+],
+"fuego": [
+"pedernal y acero",
+"carga de fuego"
+],
+"harina de hueso": [
+"polvo de hueso"
+],
+"abono": [
+"polvo de hueso"
+],
+"fertilizante": [
+"polvo de hueso"
+],
+"netherite": [
+"netherita",
+"inframundita"
+],
+"neterita": [
+"netherita"
+],
+"nederita": [
+"netherita"
+],
+"mesa de encantar": [
+"mesa de encantamientos"
+],
+"encantar": [
+"mesa de encantamientos"
+],
+"encantamientos": [
+"mesa de encantamientos"
+],
+"destilador": [
+"puesto de destilado"
+],
+"alambique": [
+"puesto de destilado"
+],
+"pociones": [
+"pocion",
+"puesto de destilado"
+],
+"manzana dorada": [
+"manzana de oro"
+],
+"zanahoria dorada": [
+"zanahoria de oro"
+],
+"pechera": [
+"coraza",
+"tunica"
+],
+"pechito": [
+"coraza",
+"tunica"
+],
+"pantalon": [
+"grebas"
+],
+"pantalones": [
+"grebas"
+],
+"armadura": [
+"coraza",
+"casco",
+"grebas",
+"botas",
+"tunica"
+],
+"montura": [
+"silla de montar"
+],
+"silla de caballo": [
+"silla de montar"
+],
+"luz": [
+"antorcha",
+"farol",
+"linterna",
+"lampara"
+],
+"lampara": [
+"lampara de redstone",
+"farol"
+],
+"piedra roja": [
+"redstone"
+],
+"palito": [
+"palo"
+],
+"palitos": [
+"palo"
+],
+"tablas": [
+"tablones"
+],
+"tabla": [
+"tablones"
+],
+"madera": [
+"tablones",
+"tronco"
+],
+"troncos": [
+"tronco"
+],
+"torta": [
+"pastel"
+],
+"galletas": [
+"galleta"
+],
+"cake": [
+"pastel"
+],
+"librero": [
+"estanteria"
+],
+"libreria": [
+"estanteria"
+],
+"tolva": [
+"tolva"
+],
+"embudo": [
+"tolva"
+],
+"lana": [
+"lana"
+],
+"tinte": [
+"tinte"
+],
+"pintura": [
+"tinte",
+"cuadro"
+],
+"colorante": [
+"tinte"
+],
+"gema": [
+"diamante",
+"esmeralda"
+],
+"lingote": [
+"lingote"
+],
+"pepita": [
+"pepita"
+],
+"espejo": [
+"catalejo"
+],
+"telescopio": [
+"catalejo"
+],
+"binoculares": [
+"catalejo"
+],
+"tijera": [
+"tijeras"
+],
+"anzuelo": [
+"cana de pescar"
+],
+"cana": [
+"cana de pescar"
+],
+"caña de pescar": [
+"cana de pescar"
+],
+"etiqueta": [
+"etiqueta de nombre"
+],
+"nametag": [
+"etiqueta de nombre"
+],
+"flechas": [
+"flecha"
+],
+"arcos": [
+"arco"
+],
+"escudos": [
+"escudo"
+],
+"espadas": [
+"espada"
+],
+"picos": [
+"pico"
+],
+"hachas": [
+"hacha"
+],
+"palas": [
+"pala"
+],
+"azadon": [
+"azada"
+],
+"azadas": [
+"azada"
+],
+"olla": [
+"caldero"
+],
+"caldera": [
+"caldero"
+],
+"horno de fundicion": [
+"alto horno"
+],
+"fundidora": [
+"alto horno"
+],
+"ahumadero": [
+"ahumador"
+],
+"parrilla": [
+"ahumador",
+"fogata"
+],
+"fogon": [
+"fogata"
+],
+"hoguera": [
+"fogata"
+],
+"yunke": [
+"yunque"
+],
+"piedra de afilar": [
+"afiladora"
+],
+"esmeril": [
+"afiladora"
+],
+"telar": [
+"telar"
+],
+"cortadora": [
+"cortapiedras"
+],
+"cortadora de piedra": [
+"cortapiedras"
+],
+"stonecutter": [
+"cortapiedras"
+],
+"mesa de herreria": [
+"mesa de herreria"
+],
+"plantilla": [
+"mejora de",
+"acabado de armadura"
+],
+"mejora de netherita": [
+"mejora de inframundita"
+],
+"portal": [
+"obsidiana",
+"ojo de ender"
+],
+"portal del nether": [
+"obsidiana"
+],
+"portal del end": [
+"ojo de ender"
+],
+"ojo del end": [
+"ojo de ender"
+],
+"perla": [
+"perla de ender"
+],
+"faro": [
+"faro"
+],
+"beacon": [
+"faro"
+],
+"totem": [
+"totem"
+],
+"piston pegajoso": [
+"piston adhesivo"
+],
+"piston": [
+"piston"
+],
+"boton": [
+"boton"
+],
+"palanca": [
+"palanca"
+],
+"placa de presion": [
+"placa de presion"
+],
+"repetidor": [
+"repetidor"
+],
+"comparador": [
+"comparador"
+],
+"observador": [
+"observador"
+],
+"dispensador": [
+"dispensador"
+],
+"soltador": [
+"soltador"
+],
+"dropper": [
+"soltador"
+],
+"cama": [
+"cama"
+],
+"camas": [
+"cama"
+],
+"colchon": [
+"cama"
+],
+"cartel": [
+"letrero"
+],
+"letrero": [
+"letrero"
+],
+"señal": [
+"letrero"
+],
+"senal": [
+"letrero"
+],
+"maceta": [
+"maceta"
+],
+"florero": [
+"maceta"
+],
+"marco": [
+"marco"
+],
+"cuadro": [
+"cuadro"
+],
+"pintura de pared": [
+"cuadro"
+],
+"vela": [
+"vela"
+],
+"velas": [
+"vela"
+],
+"farol": [
+"farol"
+],
+"linterna": [
+"farol"
+],
+"concreto": [
+"hormigon",
+"concreto"
+],
+"cemento": [
+"hormigon",
+"concreto"
+],
+"barro": [
+"arcilla",
+"terracota"
+],
+"ladrillos": [
+"ladrillos"
+],
+"ladrillo": [
+"ladrillo"
+],
+"pan": [
+"pan"
+],
+"sopa": [
+"sopa",
+"estofado"
+],
+"estofado": [
+"estofado"
+],
+"guisado": [
+"estofado"
+],
+"carne": [
+"filete",
+"chuleta",
+"pollo",
+"cordero"
+],
+"bistec": [
+"filete"
+],
+"puerco": [
+"chuleta"
+],
+"cerdo": [
+"chuleta"
+],
+"pescado": [
+"bacalao",
+"salmon"
+],
+"pez": [
+"bacalao",
+"salmon"
+],
+"hueso": [
+"hueso"
+],
+"polvora": [
+"polvora"
+],
+"slime": [
+"bola de slime"
+],
+"moco": [
+"bola de slime"
+],
+"brujula": [
+"brujula"
+],
+"reloj": [
+"reloj"
+],
+"mapa": [
+"mapa"
+],
+"libro": [
+"libro"
+],
+"flor": [
+"flor",
+"tulipan",
+"rosa",
+"amapola",
+"diente de leon"
+],
+"nieve": [
+"nieve"
+],
+"hielo": [
+"hielo"
+],
+"obsidiana": [
+"obsidiana"
+],
+"acero": [
+"hierro"
+],
+"plata": [
+"hierro"
+],
+"cobre": [
+"cobre"
+],
+"oro": [
+"oro"
+],
+"how to": [],
+"como hacer": [],
+"como se hace": [],
+"receta": [],
+"crafteo de": [],
+"cubeta de agua": [
+"cubeta con agua"
+],
+"soporte para pociones": [
+"puesto de destilado"
+],
+"peto": [
+"coraza",
+"tunica"
+],
+"netherita": [
+"netherita",
+"inframundita"
+],
+"cojin": [
+"cojin"
+],
+"almohada": [
+"cojin"
+],
+"alas": [
+"elytra"
+],
+"elitros": [
+"elytra"
+],
+"planeador": [
+"elytra"
+],
+"mochila": [
+"backpack",
+"mochila"
+],
+"mochilas": [
+"backpack",
+"mochila"
+],
+"maleta": [
+"backpack"
+],
+"morral": [
+"backpack"
+],
+"cohete": [
+"cohete de fuegos artificiales"
+],
+"fuegos artificiales": [
+"cohete de fuegos artificiales"
+],
+"cuete": [
+"cohete de fuegos artificiales"
+],
+"vasija": [
+"vasija decorada"
+],
+"jarron": [
+"vasija decorada"
+]
+}

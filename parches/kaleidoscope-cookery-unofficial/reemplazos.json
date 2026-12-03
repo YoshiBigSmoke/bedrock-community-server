@@ -1,0 +1,10 @@
+{
+  "descripcion": "Kaleidoscope Cookery: no regalar el libro de recetas al entrar por primera vez. En ProyectinesCraft todos llegan al survival solo con lo básico (kit_inicial del hub); el libro se fabrica.",
+  "reemplazos": [
+    {
+      "archivo": "scripts/events/freeGuidebook.js",
+      "buscar": "    if (player.getDynamicProperty(RECEIVED_GUIDEBOOK_PROPERTY)) return;\n",
+      "reemplazar": "    return; // parche ProyectinesCraft: sin libro de regalo al entrar\n"
+    }
+  ]
+}

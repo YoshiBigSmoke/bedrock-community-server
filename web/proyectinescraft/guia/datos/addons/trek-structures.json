@@ -1,0 +1,1641 @@
+{
+ "slug": "trek-structures",
+ "nombre": "Trek Structures",
+ "autor": "hotsuop (port no oficial a Bedrock del datapack Trek de Java)",
+ "categoria": "exploracion",
+ "lema": "Más de 100 estructuras nuevas: aldeas, castillos, barcos e islas flotantes",
+ "resumen": "Agrega 124 estructuras al Overworld: 7 estilos de aldea nueva, castillos, torres, barcos mercantes, bases pillager, islas en el mar y hasta granjas flotando en el cielo. Muchas traen cofres con botín propio (manzanas encantadas, diamantes, plantillas de adorno) y unas cuantas tienen spawners o pillagers con evocador.",
+ "empezar": [
+  "Solo salen en terreno NUEVO: lo que ya estaba cargado antes de la semana 2 no cambia. Ve al anillo entre 1000 y 1500 bloques del spawn.",
+  "Revisa el mapa web: marca cada estructura con su nombre y si los cofres siguen sin abrir.",
+  "Las chicas (rocas, ruinitas, campamentos, pozos) salen cada pocos cientos de bloques; las raras (castillos, islas, pirámide, mansión) cada ~750 bloques y no en cualquier bioma.",
+  "Cada bioma tiene las suyas: desierto = pirámides, oasis, torre y puesto pillager; nieve = fuertes y torres de hielo; bosque oscuro = mansión pillager y castillo abandonado; mar = barcos e islas.",
+  "Para las islas y barcos lleva bote; para las granjas flotantes (y ~170-200) lleva bloques, perlas o élitros."
+ ],
+ "estructuras": [
+  {
+   "id": "trek:abandoned_castle_pillager",
+   "nombre": "Castillo abandonado",
+   "familia": "Castillo",
+   "donde": "Overworld, bosque oscuro y jardín pálido, en la superficie",
+   "que_tiene": "Castillo enorme (44x47x36) de roble oscuro y piedra lleno de enredaderas, con un spawner de zombis y algo de TNT. 12 cofres/barriles con botín. Spawners: 1 de zombi. Algunos cofres usan loot vanilla (mansión del bosque y mazmorra).",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "diamantes",
+    "esmeraldas",
+    "libros encantados",
+    "botín de mansión del bosque",
+    "botín de mazmorra (sillas, discos)"
+   ]
+  },
+  {
+   "id": "trek:all_abandoned",
+   "nombre": "Casita abandonada de montaña",
+   "familia": "Ruina",
+   "donde": "Overworld, picos y laderas nevadas, cerezal, pradera y montañas, en la superficie",
+   "que_tiene": "Ruina chiquita de ladrillo con 1 cofre.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "lingotes de hierro"
+   ]
+  },
+  {
+   "id": "trek:base_1",
+   "nombre": "Base del bosque",
+   "familia": "Casa",
+   "donde": "Overworld, taiga gigante (old growth), en la superficie",
+   "que_tiene": "Casa grande de madera con cofres y barriles. 16 cofres/barriles con botín. Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:base_2",
+   "nombre": "Tienda de exploradores",
+   "familia": "Campamento",
+   "donde": "Overworld, taiga gigante (old growth), en la superficie",
+   "que_tiene": "Tiendita de lana gris con 2 barriles. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:base_pillager",
+   "nombre": "Base pillager",
+   "familia": "Pillagers",
+   "donde": "Overworld, bosques (normal, abedul, flores, oscuro), taiga gigante y montañas con bosque, en la superficie",
+   "que_tiene": "Fuerte de roble oscuro con estandartes, pillagers y vindicadores. 12 cofres/barriles con botín. Enemigos: pillager y vindicador. Mobs: aldeanos. Algunos cofres usan loot vanilla (mansión del bosque y puesto pillager).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "plantilla de adorno Centinela",
+    "esmeraldas",
+    "botellas de experiencia",
+    "botín de mansión del bosque",
+    "cuerno de cabra",
+    "botín de puesto pillager"
+   ]
+  },
+  {
+   "id": "trek:beehive_house",
+   "nombre": "Casa colmena",
+   "familia": "Casa",
+   "donde": "Overworld, bosque de flores, pradera y llanuras de girasoles, en la superficie",
+   "que_tiene": "Casita de vidrio naranja y amarillo con 8 colmenas y bloques de panal; sin cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:birch_fort",
+   "nombre": "Fuerte de abedul",
+   "familia": "Castillo",
+   "donde": "Overworld, bosque de abedules y llanuras, en la superficie",
+   "que_tiene": "Fortín de abedul y piedra con 1 barril. 1 cofre/barril con botín. Mobs: aldeanos y caballo.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "silla de montar"
+   ]
+  },
+  {
+   "id": "trek:bone_dragon",
+   "nombre": "Altar del dragón de huesos",
+   "familia": "Monumento",
+   "donde": "Overworld, desierto y badlands, en la superficie",
+   "que_tiene": "Monumento chiquito de diorita pulida, obsidiana llorona y fogatas de almas; sin cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "obsidiana llorona"
+   ]
+  },
+  {
+   "id": "trek:buried_village",
+   "nombre": "Casa enterrada del desierto",
+   "familia": "Ruina",
+   "donde": "Overworld, desierto, unos 29 bloques bajo la arena",
+   "que_tiene": "Torre de ladrillo de piedra enterrada con 2 cofres. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "manzana de oro",
+    "pociones"
+   ]
+  },
+  {
+   "id": "trek:camp_1",
+   "nombre": "Campamento con estandartes",
+   "familia": "Campamento",
+   "donde": "Overworld, taiga, taiga gigante, llanuras y montañas con bosque, en la superficie",
+   "que_tiene": "Tienda de lana verde con 1 cofre. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:camp_2",
+   "nombre": "Fogata en el bosque",
+   "familia": "Campamento",
+   "donde": "Overworld, bosque de flores y bosques con abejas, en la superficie",
+   "que_tiene": "Fogata con troncos y musgo; sin cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:camp_3",
+   "nombre": "Campamento de la cabeza",
+   "familia": "Campamento",
+   "donde": "Overworld, taiga, taiga gigante y montañas con bosque, en la superficie",
+   "que_tiene": "Camas, ahumador, yunque roto y una cabeza de jugador; sin cofres con botín. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:camp_4",
+   "nombre": "Campamento grande",
+   "familia": "Campamento",
+   "donde": "Overworld, taiga, taiga gigante y montañas con bosque, en la superficie",
+   "que_tiene": "Campamento de terracota verde con 10 barriles. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:castle",
+   "nombre": "Castillo nevado",
+   "familia": "Castillo",
+   "donde": "Overworld, arboledas, llanuras y laderas nevadas y biomas fríos, en la superficie",
+   "que_tiene": "Castillo grande de abeto con muchos cofres, vindicadores, pillagers y un evocador. 19 cofres/barriles con botín. Enemigos: vindicador, pillager y evocador.",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "tótem de la inmortalidad (lo suelta el evocador)",
+    "diamantes",
+    "esmeraldas",
+    "manzana de oro",
+    "libros encantados"
+   ]
+  },
+  {
+   "id": "trek:church",
+   "nombre": "Iglesia",
+   "familia": "Templo",
+   "donde": "Overworld, taiga, taiga gigante, bosque oscuro, sabana y montañas, en la superficie",
+   "que_tiene": "Iglesia de andesita pulida con vitrales y bloques de oro; sin cofres. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "bloques de oro"
+   ]
+  },
+  {
+   "id": "trek:claw_pillager",
+   "nombre": "Garra pillager",
+   "familia": "Pillagers",
+   "donde": "Overworld, llanuras, pradera, bosques, taiga y montañas, en la superficie",
+   "que_tiene": "Estructura de roble oscuro y cadenas con 1 cofre de minero.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "esmeraldas",
+    "botellas de experiencia"
+   ]
+  },
+  {
+   "id": "trek:claw_spike",
+   "nombre": "Garra de hielo",
+   "familia": "Paisaje",
+   "donde": "Overworld, océanos congelados y llanuras de hielo, en la superficie",
+   "que_tiene": "Pico enorme de hielo azul; sin cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:cold_hideout",
+   "nombre": "Escondite helado",
+   "familia": "Casa",
+   "donde": "Overworld, arboledas, llanuras y laderas nevadas, en la superficie",
+   "que_tiene": "Refugio de piedra con antorchas de almas y un stray. 5 cofres/barriles con botín. Enemigos: stray.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "manzana de oro"
+   ]
+  },
+  {
+   "id": "trek:cold_red_trade",
+   "nombre": "Barco mercante rojo",
+   "familia": "Barco",
+   "donde": "Overworld, océano frío, flotando en el mar",
+   "que_tiene": "Barco grande de lana roja flotando; el cofre del capitán trae lo mejor. 15 cofres/barriles con botín. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "esmeraldas",
+    "manzana de oro",
+    "caparazón de nautilo",
+    "bloque de hierro crudo",
+    "lingotes de hierro"
+   ]
+  },
+  {
+   "id": "trek:cooking_pork",
+   "nombre": "Asador del bosque",
+   "familia": "Campamento",
+   "donde": "Overworld, bosques (normal, abedul, flores, oscuro) y taiga gigante, en la superficie",
+   "que_tiene": "Fogata con asador; sin cofres.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:cottage_island",
+   "nombre": "Isla de la cabaña",
+   "familia": "Isla",
+   "donde": "Overworld, océano tibio y templado, isla que sale del mar",
+   "que_tiene": "Isla con casas de piedra y madera y aldeanos. 24 cofres/barriles con botín. Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "diamantes",
+    "manzana de oro",
+    "libros encantados",
+    "botellas de experiencia",
+    "lingotes de oro"
+   ]
+  },
+  {
+   "id": "trek:coves",
+   "nombre": "Calas escondidas",
+   "familia": "Isla",
+   "donde": "Overworld, océano profundo (frío o tibio), isla que sale del mar",
+   "que_tiene": "Isla-cueva gigantesca (90x94x112) con minerales, granjas, muchísimos cofres y barriles y un spawner de arañas. Hasta 38 cofres/barriles con botín (según las piezas que salgan). Spawners: 1 de araña. Mobs: aldeanos. Algunos cofres usan loot vanilla (mazmorra).",
+   "rareza": "muy rara (set overworld_very_rare: spacing 96/separation 47 chunks, un intento cada ~1536 bloques repartido entre 3 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "diamantes",
+    "esmeraldas",
+    "manzana de oro",
+    "libros encantados",
+    "bloques de oro"
+   ]
+  },
+  {
+   "id": "trek:dark_oak_trade",
+   "nombre": "Barco mercante de roble oscuro",
+   "familia": "Barco",
+   "donde": "Overworld, océano templado, flotando en el mar",
+   "que_tiene": "Barco grande de lana blanca y azul flotando. 4 cofres/barriles con botín. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "libros encantados"
+   ]
+  },
+  {
+   "id": "trek:desert_outpost",
+   "nombre": "Puesto pillager del desierto",
+   "familia": "Pillagers",
+   "donde": "Overworld, desierto, en la superficie",
+   "que_tiene": "Puesto de arenisca con pillagers, vindicador y un allay. 3 cofres/barriles con botín. Enemigos: pillager y vindicador. Mobs: allay y peces tropicales.",
+   "rareza": "rara (set pillager_outposts: spacing 64/separation 20 chunks, un intento cada ~1024 bloques repartido entre 6 estructuras)",
+   "botin_destacado": [
+    "esmeraldas",
+    "botellas de experiencia",
+    "cuerno de cabra"
+   ]
+  },
+  {
+   "id": "trek:desert_ranch",
+   "nombre": "Rancho del desierto",
+   "familia": "Casa",
+   "donde": "Overworld, desierto, en la superficie",
+   "que_tiene": "Rancho de arenisca roja con barriles y una mula. 7 cofres/barriles con botín. Mobs: mula.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:destroyed_house",
+   "nombre": "Casa destruida",
+   "familia": "Ruina",
+   "donde": "Overworld, llanuras, sabana, pantano, abedules, taiga y montañas, en la superficie",
+   "que_tiene": "Casa de piedra en ruinas con 4 cofres de aldea normal. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:dirt_hut",
+   "nombre": "Choza de tierra",
+   "familia": "Casa",
+   "donde": "Overworld, llanuras y llanuras nevadas, en la superficie",
+   "que_tiene": "La clásica casita de novato con cama y 1 cofre. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:elven_pillars",
+   "nombre": "Pilares élficos",
+   "familia": "Monumento",
+   "donde": "Overworld, muchos biomas: desierto, picos, pradera, llanuras, sabana y taiga, en la superficie",
+   "que_tiene": "Pilares de diorita con bloques de esmeralda y de oro crudo y 1 cofre. Enemigos: pillager.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": [
+    "bloques de esmeralda",
+    "manzana de oro",
+    "libros encantados",
+    "bloques de oro crudo",
+    "silla de montar",
+    "armadura para caballo"
+   ]
+  },
+  {
+   "id": "trek:elven_tree",
+   "nombre": "Árbol élfico",
+   "familia": "Monumento",
+   "donde": "Overworld, jungla y bambú, en la superficie",
+   "que_tiene": "Árbol gigante de acacia y azalea con vitrales, un slime y un allay; sin cofres. Enemigos: slime. Mobs: allay.",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:enchanter",
+   "nombre": "Rincón del encantador",
+   "familia": "Casa",
+   "donde": "Overworld, bosque de abedules y de flores, en la superficie",
+   "que_tiene": "Cuartito con mesa de encantamientos, libreros y amatista; 1 barril. 1 cofre/barril con botín.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "libros encantados",
+    "lapislázuli"
+   ]
+  },
+  {
+   "id": "trek:explorer_cabin",
+   "nombre": "Cabaña del explorador",
+   "familia": "Casa",
+   "donde": "Overworld, bosque oscuro y jardín pálido, en la superficie",
+   "que_tiene": "Cabaña grande de calcita y deepslate llena de cofres y barriles. 32 cofres/barriles con botín. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "etiqueta",
+    "pociones"
+   ]
+  },
+  {
+   "id": "trek:farm",
+   "nombre": "Granja",
+   "familia": "Casa",
+   "donde": "Overworld, llanuras y sabana, en la superficie",
+   "que_tiene": "Granja con caballo, gallina y zorro; los barriles vienen vacíos. Mobs: caballo, gallinas y zorro.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:farm_island",
+   "nombre": "Isla granja flotante",
+   "familia": "Isla",
+   "donde": "Overworld, llanuras y sabana, flotando en el cielo (y ~200)",
+   "que_tiene": "Isla flotante con granja, molino y casa llenos de barriles. Hasta 39 cofres/barriles con botín (según las piezas que salgan). Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "muy rara (set overworld_very_rare: spacing 96/separation 47 chunks, un intento cada ~1536 bloques repartido entre 3 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "diamantes",
+    "esmeraldas",
+    "libros encantados",
+    "cofre del templo (oro, lapislázuli)"
+   ]
+  },
+  {
+   "id": "trek:farm_pillager",
+   "nombre": "Granja tomada por pillagers",
+   "familia": "Pillagers",
+   "donde": "Overworld, bosques, bosque oscuro, abedules y borde de jungla, en la superficie",
+   "que_tiene": "Invernadero de piedra y vidrio con cofres de aldea, un pillager y aldeanos. 6 cofres/barriles con botín. Enemigos: pillager. Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:floating_farm_large",
+   "nombre": "Granja flotante gigante",
+   "familia": "Isla",
+   "donde": "Overworld, sobre océano tibio o cálido, flotando en el cielo (y ~170)",
+   "que_tiene": "Granja flotante enorme (60 piezas) con granero, corrales, cofres, golem, vacas y gallinas. Hasta 45 cofres/barriles con botín (según las piezas que salgan). Mobs: gallinas, aldeanos, vacas y golem de hierro. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "muy rara (set overworld_very_rare: spacing 96/separation 47 chunks, un intento cada ~1536 bloques repartido entre 3 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "diamantes",
+    "esmeraldas",
+    "libros encantados",
+    "lingotes de oro"
+   ]
+  },
+  {
+   "id": "trek:fort",
+   "nombre": "Fuerte de piedra",
+   "familia": "Castillo",
+   "donde": "Overworld, bosques, llanuras, taiga gigante y montañas, en la superficie",
+   "que_tiene": "Fuerte de ladrillo de piedra con 2 barriles y un pillager. Enemigos: pillager. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "TNT"
+   ]
+  },
+  {
+   "id": "trek:frozen_remains",
+   "nombre": "Restos congelados",
+   "familia": "Ruina",
+   "donde": "Overworld, arboledas, llanuras y laderas nevadas, en la superficie",
+   "que_tiene": "Esqueleto de huesos en la nieve; sin cofres.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:frozen_tree",
+   "nombre": "Árbol de hielo",
+   "familia": "Paisaje",
+   "donde": "Overworld, océanos congelados y llanuras de hielo, en la superficie",
+   "que_tiene": "Árbol gigante hecho de hielo; sin cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:graveyard",
+   "nombre": "Cementerio",
+   "familia": "Templo",
+   "donde": "Overworld, bosque de abedules y de flores, en la superficie",
+   "que_tiene": "Tumbas con rosas marchitas y 2 cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:haunted_house",
+   "nombre": "Casa embrujada",
+   "familia": "Casa",
+   "donde": "Overworld, taiga, taiga gigante y montañas con bosque, en la superficie",
+   "que_tiene": "Casona alta de roble oscuro con telarañas y un tocadiscos con el disco 13. 4 cofres/barriles con botín. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "libros encantados",
+    "disco de música 13"
+   ]
+  },
+  {
+   "id": "trek:hobbit_hole",
+   "nombre": "Madriguera hobbit",
+   "familia": "Casa",
+   "donde": "Overworld, bosque de abedules y de flores, en la superficie",
+   "que_tiene": "Casita metida en la colina con 2 barriles. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:ice_fort",
+   "nombre": "Fuerte de hielo",
+   "familia": "Castillo",
+   "donde": "Overworld, arboledas nevadas y biomas fríos, en la superficie",
+   "que_tiene": "Fuerte de hielo compacto con spawner de strays y un oso polar. 4 cofres/barriles con botín. Spawners: 1 de stray. Enemigos: stray. Mobs: oso polar.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "manzana de oro"
+   ]
+  },
+  {
+   "id": "trek:igloo_village",
+   "nombre": "Aldea de iglús",
+   "familia": "Aldea",
+   "donde": "Overworld, arboledas nevadas y biomas fríos, en la superficie",
+   "que_tiene": "Varios iglús con cofres, aldeanos y un oso polar. 4 cofres/barriles con botín. Mobs: aldeanos y oso polar. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:jungle_outpost",
+   "nombre": "Puesto pillager de la jungla",
+   "familia": "Pillagers",
+   "donde": "Overworld, jungla, en la superficie",
+   "que_tiene": "Puesto entre los árboles con un pillager, un panda y un loro. 3 cofres/barriles con botín. Enemigos: pillager. Mobs: panda y loro.",
+   "rareza": "rara (set pillager_outposts: spacing 64/separation 20 chunks, un intento cada ~1024 bloques repartido entre 6 estructuras)",
+   "botin_destacado": [
+    "esmeraldas",
+    "botellas de experiencia",
+    "cuerno de cabra"
+   ]
+  },
+  {
+   "id": "trek:jungle_trade",
+   "nombre": "Barco mercante de la jungla",
+   "familia": "Barco",
+   "donde": "Overworld, océano cálido, flotando en el mar",
+   "que_tiene": "Barco de lana verde flotando con 1 barril. 1 cofre/barril con botín. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "esmeraldas"
+   ]
+  },
+  {
+   "id": "trek:jungle_treehouse",
+   "nombre": "Casa del árbol",
+   "familia": "Casa",
+   "donde": "Overworld, jungla y bambú, en la superficie",
+   "que_tiene": "Casa en un árbol de jungla de 48 bloques de alto. 2 cofres/barriles con botín. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "esmeraldas"
+   ]
+  },
+  {
+   "id": "trek:lush_ice",
+   "nombre": "Templete de hielo frondoso",
+   "familia": "Templo",
+   "donde": "Overworld, arboledas, llanuras y laderas nevadas, en la superficie",
+   "que_tiene": "Templete de cuarzo y prismarina sobre hielo con musgo y un allay; sin cofres. Mobs: allay.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:maison",
+   "nombre": "Casona",
+   "familia": "Casa",
+   "donde": "Overworld, llanuras, en la superficie",
+   "que_tiene": "Casa grande con huerto y 5 barriles. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:mangrove_watchtower",
+   "nombre": "Atalaya de mangle",
+   "familia": "Torre",
+   "donde": "Overworld, jungla, bambú y sabana, en la superficie",
+   "que_tiene": "Torre de mangle y adobe con 2 cofres y un pillager. Enemigos: pillager.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "diamantes",
+    "catalejo"
+   ]
+  },
+  {
+   "id": "trek:maya",
+   "nombre": "Templo maya",
+   "familia": "Templo",
+   "donde": "Overworld, jungla, bambú y sabana, en la superficie",
+   "que_tiene": "Templo grande con lava, pistones y redstone, bloques de esmeralda y de oro, un husk y un esqueleto; no trae cofres (el tesoro son los bloques). Enemigos: husk y esqueleto.",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "bloques de esmeralda",
+    "bloques de oro",
+    "bloques de oro crudo"
+   ]
+  },
+  {
+   "id": "trek:mushroom_house",
+   "nombre": "Casa hongo",
+   "familia": "Casa",
+   "donde": "Overworld, isla hongo, bosque oscuro y jardín pálido, en la superficie",
+   "que_tiene": "Casa de hongo rojo con 4 barriles. Mobs: aldeanos.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:mushroom_island",
+   "nombre": "Isla hongo",
+   "familia": "Isla",
+   "donde": "Overworld, océano profundo, isla que sale del mar",
+   "que_tiene": "Isla enorme con hongos gigantes, minerales y aldeanos. 26 cofres/barriles con botín. Mobs: aldeanos. Algunos cofres usan loot vanilla (naufragio y tesoro enterrado).",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "corazón del mar (tesoro enterrado)",
+    "plantillas de adorno (Centinela, Vex)",
+    "esmeraldas",
+    "manzana de oro",
+    "libros encantados"
+   ]
+  },
+  {
+   "id": "trek:oasis",
+   "nombre": "Oasis",
+   "familia": "Paisaje",
+   "donde": "Overworld, desierto, en la superficie",
+   "que_tiene": "Laguna con palmeras; sin cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:offshore_platform_pillager",
+   "nombre": "Plataforma pillager en el mar",
+   "familia": "Pillagers",
+   "donde": "Overworld, océanos, sobre el mar",
+   "que_tiene": "Plataforma alta de madera sobre el agua con pillager y vindicador. 9 cofres/barriles con botín. Enemigos: pillager y vindicador.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "plantilla de adorno Centinela",
+    "esmeraldas",
+    "botellas de experiencia",
+    "cuerno de cabra"
+   ]
+  },
+  {
+   "id": "trek:orbital",
+   "nombre": "Ruina circular",
+   "familia": "Ruina",
+   "donde": "Overworld, picos, laderas nevadas, pradera, cerezal y montañas, en la superficie",
+   "que_tiene": "Anillo de piedra con agua y algas, bloques de oro y uno de esmeralda; 2 barriles.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "bloque de esmeralda",
+    "esmeraldas",
+    "bloques de oro",
+    "lingotes de oro"
+   ]
+  },
+  {
+   "id": "trek:pillager_mansion",
+   "nombre": "Mansión pillager",
+   "familia": "Pillagers",
+   "donde": "Overworld, bosque oscuro y jardín pálido, en la superficie",
+   "que_tiene": "Mansión llena de cofres con ilusionista, evocador, vindicadores y pillagers. 90 cofres/barriles con botín. Enemigos: ilusionista, pillager, vindicador y evocador. Mobs: aldeanos. Algunos cofres usan loot vanilla (mansión del bosque).",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "tótem de la inmortalidad (lo suelta el evocador)",
+    "plantilla de adorno Centinela",
+    "diamantes",
+    "esmeraldas",
+    "manzana de oro"
+   ]
+  },
+  {
+   "id": "trek:pillager_old_camp",
+   "nombre": "Campamento pillager viejo",
+   "familia": "Pillagers",
+   "donde": "Overworld, muchos biomas: desierto, picos, pradera, llanuras, sabana y taiga, en la superficie",
+   "que_tiene": "Campamento de piedra musgosa con 1 cofre, un pillager y un golem de hierro. Enemigos: pillager. Mobs: golem de hierro. Algunos cofres usan loot vanilla (puesto pillager).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín de puesto pillager"
+   ]
+  },
+  {
+   "id": "trek:pillager_outpost_dark_forest",
+   "nombre": "Puesto pillager del bosque oscuro",
+   "familia": "Pillagers",
+   "donde": "Overworld, bosque oscuro y jardín pálido, en la superficie",
+   "que_tiene": "Torre pillager con tiendas, jaulas (aldeanos, allays, golem) y evocador. Hasta 17 cofres/barriles con botín (según las piezas que salgan). Enemigos: vindicador, pillager y evocador. Mobs: golem de hierro, allay, caballo y aldeanos. Algunos cofres usan loot vanilla (aldea normal y puesto pillager).",
+   "rareza": "rara (set pillager_outposts: spacing 64/separation 20 chunks, un intento cada ~1024 bloques repartido entre 6 estructuras)",
+   "botin_destacado": [
+    "tótem de la inmortalidad (lo suelta el evocador)",
+    "plantilla de adorno Centinela",
+    "esmeraldas",
+    "botellas de experiencia",
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)",
+    "cuerno de cabra"
+   ]
+  },
+  {
+   "id": "trek:pillager_outpost_forest",
+   "nombre": "Puesto pillager del bosque",
+   "familia": "Pillagers",
+   "donde": "Overworld, bosques templados, taiga, taiga gigante, jungla, bambú y montañas, en la superficie",
+   "que_tiene": "Torre pillager con tiendas y jaulas (aldeanos, allays, golem). Hasta 11 cofres/barriles con botín (según las piezas que salgan). Enemigos: vindicador y pillager. Mobs: golem de hierro, allay, caballo y aldeanos. Algunos cofres usan loot vanilla (aldea normal y puesto pillager).",
+   "rareza": "rara (set pillager_outposts: spacing 64/separation 20 chunks, un intento cada ~1024 bloques repartido entre 6 estructuras)",
+   "botin_destacado": [
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)",
+    "botín de puesto pillager"
+   ]
+  },
+  {
+   "id": "trek:pillager_outpost_mangrove",
+   "nombre": "Puesto pillager del manglar",
+   "familia": "Pillagers",
+   "donde": "Overworld, manglar, en la superficie",
+   "que_tiene": "Torre pillager de mangle con tiendas, jaulas y evocador. Hasta 17 cofres/barriles con botín (según las piezas que salgan). Enemigos: vindicador, pillager y evocador. Mobs: golem de hierro, allay, caballo y aldeanos. Algunos cofres usan loot vanilla (aldea normal y puesto pillager).",
+   "rareza": "rara (set pillager_outposts: spacing 64/separation 20 chunks, un intento cada ~1024 bloques repartido entre 6 estructuras)",
+   "botin_destacado": [
+    "tótem de la inmortalidad (lo suelta el evocador)",
+    "plantilla de adorno Centinela",
+    "esmeraldas",
+    "botellas de experiencia",
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)",
+    "cuerno de cabra"
+   ]
+  },
+  {
+   "id": "trek:pillager_outpost_swamp",
+   "nombre": "Puesto pillager del pantano",
+   "familia": "Pillagers",
+   "donde": "Overworld, pantano, en la superficie",
+   "que_tiene": "Torre pillager con tiendas, jaulas y evocador. Hasta 17 cofres/barriles con botín (según las piezas que salgan). Enemigos: vindicador, pillager y evocador. Mobs: golem de hierro, allay, caballo y aldeanos. Algunos cofres usan loot vanilla (aldea normal y puesto pillager).",
+   "rareza": "rara (set pillager_outposts: spacing 64/separation 20 chunks, un intento cada ~1024 bloques repartido entre 6 estructuras)",
+   "botin_destacado": [
+    "tótem de la inmortalidad (lo suelta el evocador)",
+    "plantilla de adorno Centinela",
+    "esmeraldas",
+    "botellas de experiencia",
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)",
+    "cuerno de cabra"
+   ]
+  },
+  {
+   "id": "trek:pillager_weapons",
+   "nombre": "Armería pillager",
+   "familia": "Pillagers",
+   "donde": "Overworld, muchos biomas: llanuras nevadas, pradera, llanuras, sabana, bosque oscuro, taiga y montañas, en la superficie",
+   "que_tiene": "Torre de roble oscuro llena de cofres de puesto pillager, con vindicador, pillager y evocador. Hasta 17 cofres/barriles con botín (según las piezas que salgan). Enemigos: vindicador, pillager y evocador. Algunos cofres usan loot vanilla (puesto pillager).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "tótem de la inmortalidad (lo suelta el evocador)",
+    "plantilla de adorno Centinela",
+    "esmeraldas",
+    "botellas de experiencia",
+    "cuerno de cabra",
+    "botín de puesto pillager"
+   ]
+  },
+  {
+   "id": "trek:plains",
+   "nombre": "Huertitos",
+   "familia": "Paisaje",
+   "donde": "Overworld, llanuras, jungla, bambú y bosque de flores, en la superficie",
+   "que_tiene": "Parcelitas de cultivo y un jardín olvidado con soporte de armadura; sin cofres.",
+   "rareza": "muy común (set very_common: spacing 16/separation 7 chunks, un intento cada ~256 bloques; peso 5 de 13 contra la otra del set)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:plains_cottage",
+   "nombre": "Casa de campo grande",
+   "familia": "Casa",
+   "donde": "Overworld, llanuras, en la superficie",
+   "que_tiene": "Casa enorme (36x26x44) con muchos barriles; lo mejor está en el piso de arriba. 26 cofres/barriles con botín. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "diamantes",
+    "manzana de oro"
+   ]
+  },
+  {
+   "id": "trek:portal_sword",
+   "nombre": "Espada del portal",
+   "familia": "Monumento",
+   "donde": "Overworld, pradera y badlands, medio enterrada en la superficie",
+   "que_tiene": "Espada gigante de vidrio morado clavada en un portal al Nether ya encendido, con un piglin zombificado; sin cofres. Enemigos: piglin zombificado.",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "portal al Nether listo",
+    "obsidiana llorona"
+   ]
+  },
+  {
+   "id": "trek:pyramide_of_anubis",
+   "nombre": "Pirámide de Anubis",
+   "familia": "Templo",
+   "donde": "Overworld, desierto, en la superficie",
+   "que_tiene": "Pirámide grande con muchos cofres y trampas de TNT. 21 cofres/barriles con botín.",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "diamantes",
+    "bloques de oro",
+    "lingotes de hierro"
+   ]
+  },
+  {
+   "id": "trek:railroad",
+   "nombre": "Estación de tren",
+   "familia": "Campamento",
+   "donde": "Overworld, badlands, en la superficie",
+   "que_tiene": "Vías con vagones de carbón (10 barriles) y un caballo. Mobs: caballo.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "silla de montar"
+   ]
+  },
+  {
+   "id": "trek:ritual",
+   "nombre": "Círculo ritual",
+   "familia": "Templo",
+   "donde": "Overworld, bosque de abedules y de flores, en la superficie",
+   "que_tiene": "Círculo de piedra con velas y amatista, 1 cofre. Mobs: peces tropicales.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "diamantes",
+    "manzana de oro"
+   ]
+  },
+  {
+   "id": "trek:rocks",
+   "nombre": "Rocas",
+   "familia": "Paisaje",
+   "donde": "Overworld, bosques, llanuras, desierto, bosque oscuro y montañas, en la superficie",
+   "que_tiene": "Montoncitos de roca; una variante trae un cofre con cristal de amatista. 1 cofre/barril con botín.",
+   "rareza": "muy común (set very_common: spacing 16/separation 7 chunks, un intento cada ~256 bloques; peso 8 de 13 contra la otra del set)",
+   "botin_destacado": [
+    "manzana de oro",
+    "libros encantados"
+   ]
+  },
+  {
+   "id": "trek:ruine_bateaux",
+   "nombre": "Barcos en ruinas",
+   "familia": "Barco",
+   "donde": "Overworld, sabana y playas cálidas, en la superficie",
+   "que_tiene": "Barcos encallados en tierra con cofres y barriles. 7 cofres/barriles con botín. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "pociones"
+   ]
+  },
+  {
+   "id": "trek:ruine_cabane",
+   "nombre": "Cabaña en ruinas",
+   "familia": "Ruina",
+   "donde": "Overworld, jungla y bambú, en la superficie",
+   "que_tiene": "Cabaña de jungla derruida con barriles. 13 cofres/barriles con botín. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:ruine_tour",
+   "nombre": "Torre en ruinas",
+   "familia": "Ruina",
+   "donde": "Overworld, bosque de abedules y de flores, en la superficie",
+   "que_tiene": "Torre derruida con estanque; sin cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:ruins",
+   "nombre": "Ruinas de piedra",
+   "familia": "Ruina",
+   "donde": "Overworld, taiga, taiga gigante y montañas con bosque, en la superficie",
+   "que_tiene": "Muros de piedra caídos con 1 cofre.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:ship_pillager",
+   "nombre": "Barco pillager",
+   "familia": "Pillagers",
+   "donde": "Overworld, océanos, flotando en el mar",
+   "que_tiene": "Barco de roble oscuro flotando con cofres y un pillager. 7 cofres/barriles con botín. Enemigos: pillager.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "plantilla de adorno Centinela",
+    "esmeraldas",
+    "botellas de experiencia",
+    "cuerno de cabra"
+   ]
+  },
+  {
+   "id": "trek:sleepy_island",
+   "nombre": "Isla dormida",
+   "familia": "Isla",
+   "donde": "Overworld, océano tibio y cálido, isla que sale del mar",
+   "que_tiene": "Isla de arenisca con casas de madera rara (distorsionada), cultivos, aldeanos y caballo. 17 cofres/barriles con botín. Mobs: aldeanos y caballo.",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "esmeraldas"
+   ]
+  },
+  {
+   "id": "trek:small_desert_ruins",
+   "nombre": "Ruinitas del desierto",
+   "familia": "Ruina",
+   "donde": "Overworld, desierto, en la superficie",
+   "que_tiene": "Ruinitas de arenisca con un bloque de oro; sin cofres.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": [
+    "1 bloque de oro"
+   ]
+  },
+  {
+   "id": "trek:small_pyramide",
+   "nombre": "Pirámide chica",
+   "familia": "Templo",
+   "donde": "Overworld, desierto (medio enterrada)",
+   "que_tiene": "Piramidita con 1 cofre de templo del desierto y trampa de TNT. Algunos cofres usan loot vanilla (templo del desierto).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín de templo del desierto"
+   ]
+  },
+  {
+   "id": "trek:small_red_trade",
+   "nombre": "Barquito mercante rojo",
+   "familia": "Barco",
+   "donde": "Overworld, océano tibio, flotando en el mar",
+   "que_tiene": "Barco chico flotando con 1 barril. 1 cofre/barril con botín. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "esmeraldas"
+   ]
+  },
+  {
+   "id": "trek:small_swamp_ruins",
+   "nombre": "Ruinitas del pantano",
+   "familia": "Ruina",
+   "donde": "Overworld, pantano y manglar, en la superficie",
+   "que_tiene": "Ruinitas de piedra musgosa; sin cofres.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:smoldering_altar",
+   "nombre": "Altar humeante",
+   "familia": "Monumento",
+   "donde": "Overworld, desierto, badlands, sabana y mesetas, en la superficie",
+   "que_tiene": "Altar con 9 fogatas y bloques de carbón; sin cofres.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:snow_cottage",
+   "nombre": "Cabaña nevada",
+   "familia": "Casa",
+   "donde": "Overworld, arboledas nevadas y biomas fríos, en la superficie",
+   "que_tiene": "Cabaña de abeto con 3 cofres de aldea nevada. Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:snowman",
+   "nombre": "Muñeco de nieve gigante",
+   "familia": "Casa",
+   "donde": "Overworld, arboledas nevadas y biomas fríos, en la superficie",
+   "que_tiene": "Muñeco de nieve de 20 bloques con casa adentro y 3 cofres. Mobs: aldeanos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:sorcerers_house",
+   "nombre": "Casa del hechicero",
+   "familia": "Casa",
+   "donde": "Overworld, arboledas, taiga, taiga gigante y montañas, en la superficie",
+   "que_tiene": "Casa de deepslate con vidrio tintado, telarañas, tocadiscos, un aldeano zombi y murciélagos. 6 cofres/barriles con botín. Enemigos: aldeano zombi. Mobs: murciélagos.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "manzana de oro",
+    "discos de música"
+   ]
+  },
+  {
+   "id": "trek:spruce_camp",
+   "nombre": "Campamento de abeto",
+   "familia": "Campamento",
+   "donde": "Overworld, taiga, taiga gigante y montañas con bosque, en la superficie",
+   "que_tiene": "Tienda verde con 1 cofre de herrero. Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)"
+   ]
+  },
+  {
+   "id": "trek:spruce_cottage",
+   "nombre": "Cabaña de abeto",
+   "familia": "Casa",
+   "donde": "Overworld, taiga, taiga gigante y montañas con bosque, en la superficie",
+   "que_tiene": "Cabaña con 3 cofres de aldea de taiga. Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:square_tower",
+   "nombre": "Torre cuadrada",
+   "familia": "Torre",
+   "donde": "Overworld, arboledas, taiga, taiga gigante y montañas, en la superficie",
+   "que_tiene": "Torre de madera y piedra con spawner de zombis, mesa de encantamientos y un aldeano zombi. 7 cofres/barriles con botín. Spawners: 1 de zombi. Enemigos: aldeano zombi.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "manzana de oro",
+    "discos de música"
+   ]
+  },
+  {
+   "id": "trek:star_spike",
+   "nombre": "Estrella de hielo",
+   "familia": "Paisaje",
+   "donde": "Overworld, océanos congelados y llanuras de hielo, en la superficie",
+   "que_tiene": "Estrella gigante de hielo azul; sin cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:stelzen",
+   "nombre": "Casa en zancos",
+   "familia": "Casa",
+   "donde": "Overworld, arboledas, taiga, taiga gigante y montañas, en la superficie",
+   "que_tiene": "Casa alta sobre pilotes de roble oscuro con 4 barriles.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:stonehedge",
+   "nombre": "Círculo de piedras",
+   "familia": "Templo",
+   "donde": "Overworld, llanuras, en la superficie",
+   "que_tiene": "Un Stonehenge de piedra y andesita; sin cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:strange_house",
+   "nombre": "Casa extraña",
+   "familia": "Casa",
+   "donde": "Overworld, arboledas, taiga, taiga gigante y montañas, en la superficie",
+   "que_tiene": "Casa con sótano secreto de 4 cofres (diamante, esmeralda, oro, redstone) y un spawner de zombis. Spawners: 1 de zombi.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "diamantes",
+    "esmeraldas",
+    "manzana de oro",
+    "lingotes de oro"
+   ]
+  },
+  {
+   "id": "trek:strange_stone",
+   "nombre": "Piedra extraña",
+   "familia": "Paisaje",
+   "donde": "Overworld, pradera y llanuras, en la superficie",
+   "que_tiene": "Abedul con geoda de amatista y nido de abejas; sin cofres.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:street_vendor_pillager",
+   "nombre": "Puesto ambulante pillager",
+   "familia": "Pillagers",
+   "donde": "Overworld, muchos biomas: desierto, picos, pradera, llanuras, sabana y taiga, en la superficie",
+   "que_tiene": "Puestito de lana con 1 cofre de puesto pillager. Algunos cofres usan loot vanilla (puesto pillager).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín de puesto pillager"
+   ]
+  },
+  {
+   "id": "trek:street_vendor_stall",
+   "nombre": "Puesto ambulante",
+   "familia": "Campamento",
+   "donde": "Overworld, desierto, pradera, llanuras, taiga y montañas, en la superficie",
+   "que_tiene": "Puestito con estandartes y 1 cofre de aldea. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "botín sencillo (comida, herramientas y materiales)"
+   ]
+  },
+  {
+   "id": "trek:stronghold_big",
+   "nombre": "Fortaleza gigante",
+   "familia": "Fortaleza",
+   "donde": "Overworld, casi cualquier bioma, enterrada 50 a 110 bloques bajo la superficie",
+   "que_tiene": "Fortaleza enorme (61x26x71) con marco de portal al End (sin ojos), 19 spawners (zombis, esqueletos y una araña), lava, biblioteca y dispensadores con flechas. 33 cofres/barriles con botín. Spawners: 7 de esqueleto, 11 de zombi y 1 de araña. Algunos cofres usan loot vanilla (biblioteca de fortaleza, cruce de fortaleza y pasillo de fortaleza).",
+   "rareza": "muy rara (set propio: spacing 120/separation 50 chunks, una cada ~1920 bloques como mucho)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "bloque de diamante",
+    "diamantes",
+    "esmeraldas",
+    "libros encantados",
+    "bloques de oro crudo"
+   ]
+  },
+  {
+   "id": "trek:sunken_city",
+   "nombre": "Ciudad subterránea",
+   "familia": "Aldea",
+   "donde": "Overworld, muchos biomas (desierto, llanuras, sabana, taiga, picos), unos 38 bloques bajo la superficie",
+   "que_tiene": "Ciudad de ladrillo de piedra enterrada con cultivos, mesa de encantamientos, aldeanos y un vindicador. 33 cofres/barriles con botín. Enemigos: vindicador. Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal, cruce de fortaleza y pasillo de fortaleza).",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "bloques de diamante",
+    "manzana de oro",
+    "libros encantados",
+    "bloques de oro",
+    "botín de fortaleza"
+   ]
+  },
+  {
+   "id": "trek:termite_hill",
+   "nombre": "Termitero",
+   "familia": "Paisaje",
+   "donde": "Overworld, bosques y taiga gigante, en la superficie",
+   "que_tiene": "Montículo de barro compacto; sin cofres.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:three_finger_ice",
+   "nombre": "Tres dedos de hielo",
+   "familia": "Paisaje",
+   "donde": "Overworld, océanos congelados y llanuras de hielo, en la superficie",
+   "que_tiene": "Tres picos de hielo azul; sin cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:tour",
+   "nombre": "Torre de piedra",
+   "familia": "Torre",
+   "donde": "Overworld, jungla, bambú, taiga, taiga gigante y montañas, en la superficie",
+   "que_tiene": "Torre de ladrillo de piedra con cofres, barriles y un esqueleto. Hasta 14 cofres/barriles con botín (según las piezas que salgan). Enemigos: esqueleto.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "lingotes de oro",
+    "lingotes de hierro"
+   ]
+  },
+  {
+   "id": "trek:tour_desert",
+   "nombre": "Torre del desierto",
+   "familia": "Torre",
+   "donde": "Overworld, desierto, en la superficie",
+   "que_tiene": "Torre de arenisca con cofres, barriles y un husk. Hasta 13 cofres/barriles con botín (según las piezas que salgan). Enemigos: husk.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "manzana de oro",
+    "lingotes de oro",
+    "lingotes de hierro"
+   ]
+  },
+  {
+   "id": "trek:tower",
+   "nombre": "Torre vigía",
+   "familia": "Torre",
+   "donde": "Overworld, jungla y bambú, en la superficie",
+   "que_tiene": "Torre de piedra y ladrillo con 1 cofre.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "diamantes",
+    "esmeraldas",
+    "lingotes de hierro"
+   ]
+  },
+  {
+   "id": "trek:tower_island",
+   "nombre": "Isla de la torre",
+   "familia": "Isla",
+   "donde": "Overworld, océano frío y templado, isla que sale del mar",
+   "que_tiene": "Isla de granito con torre, muchos barriles y aldeanos. Hasta 37 cofres/barriles con botín (según las piezas que salgan). Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "diamantes",
+    "manzana de oro",
+    "libros encantados",
+    "botellas de experiencia",
+    "lingotes de oro"
+   ]
+  },
+  {
+   "id": "trek:tower_of_ice",
+   "nombre": "Torre de hielo",
+   "familia": "Torre",
+   "donde": "Overworld, arboledas, llanuras, laderas nevadas y océano congelado, en la superficie",
+   "que_tiene": "Torre de hielo compacto con 4 contenedores y un stray. Enemigos: stray.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "manzana de oro"
+   ]
+  },
+  {
+   "id": "trek:two_woods",
+   "nombre": "Troncos caídos",
+   "familia": "Paisaje",
+   "donde": "Overworld, bosque de flores y bosques con abejas, en la superficie",
+   "que_tiene": "Troncos con enredaderas; sin cofres.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:underwater_sword",
+   "nombre": "Espada bajo el mar",
+   "familia": "Monumento",
+   "donde": "Overworld, océanos (en el fondo), en el fondo del mar",
+   "que_tiene": "Espada gigante de piedra en el fondo del mar con 1 barril de tesoro enterrado. 1 cofre/barril con botín. Algunos cofres usan loot vanilla (tesoro enterrado).",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "corazón del mar (tesoro enterrado)"
+   ]
+  },
+  {
+   "id": "trek:village_cherry",
+   "nombre": "Aldea Trek del cerezal",
+   "familia": "Aldea",
+   "donde": "Overworld, cerezal, en la superficie",
+   "que_tiene": "Aldea nueva de cerezo y deepslate, con decoraciones y macetas decoradas. Decenas de cofres (hasta 33 entre todas las variantes de casas). Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set villages: spacing 60/separation 24 chunks, una aldea Trek cada ~960 bloques entre 7 estilos; además siguen saliendo las aldeas normales)",
+   "botin_destacado": [
+    "esmeraldas",
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)",
+    "cofre del templo (oro, lapislázuli)"
+   ]
+  },
+  {
+   "id": "trek:village_desert",
+   "nombre": "Aldea Trek del desierto",
+   "familia": "Aldea",
+   "donde": "Overworld, desierto, en la superficie",
+   "que_tiene": "Aldea nueva de arenisca. Decenas de cofres (hasta 28 entre todas las variantes de casas). Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set villages: spacing 60/separation 24 chunks, una aldea Trek cada ~960 bloques entre 7 estilos; además siguen saliendo las aldeas normales)",
+   "botin_destacado": [
+    "esmeraldas",
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)",
+    "cofre del templo (oro, lapislázuli)"
+   ]
+  },
+  {
+   "id": "trek:village_plains",
+   "nombre": "Aldea Trek de llanura",
+   "familia": "Aldea",
+   "donde": "Overworld, llanuras y pradera, en la superficie",
+   "que_tiene": "Aldea nueva de roble con torres de defensa. Decenas de cofres (hasta 54 entre todas las variantes de casas). Mobs: aldeanos y caballo. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set villages: spacing 60/separation 24 chunks, una aldea Trek cada ~960 bloques entre 7 estilos; además siguen saliendo las aldeas normales)",
+   "botin_destacado": [
+    "esmeraldas",
+    "arco encantado",
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)",
+    "cofre del templo (oro, lapislázuli)"
+   ]
+  },
+  {
+   "id": "trek:village_savanna",
+   "nombre": "Aldea Trek de sabana",
+   "familia": "Aldea",
+   "donde": "Overworld, sabana, en la superficie",
+   "que_tiene": "Aldea nueva de acacia y terracota. Decenas de cofres (hasta 30 entre todas las variantes de casas). Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set villages: spacing 60/separation 24 chunks, una aldea Trek cada ~960 bloques entre 7 estilos; además siguen saliendo las aldeas normales)",
+   "botin_destacado": [
+    "esmeraldas",
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)",
+    "cofre del templo (oro, lapislázuli)"
+   ]
+  },
+  {
+   "id": "trek:village_snowy",
+   "nombre": "Aldea Trek nevada",
+   "familia": "Aldea",
+   "donde": "Overworld, llanuras nevadas, en la superficie",
+   "que_tiene": "Aldea nueva de abeto con biblioteca secreta. Decenas de cofres (hasta 38 entre todas las variantes de casas). Mobs: aldeanos y gallinas. Algunos cofres usan loot vanilla (aldea normal y iglú).",
+   "rareza": "poco común (set villages: spacing 60/separation 24 chunks, una aldea Trek cada ~960 bloques entre 7 estilos; además siguen saliendo las aldeas normales)",
+   "botin_destacado": [
+    "esmeraldas",
+    "libros encantados",
+    "manzana de oro (cofre de iglú)",
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)",
+    "cofre del templo (oro, lapislázuli)"
+   ]
+  },
+  {
+   "id": "trek:village_swamp_vanilla",
+   "nombre": "Aldea Trek del pantano",
+   "familia": "Aldea",
+   "donde": "Overworld, pantano, en la superficie",
+   "que_tiene": "Aldea de pantano (en Minecraft normal no existe). Decenas de cofres (hasta 17 entre todas las variantes de casas). Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set villages: spacing 60/separation 24 chunks, una aldea Trek cada ~960 bloques entre 7 estilos; además siguen saliendo las aldeas normales)",
+   "botin_destacado": [
+    "esmeraldas",
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)"
+   ]
+  },
+  {
+   "id": "trek:village_taiga",
+   "nombre": "Aldea Trek de taiga",
+   "familia": "Aldea",
+   "donde": "Overworld, taiga, en la superficie",
+   "que_tiene": "Aldea nueva de abeto y piedra con torres de defensa. Decenas de cofres (hasta 52 entre todas las variantes de casas). Mobs: aldeanos y caballo. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "poco común (set villages: spacing 60/separation 24 chunks, una aldea Trek cada ~960 bloques entre 7 estilos; además siguen saliendo las aldeas normales)",
+   "botin_destacado": [
+    "esmeraldas",
+    "arco encantado",
+    "cofres de herrería (hierro, obsidiana, a veces diamantes)",
+    "cofre del templo (oro, lapislázuli)"
+   ]
+  },
+  {
+   "id": "trek:villager_castle",
+   "nombre": "Castillo de aldeanos",
+   "familia": "Castillo",
+   "donde": "Overworld, taiga, taiga gigante, bosque oscuro y montañas, en la superficie",
+   "que_tiene": "Castillo GIGANTE (75x56x65) con cientos de cofres y barriles, cuarto de encantamientos, pociones, recámaras, aldeanos, golem y caballo. 486 cofres/barriles con botín. Mobs: aldeanos, caballo y golem de hierro.",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "manzana de oro",
+    "libros encantados",
+    "arco encantado",
+    "pociones",
+    "lingotes de hierro"
+   ]
+  },
+  {
+   "id": "trek:villager_fortress",
+   "nombre": "Fortín de aldeanos",
+   "familia": "Castillo",
+   "donde": "Overworld, taiga, taiga gigante, bosque oscuro y montañas, en la superficie",
+   "que_tiene": "Fortín de piedra y abeto con aldeanos y caballo. 25 cofres/barriles con botín. Mobs: aldeanos y caballo.",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "manzana de oro",
+    "libros encantados",
+    "arco encantado",
+    "lingotes de hierro"
+   ]
+  },
+  {
+   "id": "trek:villager_island",
+   "nombre": "Isla de aldeanos con faro",
+   "familia": "Isla",
+   "donde": "Overworld, océano frío y templado, isla que sale del mar",
+   "que_tiene": "Isla grande con faro, casas, aldeanos y barriles de buen botín. 34 cofres/barriles con botín. Mobs: aldeanos. Algunos cofres usan loot vanilla (aldea normal).",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "diamantes",
+    "esmeraldas",
+    "manzana de oro",
+    "botellas de experiencia",
+    "catalejo"
+   ]
+  },
+  {
+   "id": "trek:wandering_trader_dark_oak",
+   "nombre": "Carreta de comerciante (roble oscuro)",
+   "familia": "Campamento",
+   "donde": "Overworld, bosque oscuro y jardín pálido, en la superficie",
+   "que_tiene": "Carreta con 3 barriles.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "esmeraldas",
+    "etiqueta",
+    "silla de montar",
+    "lingotes de oro",
+    "lingotes de hierro"
+   ]
+  },
+  {
+   "id": "trek:wandering_trader_oak",
+   "nombre": "Carreta de comerciante (roble)",
+   "familia": "Campamento",
+   "donde": "Overworld, bosque de flores y bosques con abejas, en la superficie",
+   "que_tiene": "Carreta con 3 barriles.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "esmeraldas",
+    "etiqueta",
+    "silla de montar",
+    "lingotes de oro",
+    "lingotes de hierro"
+   ]
+  },
+  {
+   "id": "trek:wandering_trader_spruce",
+   "nombre": "Carreta de comerciante (abeto)",
+   "familia": "Campamento",
+   "donde": "Overworld, taiga, taiga gigante y montañas con bosque, en la superficie",
+   "que_tiene": "Carreta con 3 barriles.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "esmeraldas",
+    "etiqueta",
+    "silla de montar",
+    "lingotes de oro",
+    "lingotes de hierro"
+   ]
+  },
+  {
+   "id": "trek:water_reservoir_pillager",
+   "nombre": "Tanque de agua pillager",
+   "familia": "Pillagers",
+   "donde": "Overworld, bosques, jungla, bambú, arboleda y nieve, en la superficie",
+   "que_tiene": "Torrecita de roble oscuro con 1 barril de puesto pillager. 1 cofre/barril con botín.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "plantilla de adorno Centinela",
+    "esmeraldas",
+    "botellas de experiencia",
+    "cuerno de cabra"
+   ]
+  },
+  {
+   "id": "trek:well",
+   "nombre": "Pozo del desierto",
+   "familia": "Ruina",
+   "donde": "Overworld, desierto, medio enterrado",
+   "que_tiene": "Pozo de piedra hundido con 1 cofre.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": [
+    "libros encantados",
+    "pociones"
+   ]
+  },
+  {
+   "id": "trek:well_pillager_medium",
+   "nombre": "Pozo pillager",
+   "familia": "Pillagers",
+   "donde": "Overworld, bosques (normal, abedul, flores) y arboleda, en la superficie",
+   "que_tiene": "Pozo con estandartes y 3 barriles de puesto pillager.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "plantilla de adorno Centinela",
+    "esmeraldas",
+    "botellas de experiencia",
+    "cuerno de cabra"
+   ]
+  },
+  {
+   "id": "trek:well_pillager_small",
+   "nombre": "Pocito pillager",
+   "familia": "Pillagers",
+   "donde": "Overworld, bosques (normal, abedul, flores) y arboleda, en la superficie",
+   "que_tiene": "Pozo chiquito con un estandarte; sin cofres.",
+   "rareza": "común (set overworld_common: spacing 24/separation 11 chunks, un intento cada ~384 bloques repartido entre 13 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:wild_stone",
+   "nombre": "Roca salvaje",
+   "familia": "Paisaje",
+   "donde": "Overworld, bosque de flores, pradera y bosques con abejas, en la superficie",
+   "que_tiene": "Roca con azalea, raíces y bayas brillantes; sin cofres.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": []
+  },
+  {
+   "id": "trek:witch_tower",
+   "nombre": "Torre de la bruja",
+   "familia": "Torre",
+   "donde": "Overworld, bosque de abedules y de flores, en la superficie",
+   "que_tiene": "Torre con vitrales morados, mesa de encantamientos, 3 cofres y una bruja. Enemigos: bruja.",
+   "rareza": "poco común (set overworld_medium: spacing 30/separation 12 chunks, un intento cada ~480 bloques repartido entre 76 estructuras)",
+   "botin_destacado": [
+    "diamantes"
+   ]
+  },
+  {
+   "id": "trek:wooden_manor",
+   "nombre": "Mansión de madera",
+   "familia": "Castillo",
+   "donde": "Overworld, taiga, taiga gigante y montañas con bosque, en la superficie",
+   "que_tiene": "Mansión enorme de madera, mangle y piedra llena de barriles y cofres, con aldeanos. 92 cofres/barriles con botín. Mobs: aldeanos.",
+   "rareza": "rara (set overworld_rare: spacing 48/separation 23 chunks, un intento cada ~768 bloques repartido entre 16 estructuras)",
+   "botin_destacado": [
+    "manzana de oro encantada",
+    "diamantes",
+    "esmeraldas",
+    "manzana de oro",
+    "libros encantados",
+    "lingotes de oro"
+   ]
+  }
+ ],
+ "mobs": [
+  {
+   "id": "minecraft:evoker",
+   "nombre": "Evocador",
+   "donde": "Castillo nevado, Mansión pillager, Armería pillager y puestos pillager del bosque oscuro, manglar y pantano",
+   "que_hace": "invoca colmillos del suelo y vexes voladores",
+   "vida": 24,
+   "suelta": "tótem de la inmortalidad y esmeraldas"
+  },
+  {
+   "id": "minecraft:illusioner",
+   "nombre": "Ilusionista",
+   "donde": "Mansión pillager (en Bedrock no aparece de forma natural)",
+   "que_hace": "dispara flechas, se hace invisible y crea copias de sí mismo",
+   "vida": 32,
+   "suelta": "experiencia (casi nada más)"
+  },
+  {
+   "id": "minecraft:vindicator",
+   "nombre": "Vindicador",
+   "donde": "casi todas las estructuras pillager, castillo nevado y ciudad subterránea",
+   "que_hace": "corre hacia ti con hacha de hierro y pega fuerte",
+   "vida": 24,
+   "suelta": "esmeraldas y a veces su hacha"
+  },
+  {
+   "id": "minecraft:pillager",
+   "nombre": "Pillager",
+   "donde": "bases, puestos, barcos y plataformas pillager",
+   "que_hace": "dispara con ballesta de lejos",
+   "vida": 24,
+   "suelta": "flechas y a veces su ballesta"
+  },
+  {
+   "id": "minecraft:witch",
+   "nombre": "Bruja",
+   "donde": "Torre de la bruja",
+   "que_hace": "te avienta pociones de veneno, lentitud y daño y se cura sola",
+   "vida": 26,
+   "suelta": "redstone, glowstone, azúcar, botellas y a veces pociones"
+  },
+  {
+   "id": "minecraft:zombie",
+   "nombre": "Zombi (spawner)",
+   "donde": "spawners en la Fortaleza gigante (11), Castillo abandonado, Torre cuadrada y Casa extraña",
+   "que_hace": "salen sin parar de la jaula mientras estés cerca y esté oscuro",
+   "vida": 20,
+   "suelta": "carne podrida y a veces hierro"
+  },
+  {
+   "id": "minecraft:skeleton",
+   "nombre": "Esqueleto (spawner)",
+   "donde": "7 spawners en la Fortaleza gigante; uno suelto en la Torre de piedra y el Templo maya",
+   "que_hace": "dispara flechas",
+   "vida": 20,
+   "suelta": "huesos y flechas"
+  },
+  {
+   "id": "minecraft:stray",
+   "nombre": "Stray",
+   "donde": "spawner en el Fuerte de hielo; sueltos en el Escondite helado y la Torre de hielo",
+   "que_hace": "esqueleto de hielo con flechas de lentitud",
+   "vida": 20,
+   "suelta": "huesos y flechas de lentitud"
+  },
+  {
+   "id": "minecraft:spider",
+   "nombre": "Araña (spawner)",
+   "donde": "Calas escondidas y Fortaleza gigante",
+   "que_hace": "salta y trepa paredes",
+   "vida": 16,
+   "suelta": "hilo y ojos de araña"
+  },
+  {
+   "id": "minecraft:zombified_piglin",
+   "nombre": "Piglin zombificado",
+   "donde": "Espada del portal",
+   "que_hace": "tranquilo hasta que le pegas; entonces lo siguen todos",
+   "vida": 20,
+   "suelta": "pepitas de oro y carne podrida"
+  },
+  {
+   "id": "minecraft:allay",
+   "nombre": "Allay",
+   "donde": "jaulas de los puestos pillager, Puesto pillager del desierto, Templete de hielo y Árbol élfico",
+   "que_hace": "si le das un item, junta los iguales que estén tirados y te los trae",
+   "vida": 20,
+   "suelta": "nada"
+  },
+  {
+   "id": "minecraft:zombie_villager_v2",
+   "nombre": "Aldeano zombi",
+   "donde": "Casa del hechicero y Torre cuadrada",
+   "que_hace": "zombi normal; se cura con poción de debilidad + manzana de oro y queda como aldeano con descuentos",
+   "vida": 20,
+   "suelta": "carne podrida"
+  }
+ ],
+ "mecanicas": [
+  "Es un pack solo de datos: no agrega mobs, bloques ni items nuevos, todo es vanilla puesto en estructuras.",
+  "Las estructuras son jigsaw: se arman de piezas al generarse el terreno, así que cada aldea o castillo sale un poco distinto.",
+  "8 grupos de rareza (structure sets): muy común (16 chunks), común (24), poco común (30, 76 estructuras), rara (48), muy rara (96), puestos pillager (64), aldeas (60) y fortaleza gigante (120).",
+  "Las aldeas Trek (llanura, desierto, sabana, nieve, taiga, pantano y cerezal) son ADEMÁS de las aldeas normales, no las reemplazan. La de pantano y la de cerezal no existen en Minecraft normal.",
+  "Muchos cofres usan loot propio (loot_tables/trek/...) y otros usan el de Minecraft normal (aldea, puesto pillager, mansión, fortaleza, tesoro enterrado).",
+  "Los puestos pillager nuevos traen jaulas con aldeanos, allays o golem que puedes liberar.",
+  "La Fortaleza gigante trae su propio marco de portal al End (sin ojos): además de la fortaleza normal.",
+  "La Espada del portal trae bloques de portal al Nether ya puestos (parece encendido de fábrica)."
+ ],
+ "tips": [
+  "Antes de ir, abre el mapa web y elige una que tenga cofres sin abrir.",
+  "Las mejores para botín: Pirámide de Anubis, Castillo nevado, Isla hongo, Isla de aldeanos, Calas escondidas, Castillo de aldeanos y Mansión de madera (manzanas encantadas y diamantes).",
+  "En la Casa extraña busca el sótano: ahí están los 4 cofres buenos.",
+  "La Espada bajo el mar esconde un barril con tesoro enterrado: corazón del mar para hacer un conducto.",
+  "A la Mansión pillager y a los puestos con evocador ve en grupo: el evocador suelta tótem de la inmortalidad.",
+  "En los fuertes y torres con spawner, pon antorchas alrededor de la jaula o rómpela con pico para que dejen de salir mobs.",
+  "Las granjas flotantes se ven de lejos en el cielo sobre el mar o la llanura: sube con torre de bloques o perlas."
+ ],
+ "ojo": [
+  "Solo aparecen en chunks nuevos: si ya pasaste por ahí antes de la semana 2, no va a salir nada.",
+  "La Pirámide de Anubis y la Pirámide chica esconden TNT con redstone (la chica, con placa de presión): fíjate dónde pisas.",
+  "La Fortaleza gigante tiene lava y 19 spawners: no vayas solo ni sin armadura.",
+  "La Ruina circular y la Torre en ruinas tienen bloques infestados: al romperlos salen lepismas (silverfish).",
+  "La Ciudad subterránea y la Casa enterrada del desierto están bajo tierra: casi no se ven desde arriba.",
+  "Puede que los mobs que vienen en las estructuras (aldeanos, pillagers, caballos) no aparezcan: está en revisión.",
+  "Un cofre ya abierto ya no se ve en el mapa como 'sin abrir' (la estructura sí sigue marcada)."
+ ],
+ "conteo": "124 estructuras (todas en el Overworld, ninguna en Nether ni End), 666 piezas .mcstructure y 103 loot tables propias. Por familia: Casa 20, Pillagers 18, Campamento 12, Ruina 11, Paisaje 11, Aldea 9, Castillo 8, Templo 8, Isla 8, Torre 7, Monumento 6, Barco 5, Fortaleza 1. Por rareza: 2 muy comunes, 13 comunes, 76 poco comunes, 7 aldeas, 6 puestos pillager, 16 raras, 3 muy raras y 1 fortaleza gigante."
+}

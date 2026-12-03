@@ -1,0 +1,356 @@
+# temporada.toml — LA TEMPORADA, DECLARADA. Fuente de verdad de todo lo "nuevo" de ProyectinesCraft.
+#
+# Este archivo dice QUÉ pasa y CUÁNDO. El código ya sabe CÓMO hacerlo:
+#   · ¿Algo nuevo para la semana 2?   → agrégalo en esa [[semana]]
+#   · ¿Mover la noche de boss?        → cambia su `cuando`
+#   · ¿Otra misión?                   → otro [[mision]] con un `cuenta` de la lista
+# Solo hay que programar cuando quieres algo de un TIPO que el código todavía no conoce
+# (un tipo de evento nuevo, otra forma de contar misiones).
+#
+# Quién lee qué:
+#   [temporada] y [[semana]]            → scripts/temporada.py + scripts/addons.py   (YA funciona)
+#                                         y la Guía del juego (plugin zenicraft-hub)  (YA funciona)
+#   [[evento]], [[mision]], anuncios    → plugin zenicraft-temporada   (POR CONSTRUIR: esto es su diseño)
+#
+# Para ver cómo va la temporada:   scripts/zeni.sh temporada
+#
+# Reglas de oro
+#   1. Las horas son de CDMX. Desde el 1-nov-2026 Colorado va 1 hora ATRÁS (21:00 CDMX = 20:00 allá).
+#   2. A una semana que YA se abrió solo se le AGREGA, nunca se le quita: los bloques e items de un
+#      addon que se quita quedan "desconocidos" en el mundo. (scripts/addons.py nunca regresa de semana.)
+#   3. Todo es OPCIONAL para el jugador. Si alguien solo quiere hacer su desmadre con los camaradas,
+#      no pierde nada (lo pidieron en la encuesta).
+#   4. Los textos que salen en el juego usan colores con § (§a verde, §6 dorado, §l negritas, §r normal).
+#      Los emojis NO se ven en Bedrock.
+
+[temporada]
+numero = 1
+nombre = "Temporada 1"
+inicio = 2026-11-02               # LUNES de la semana 1. El estreno es el viernes 30-oct = semana 0 (sin addons).
+zona = "America/Mexico_City"
+cambio_de_semana = "lunes 05:10"  # reinicio que abre la semana nueva: timer del VPS (setup-vps.sh semana),
+                                  # después del respaldo de las 05:00
+reinicio_diarias = "05:00"        # cuándo se renuevan las misiones diarias
+
+# =====================================================================
+#  SEMANAS — qué se abre cada lunes
+# =====================================================================
+# Se numeran en orden: la primera [[semana]] es la semana 1. Antes de `inicio` es la semana 0 (nada abierto).
+# `addons` = slugs de config/addons.toml (el catálogo). Un addon que no está en ninguna semana se
+# descarga pero NO se carga. El orden de carga (prioridad) lo da el catálogo, no este archivo.
+# Semana 2 y 3 se acomodaron con la encuesta del 25-oct: explorar y bosses (4 votos c/u) antes que
+# fábricas (1 voto; nadie eligió "técnico").
+#
+# BORDE DEL MUNDO: un cuadrado alrededor del spawn (0, 0). `borde = 1000` = de -1000 a 1000 en X y Z.
+# `borde_nether` es el del Nether (ahí cada bloque vale 8): un portal hecho a más de borde/8 del centro
+# te sacaría del borde, así que no te deja salir. El End NO tiene borde (sus ciudades están lejos).
+# La semana 0 usa el de la semana 1. Crece con las semanas que traen estructuras nuevas (2 y 3): esas
+# solo aparecen en terreno NUEVO, y así cada una estrena un anillo virgen.
+# El borde nunca se hace más chico (dejaría bases afuera). Lo aplica el plugin zenicraft-hub.
+
+[[semana]]
+nombre = "Asentamiento"
+borde = 1000
+borde_nether = 500
+color = "§a"
+resumen = "minería en masa, mochilas, waystones, elevadores, muebles, bloques, cocina, mascotas, clasificadores, familias, celulares y memes"
+anuncio = "Llegaste. Arma tu casa, tala de un golpe, mina vetas completas y cocina algo rico."
+addons = [
+  "capytator",
+  "simple-waystone",
+  "bony162backpacks",
+  "open-blocks-elevators",
+  "fabulous-furnished",
+  "architectual-blocks",
+  "kaleidoscope-cookery-unofficial",
+  "item-pets",
+  "hartlogistics",
+  # rol: aldeas con familia, sentarse, celular y sonidos meme
+  "phoenixfamily",
+  "real-vanilla-sit",
+  "mobile-phones",
+  "meme-soundboard",
+]
+
+[[semana]]
+nombre = "Exploración"
+borde = 1500
+borde_nether = 750
+color = "§b"
+resumen = "estructuras nuevas, aldeas en cuevas, minas, taladros y (de extra) máquinas y almacenamiento digital"
+anuncio = "Aparecieron estructuras nuevas, pero solo en terreno NUEVO: hay que ir lejos."
+addons = [
+  "trek-structures",
+  "underground-expansion",
+  "advanced-drills",
+  "utilitycraft",                  # extra: fábricas para quien quiera (PROBAR: exportadores pierden items)
+  "utilitycraft-digital-storage",
+]
+
+[[semana]]
+nombre = "Bosses"
+borde = 2000
+borde_nether = 1000
+color = "§c"
+resumen = "mazmorras con bosses, 4 bosses legendarios y las §cnoches de boss§r"
+anuncio = "Despertaron los bosses. Miércoles y sábado: noche de boss, entre todos."
+addons = [
+  "bosses-of-mass-destruction-unofficial-port",
+  "alylicas-dungeons-addon-2-2",
+]
+
+[[semana]]
+nombre = "La invasión"
+borde = 2000
+borde_nether = 1000
+color = "§4"
+resumen = "invasiones, meteoritos, luna de sangre, armas orbitales y el §cevento final§r"
+anuncio = "Algo viene del cielo. Prepárense para la invasión del sábado."
+addons = [
+  "invasion-code-red-addon",
+  "more-events-remastered",
+  "orbital-railgun",
+  "orbital-arsenal",
+]
+
+# =====================================================================
+#  EVENTOS — los lee el plugin zenicraft-temporada (POR CONSTRUIR)
+# =====================================================================
+# `tipo` = algo que el plugin sabe hacer: concurso | noche_boss | invasion | lluvia_lucky.
+# `cuando` = "día HH:MM" (hora CDMX). Los eventos en vivo van DOS veces por semana: ningún horario
+# junta a los 5 (uno solo puede entre semana y otro solo de viernes a domingo).
+
+[[evento]]
+id = "concurso-primera-casa"
+tipo = "concurso"
+semana = 1
+tema = "Tu primera casa"
+# Inscripción toda la semana (parado en tu construcción). Se vota desde el menú sábado y domingo,
+# cada quien cuando entre: así no hay que coincidir en horario.
+votacion = ["sábado", "domingo"]
+resultados = "domingo 22:00"
+premios = [500, 300, 150]          # 1º, 2º, 3º (borrador: se balancea al diseñar la economía)
+
+[[evento]]
+id = "lluvia-lucky"
+tipo = "lluvia_lucky"              # la corre el plugin zenicraft-minijuegos (lluvia.py)
+semana = 1
+# Media hora antes de las noches de boss/invasión: todo junta a la banda en los mismos dos horarios.
+# Solo les toca a los conectados (a quien está en el spawn se le guardan en su inventario de survival).
+cuando = ["miércoles 20:30", "sábado 20:30"]
+avisos_min = [10, 1]               # en el juego y en Discord
+cantidad = 2                       # lucky blocks por cabeza (cada uno vale ~140 Pines: ver lucky.toml)
+
+[[evento]]
+id = "noche-de-boss"
+tipo = "noche_boss"
+semana = 3
+cuando = ["miércoles 21:00", "sábado 21:00"]
+avisos_min = [10, 1]               # avisos antes de empezar
+# Un boss por noche, en este orden. PROBAR cuáles se pueden invocar con /summon en una arena
+# (algunos de BOMD dependen de su estructura).
+bosses = ["bomd:night_lich", "bomd:void_blossom"]
+premio = 300                       # para todos los que le pegaron
+premio_mas_dano = 200              # extra para quien hizo más daño (ActorDamageEvent)
+
+[[evento]]
+id = "invasion-final"
+tipo = "invasion"
+semana = 4
+cuando = ["miércoles 21:00", "sábado 21:00"]   # oleada 1 y oleada final
+avisos_min = [30, 10, 1]
+premio = 500
+
+[[evento]]
+id = "concurso-final"
+tipo = "concurso"
+semana = 4
+tema = "Tu base, terminada"
+votacion = ["sábado", "domingo"]
+resultados = "domingo 22:00"
+premios = [1000, 600, 300]
+
+# =====================================================================
+#  MISIONES — todas OPCIONALES. Las lee el plugin zenicraft-temporada (POR CONSTRUIR)
+# =====================================================================
+# Diarias: cada día a cada jugador le tocan 3 al azar, una de cada `para` (casual, minero, constructor).
+# Del server (`para = "server"`): UNA por semana, la hacen ENTRE TODOS y el premio es para todos los
+# que aportaron algo (idea de la encuesta: misiones en equipo).
+#
+# `cuenta` = qué se cuenta. Solo estos (son los eventos que da Endstone):
+#   romper    bloques rotos         BlockBreakEvent        OJO: con Capytator un árbol o veta entera cuenta 1
+#   poner     bloques puestos       BlockPlaceEvent
+#   matar     mobs                  ActorDeathEvent
+#   comer     comida                PlayerItemConsumeEvent
+#   recorrer  bloques caminados     posición cada pocos segundos
+#   dormir    noches en cama        PlayerBedEnterEvent
+# `que` = ids del juego; "*" es comodín ("minecraft:*_ore" = cualquier mineral; "*" = cualquier cosa).
+# `desde` = semana desde la que puede tocar (default 1). `premio` en monedas (borrador).
+
+# ============================================================
+#  NOCHES DE BOSS — las corre el plugin zenicraft-temporada (ver el [[evento]] noche_boss arriba)
+# ============================================================
+[boss]
+min_jugadores = 3            # mínimo de conectados para que empiece (el admin puede forzar con /nocheboss)
+minutos_reunion = 4          # ventana para llegar a la arena (botón de la brújula) antes de invocar
+minutos_limite = 15          # si no lo matan en este tiempo, el boss se va
+# item cheto por semana, a TODOS los que le pegaron (si falta, solo Pines). Clave = semana.
+[boss.premio_item]
+"3" = "dungeons:broadsword"
+"4" = "dungeons:battlestaff_of_terror"
+# Arena: plataforma de bedrock + barreras invisibles, DEBAJO del hub (en chunks del spawn, que sí
+# cargan). region = caja a construir [x0 y0 z0 x1 y1 z1]; centro = donde aparece el boss; spawn = donde caen.
+[boss.arena]
+region = [4, 110, 4, 28, 125, 28]
+centro = [16, 112, 16]
+spawn = [16, 111, 10]
+
+# ---- Del server: una por semana, ENTRE TODOS (dan el mejor botín) ----
+[[mision]]
+id = "server-pueblo"
+para = "server"
+semana = 1
+texto = "Entre todos: pongan 10,000 bloques"
+pista = "Construyan lo que sea: casas, caminos, granjas. Todo suma."
+cuenta = "poner"
+que = ["*"]
+cantidad = 10000
+premio = 300
+premio_item = { id = "capy:diamond_hammer", cantidad = 1 }
+
+[[mision]]
+id = "server-mapa"
+para = "server"
+semana = 2
+texto = "Entre todos: recorran 50,000 bloques"
+pista = "Salgan a explorar lejos; cada quien suma lo que camina."
+cuenta = "recorrer"
+cantidad = 50000
+premio = 300
+premio_item = { id = "minecraft:netherite_ingot", cantidad = 2 }
+
+[[mision]]
+id = "server-bosses"
+para = "server"
+semana = 3
+texto = "Entre todos: derroten 3 bosses"
+pista = "Los bosses de mazmorra y los de BOMD cuentan. Vayan en equipo."
+cuenta = "matar"
+que = ["bomd:night_lich", "bomd:void_blossom", "bomd:nether_gauntlet", "bomd:obsidilith",
+       "dungeons:tempest_golem", "dungeons:wretched_wraith", "dungeons:redstone_monstrosity",
+       "dungeons:nameless_one", "dungeons:jungle_abomination", "dungeons:corrupted_cauldron",
+       "dungeons:endersent", "dungeons:mooshroom_monstrosity", "dungeons:boss_wildfire",
+       "dungeons:vengeful_heart_of_ender", "dungeons:spooky_monstrosity", "dungeons:obsidian_monstrosity"]
+cantidad = 3
+premio = 500
+premio_item = { id = "dungeons:broadsword", cantidad = 1 }
+
+[[mision]]
+id = "server-invasores"
+para = "server"
+semana = 4
+texto = "Entre todos: acaben con 300 invasores"
+pista = "Las invasiones de Code Red sueltan hordas; peguen todos."
+cuenta = "matar"
+que = ["zom:*"]
+cantidad = 300
+premio = 500
+premio_item = { id = "oa:uplink_remote", cantidad = 1 }
+
+# ---- Diarias: casual ----
+[[mision]]
+id = "comer-cocina"
+para = "casual"
+texto = "Come 3 platillos de la cocina"
+pista = "Cocina algo en la olla/mesa de Kaleidoscope y cómetelo."
+cuenta = "comer"
+que = ["kaleidoscope_cookery:*"]
+cantidad = 3
+premio = 50
+
+[[mision]]
+id = "dormir"
+para = "casual"
+texto = "Duerme en una cama"
+pista = "Pon una cama y duerme de noche (cómprala en la tienda si no tienes)."
+cuenta = "dormir"
+cantidad = 1
+premio = 30
+premio_item = { id = "zenicraft:lucky_block", cantidad = 1 }   # 1 lucky block (ver config/lucky.toml)
+
+[[mision]]
+id = "paseo"
+para = "casual"
+texto = "Camina 1,000 bloques"
+pista = "Nomás explora un rato; se cuenta solo mientras caminas."
+cuenta = "recorrer"
+cantidad = 1000
+premio = 50
+
+# ---- Diarias: minero / aventurero ----
+[[mision]]
+id = "minerales"
+para = "minero"
+texto = "Mina 10 minerales (una veta completa cuenta 1)"
+pista = "Baja a las cuevas; hierro, carbón, oro, diamante... todos cuentan."
+cuenta = "romper"
+que = ["minecraft:*_ore"]
+cantidad = 10
+premio = 60
+
+[[mision]]
+id = "monstruos"
+para = "minero"
+texto = "Acaba con 15 monstruos"
+pista = "De noche en la superficie o en cuevas salen zombies, esqueletos, arañas..."
+cuenta = "matar"
+que = ["minecraft:zombie", "minecraft:husk", "minecraft:drowned", "minecraft:skeleton", "minecraft:stray",
+       "minecraft:spider", "minecraft:cave_spider", "minecraft:creeper", "minecraft:witch",
+       "minecraft:enderman", "minecraft:slime", "minecraft:phantom", "minecraft:pillager", "minecraft:vindicator"]
+cantidad = 15
+premio = 60
+premio_item = { id = "zenicraft:lucky_block", cantidad = 1 }   # 1 lucky block (ver config/lucky.toml)
+
+[[mision]]
+id = "mazmorra"
+para = "minero"
+desde = 3
+texto = "Acaba con 10 mobs de mazmorra"
+pista = "Busca las mazmorras de Alylica (solo en terreno nuevo, lejos del spawn)."
+cuenta = "matar"
+que = ["dungeons:*"]
+cantidad = 10
+premio = 120
+premio_item = { id = "dungeons:ancient_bow", cantidad = 1 }
+
+# ---- Diarias: constructor ----
+[[mision]]
+id = "albanil"
+para = "constructor"
+texto = "Pon 300 bloques"
+pista = "Construye lo que quieras; cualquier bloque cuenta."
+cuenta = "poner"
+que = ["*"]
+cantidad = 300
+premio = 50
+premio_item = { id = "zenicraft:lucky_block", cantidad = 1 }   # 1 lucky block (ver config/lucky.toml)
+
+[[mision]]
+id = "decorador"
+para = "constructor"
+texto = "Pon 10 muebles"
+pista = "Craftea muebles de Fabulous Furniture (o cómpralos en la tienda) y colócalos."
+cuenta = "poner"
+que = ["ff:*"]
+cantidad = 10
+premio = 50
+
+[[mision]]
+id = "cantero"
+para = "constructor"
+texto = "Pon 64 bloques de la cortadora (Architectual Blocks)"
+pista = "Usa la cortadora de piedra: hay 500+ variantes. Coloca 64."
+cuenta = "poner"
+que = ["archt:*"]
+cantidad = 64
+premio = 50

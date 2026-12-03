@@ -1,0 +1,89 @@
+{
+ "slug": "real-vanilla-sit",
+ "nombre": "Real Vanilla Sit",
+ "autor": "Papa Alsa (YouTube @alsahonggo)",
+ "categoria": "rol",
+ "lema": "Siéntate en escaleras, losas y alfombras con la mano vacía",
+ "resumen": "Te deja sentarte en los bloques normales del juego: escaleras, losas y alfombras. No hay que craftear nada: tocas el bloque con la mano vacía y te sientas. Sirve para que tu sala, tu comedor o la plaza se sientan vivos.",
+ "empezar": [
+  "Deja la mano vacía (selecciona un espacio vacío de tu barra).",
+  "Toca (clic derecho / usar) una escalera, una losa de abajo o una alfombra.",
+  "Para pararte, salta."
+ ],
+ "grupos": [
+  {
+   "nombre": "Escaleras",
+   "cuantos": null,
+   "ejemplos": [
+    "Escaleras de roble",
+    "Escaleras de piedra",
+    "Escaleras de ladrillos"
+   ],
+   "como_conseguir": "Cualquier bloque cuyo id termine en _stairs y que esté puesto normal (no al revés). Te sienta mirando hacia el frente de la escalera."
+  },
+  {
+   "nombre": "Losas",
+   "cuantos": null,
+   "ejemplos": [
+    "Losa de roble",
+    "Losa de piedra lisa",
+    "Losa de Ladrillos de Andesita"
+   ],
+   "como_conseguir": "Cualquier losa puesta en la mitad de abajo. Las de arriba y las dobles de vanilla no sirven."
+  },
+  {
+   "nombre": "Alfombras",
+   "cuantos": null,
+   "ejemplos": [
+    "Alfombra blanca",
+    "Alfombra de musgo",
+    "Alfombra de musgo pálido"
+   ],
+   "como_conseguir": "Cualquier bloque cuyo id termine en _carpet (todas las de lana y las de musgo)."
+  }
+ ],
+ "mobs": [
+  {
+   "id": "gpa:entitas_kursi_stairs",
+   "nombre": "Stairs Chair Entity",
+   "donde": "Aparece sola (invisible) donde te sientas en una escalera.",
+   "que_hace": "Es el \"asiento\" invisible que te sostiene. No se puede lastimar ni empujar y desaparece en cuanto te paras.",
+   "vida": 1,
+   "suelta": "Nada"
+  },
+  {
+   "id": "gpa:entitas_kursi_slab",
+   "nombre": "Slab Chair Entity",
+   "donde": "Aparece sola (invisible) donde te sientas en una losa.",
+   "que_hace": "Asiento invisible para losas; desaparece cuando te paras.",
+   "vida": 1,
+   "suelta": "Nada"
+  },
+  {
+   "id": "gpa:entitas_kursi_carpet",
+   "nombre": "Carpet Chair Entity",
+   "donde": "Aparece sola (invisible) donde te sientas en una alfombra.",
+   "que_hace": "Asiento invisible para alfombras; desaparece cuando te paras.",
+   "vida": 1,
+   "suelta": "Nada"
+  }
+ ],
+ "mecanicas": [
+  "Funciona con TODOS los bloques cuyo id termine en _stairs, _slab o _carpet, también los de otros addons (por ejemplo las losas de Architectual Blocks).",
+  "Solo con la mano vacía: si traes algo en la mano, el clic hace lo normal (poner bloque, etc.).",
+  "Escaleras: solo si están puestas normal (no de cabeza). Te gira mirando hacia donde mira la escalera.",
+  "Losas: solo la losa de abajo; en losas de arriba o dobles de vanilla no te sientas.",
+  "Necesita aire justo encima del bloque, que el bloque no tenga agua y que nadie más esté sentado ahí (1 persona por asiento).",
+  "Al sentarte aparece una entidad invisible (el asiento) que te monta. Cuando saltas para pararte, se borra sola.",
+  "Si rompen el bloque o explota mientras alguien está sentado, el asiento se borra (un script y una función revisan esto cada tick)."
+ ],
+ "tips": [
+  "Pon escaleras de madera frente a una mesa y ya tienes comedor: tus amigos se pueden sentar de verdad.",
+  "Si no te deja sentarte, revisa que tengas la mano vacía y que no haya nada encima del bloque (ni una antorcha ni otro bloque)."
+ ],
+ "ojo": [
+  "El aviso para pararte sale en inglés: \"Jump to stand up\" (salta para pararte). El addon no trae español.",
+  "En el cel te paras con el botón de saltar."
+ ],
+ "conteo": "Sin items ni recetas: 3 entidades invisibles (asiento para escalera, losa y alfombra), 1 script y 1 función que corre cada tick."
+}

@@ -1,0 +1,338 @@
+{
+ "slug": "orbital-arsenal",
+ "nombre": "Orbital Arsenal",
+ "autor": "tanto811796",
+ "categoria": "armas",
+ "lema": "Un control remoto con 12 ataques desde el espacio, y defensas para tu base",
+ "resumen": "El Uplink Remote es un control con 12 habilidades orbitales: rayos que borran columnas enteras, lluvias de meteoritos que dejan mineral, un agujero negro, congelar una zona, caer del cielo donde quieras y un dron espía. Tiene 10 cargas (se recargan con redstone) y enfriamiento por habilidad. Trae 4 bloques: escudo, radar, señuelo y consola de lanzamiento. En ProyectinesCraft está parchado: no puede tocar el spawn ni las zonas protegidas.",
+ "empezar": [
+  "Consigue una estrella del Nether (matando al Wither) o gánate el control como premio de la misión del server de la semana 4 ('Entre todos: acaben con 300 invasores').",
+  "Craftea el Uplink Remote en la mesa: vara del End arriba al centro; redstone, diamante, redstone en medio; hierro, estrella del Nether, hierro abajo.",
+  "Agáchate + usar (clic derecho / mantener en cel) para abrir el menú. Toca una habilidad, 'Select' para elegirla y 'Settings' para cambiar tamaño, daño y velocidad.",
+  "OJO: por defecto el daño es infinito (mata todo lo vivo en la zona). Si lo vas a usar cerca de mascotas, aldeanos o amigos, bájalo en Settings.",
+  "Apunta al suelo (hasta 240 bloques) y usar para disparar. Ves una cinemática del ataque; agáchate para saltarla (el ataque igual cae).",
+  "Para recargar: menú > Charge (10 redstone = 1 carga, máximo 10). El control nuevo trae 10 cargas."
+ ],
+ "items": [
+  {
+   "id": "oa:uplink_remote",
+   "nombre": "Uplink Remote",
+   "que_hace": "Control de los ataques orbitales. Usar = dispara la habilidad elegida; agacharte + usar = menú (elegir habilidad, ajustes, recargar, prender/apagar cinemáticas y compartirlas con quien esté a 64 bloques). Cada disparo gasta 1 carga (máximo 10; 10 redstone = 1 carga). Las cargas se guardan en el item (aunque lo guardes en un cofre o lo tires).",
+   "como_conseguir": "Crafteo en la mesa (necesita estrella del Nether). Premio de la misión del server de la semana 4. Los operadores lo pueden dar con /oa:remote o /give.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " E ",
+     "RDR",
+     "INI"
+    ],
+    "clave": {
+     "E": "minecraft:end_rod",
+     "R": "minecraft:redstone",
+     "D": "minecraft:diamond",
+     "I": "minecraft:iron_ingot",
+     "N": "minecraft:nether_star"
+    },
+    "ingredientes": [
+     {
+      "id": "minecraft:nether_star",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:diamond",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:end_rod",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:redstone",
+      "cantidad": 2
+     },
+     {
+      "id": "minecraft:iron_ingot",
+      "cantidad": 2
+     }
+    ],
+    "resultado": {
+     "id": "oa:uplink_remote",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "bloques": [
+  {
+   "id": "oa:launch_console",
+   "nombre": "Launch Console (Consola de lanzamiento)",
+   "que_hace": "Lanza ataques sin estar ahí. Usa la consola con un Uplink Remote en la mano para meterlo; luego fija el objetivo (coordenadas X/Y/Z, o 'Mark target': te alejas, apuntas y te agachas) y la habilidad con sus ajustes. Dispara con 'Fire now' o con una señal de redstone (al prenderse). Alcance ilimitado: carga la zona del objetivo. Gasta las cargas del control que tiene adentro y usa el mismo enfriamiento de la habilidad. Si la rompes, te regresa el control.",
+   "como_conseguir": "Crafteo en la mesa.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "IRI",
+     "COC",
+     "IBI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "R": "minecraft:redstone",
+     "C": "minecraft:comparator",
+     "O": "minecraft:observer",
+     "B": "minecraft:redstone_block"
+    },
+    "ingredientes": [
+     {
+      "id": "minecraft:iron_ingot",
+      "cantidad": 4
+     },
+     {
+      "id": "minecraft:comparator",
+      "cantidad": 2
+     },
+     {
+      "id": "minecraft:redstone",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:observer",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:redstone_block",
+      "cantidad": 1
+     }
+    ],
+    "resultado": {
+     "id": "oa:launch_console",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "oa:shield_projector",
+   "nombre": "Shield Projector (Proyector de escudo)",
+   "que_hace": "Pone un domo que atrapa en el cielo cualquier ataque orbital apuntado dentro de su radio (8 a 48 bloques, 24 por defecto). Cada ataque atrapado gasta 1 carga del escudo (máximo 10; 10 redstone = 1 carga). Empieza en 0 cargas: hay que cargarlo para que sirva. Sin cargas, el domo se cae. El EMP lo atraviesa, lo apaga 30 s y le quita todas las cargas.",
+   "como_conseguir": "Crafteo en la mesa.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "IAI",
+     "ADA",
+     "IBI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "A": "minecraft:amethyst_shard",
+     "D": "minecraft:diamond",
+     "B": "minecraft:redstone_block"
+    },
+    "ingredientes": [
+     {
+      "id": "minecraft:iron_ingot",
+      "cantidad": 4
+     },
+     {
+      "id": "minecraft:amethyst_shard",
+      "cantidad": 3
+     },
+     {
+      "id": "minecraft:diamond",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:redstone_block",
+      "cantidad": 1
+     }
+    ],
+    "resultado": {
+     "id": "oa:shield_projector",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "oa:radar_station",
+   "nombre": "Radar Station (Estación de radar)",
+   "que_hace": "Detecta ataques orbitales apuntados dentro de su radio (16 a 256 bloques, 64 por defecto): suena una alarma, da un pulso de redstone en cada pitido hasta el impacto y le muestra a los jugadores dentro del radio cuánto falta y las coordenadas del impacto.",
+   "como_conseguir": "Crafteo en la mesa.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ICI",
+     "RNR",
+     "IBI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "C": "minecraft:compass",
+     "R": "minecraft:redstone",
+     "N": "minecraft:note_block",
+     "B": "minecraft:redstone_block"
+    },
+    "ingredientes": [
+     {
+      "id": "minecraft:iron_ingot",
+      "cantidad": 4
+     },
+     {
+      "id": "minecraft:redstone",
+      "cantidad": 2
+     },
+     {
+      "id": "minecraft:compass",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:note_block",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:redstone_block",
+      "cantidad": 1
+     }
+    ],
+    "resultado": {
+     "id": "oa:radar_station",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "oa:decoy_beacon",
+   "nombre": "Decoy Beacon (Faro señuelo)",
+   "que_hace": "Señuelo: cualquier ataque orbital apuntado dentro de su radio (8 a 64 bloques, 32 por defecto) se desvía y cae sobre el faro. Úsalo para alejar los ataques de tu casa (ponlo lejos de lo que quieres cuidar).",
+   "como_conseguir": "Crafteo en la mesa.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "IRI",
+     "RTR",
+     "IGI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "R": "minecraft:redstone",
+     "T": "minecraft:target",
+     "G": "minecraft:glowstone"
+    },
+    "ingredientes": [
+     {
+      "id": "minecraft:iron_ingot",
+      "cantidad": 4
+     },
+     {
+      "id": "minecraft:redstone",
+      "cantidad": 3
+     },
+     {
+      "id": "minecraft:target",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:glowstone",
+      "cantidad": 1
+     }
+    ],
+    "resultado": {
+     "id": "oa:decoy_beacon",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "oa:meteorite_ore",
+   "nombre": "Meteorite Ore (Mineral de meteorito)",
+   "que_hace": "Queda en el fondo de los cráteres de la Meteor Shower (OA-6). Al minarlo suelta 2 a 4 lingotes de hierro, 45% de probabilidad de 1 a 2 lingotes de oro y 10% de un diamante. Brilla un poco.",
+   "como_conseguir": "Disparando OA-6 Meteor Shower: 1 a 3 por cráter chico y 9 en el cráter grande del centro.",
+   "receta": null
+  },
+  {
+   "id": "oa:spike_tungsten",
+   "nombre": "Spike Tungsten (Tungsteno del pico)",
+   "que_hace": "El pilar que deja el Saturn Spike (OA-2): columna de 3x3 (5x5 a potencia 2x o más) desde el fondo del mundo hasta el techo. Durísimo (45 s de minado, casi inmune a explosiones).",
+   "como_conseguir": "Disparando OA-2. Solo se recoge minándolo con pico de netherita.",
+   "receta": null
+  },
+  {
+   "id": "oa:heat_seam",
+   "nombre": "Heat Seam (Veta de calor)",
+   "que_hace": "Vetas brillantes en las esquinas del pilar del Saturn Spike, en el fondo del cráter y en las grietas alrededor. Brilla mucho (luz 13). Igual de duro que el tungsteno.",
+   "como_conseguir": "Disparando OA-2. Solo se recoge con pico de netherita.",
+   "receta": null
+  },
+  {
+   "id": "oa:starstone",
+   "nombre": "Fallen Starstone (Piedra estelar caída)",
+   "que_hace": "Bloque que queda en el centro de cada cráter de estrella de Orion's Fall (OA-3). Da la luz máxima (15): buen bloque decorativo.",
+   "como_conseguir": "Disparando OA-3. Se mina con pico.",
+   "receta": null
+  },
+  {
+   "id": "oa:starburn_trail",
+   "nombre": "Starburn Trail (Rastro estelar)",
+   "que_hace": "Las zanjas brillantes que dibujan las líneas de la constelación de Orion's Fall (OA-3). Luz 11.",
+   "como_conseguir": "Disparando OA-3. Se mina con pico.",
+   "receta": null
+  },
+  {
+   "id": "oa:scuti_slag",
+   "nombre": "Hypergiant Slag (Escoria de hipergigante)",
+   "que_hace": "Recubre el cráter de UY Scuti (OA-8) junto con magma, piedra negra y obsidiana llorona. Brilla (luz 12).",
+   "como_conseguir": "Disparando OA-8. Se mina con pico.",
+   "receta": null
+  },
+  {
+   "id": "oa:rift_lattice_red",
+   "nombre": "Rift Lattice (Rejilla de grieta, 7 colores)",
+   "que_hace": "Los pisos de colores (rojo, naranja, amarillo, verde, cian, azul, violeta) que quedan en los escalones del pozo del Gravity Rift (OA-4). Brillan (luz 12). Ids: oa:rift_lattice_red, _orange, _yellow, _green, _cyan, _blue, _violet.",
+   "como_conseguir": "Disparando OA-4. Se rompen en 1 segundo.",
+   "receta": null
+  }
+ ],
+ "mecanicas": [
+  "Habilidades (enfriamiento por jugador y por habilidad; tiempo hasta el impacto a velocidad 1x; tamaño a potencia 1x):",
+  "OA-1 Helios Lance (20 s, impacto a los 18 s): borra TODA la columna dentro del círculo (radio 20, ajustable 6-64), desde el techo del mundo hasta el vacío, con todo lo que esté adentro (también items tirados).",
+  "OA-2 Saturn Spike (25 s, 16 s): cráter de radio 7 con magma y obsidiana; una onda aplana el terreno (borra todo lo que esté arriba del nivel del suelo) en 36 bloques a la redonda y avienta a todos hasta 72 bloques; deja un pilar de tungsteno del fondo al techo del mundo.",
+  "OA-3 Orion's Fall (30 s, 10 s): dibuja la constelación de Orión (~96 bloques) y le caen 7 estrellas: cráteres con Fallen Starstone y zanjas brillantes en las líneas.",
+  "OA-4 Gravity Rift (35 s, 10.6 s): un cuadrado de ~48 bloques se parte en 64 celdas que salen volando; queda un pozo en escalones con pisos de colores y un cubo flotante. Todo lo vivo en el cuadrado muere (con daño por defecto).",
+  "OA-5 Sweep Lance (25 s, 9 s): rayo de radio 4 que durante 5 s TÚ diriges con la mira, dejando un canal de magma y piedra negra.",
+  "OA-6 Meteor Shower (30 s, 9 s): durante 10 s caen 18 meteoritos en una zona de radio 28 y al final uno grande al centro; cada cráter deja Meteorite Ore.",
+  "OA-7 Singularity Seed (35 s, 10 s): un mini agujero negro jala mobs y jugadores 6 s mientras se come el suelo, luego explota y deja un hueco esférico de radio 10 forrado de obsidiana.",
+  "OA-8 UY Scuti (40 s, 16 s): cae un pedazo de estrella que late 3 veces derritiendo un tazón de radio 16, luego hace nova (daño doble).",
+  "OA-9 Orbital Drop (20 s): te teletransporta: a los 2 s desapareces y caes del cielo en las coordenadas X/Z que pusiste en Settings, sin daño de caída (resistencia V un rato), con una onda que pega 6 de daño a 3.5 bloques. No funciona en el Nether.",
+  "OA-10 Recon Drone (15 s): un dron a Y 100 sobre ti; la cámara mira hacia abajo y lo mueves con WASD hasta 96 bloques durante 10/15/20/30 s; muestra coordenadas. Agáchate para soltarlo. No rompe nada.",
+  "OA-11 EMP Pulse (30 s, 9 s): en radio 24 apaga 30 s todas las estaciones (escudos, radares, consolas, señuelos) y deja los escudos en 0; atraviesa escudos. A lo vivo solo le pega máximo 4 y lo aturde (lentitud, fatiga, náusea). No rompe bloques.",
+  "OA-12 Cryo Lance (25 s, 12 s): congela la superficie en radio 18 (hielo azul al centro, hielo compacto, nieve en la orilla); agua a hielo, lava a obsidiana; ventisca 12 s; congela (lentitud V) y lastima a lo que esté adentro.",
+  "Ajustes por habilidad: potencia 0.5x a 3x (Helios: radio 6-64), daño por golpe 2, 5, 10, 20, 50, 100, 1000 o infinito (por defecto: infinito = mata/borra), velocidad 0.3x a 3x.",
+  "Cargas: 10 por control; cada disparo gasta 1 aunque lo bloquee un escudo o una zona protegida. Recarga: 10 redstone = 1 carga (desde el menú, con el control en la mano).",
+  "Alcance con el control: 240 bloques (apuntando). Con la Launch Console: cualquier coordenada. Si el objetivo está lejos de todos, carga la zona con un tickingarea mientras dura.",
+  "Los jugadores en creativo nunca reciben daño (a algunos los sacan de la zona antes del impacto).",
+  "Cinemáticas: prendidas por defecto; 'Show cutscenes to nearby players' se las enseña a quien esté a 64 bloques (cada quien se la salta agachándose).",
+  "Todos ven el aviso: a quien esté cerca le sale 'Orbital strike incoming' con cuenta regresiva y, a 6 s del impacto, 'leave the zone!'.",
+  "Parche de ProyectinesCraft (parches/orbital-arsenal): el plugin del hub publica las zonas protegidas en el scoreboard 'zc_zonas' (cada zona es un participante 'x0,y0,z0,x1,y1,z1'; hoy solo el hub: -54,175,-56 a 52,290,48, más las 'extra' de config.toml). El addon lo relee cada 5 s (scripts/lib/zc_zonas.js) y: 1) si el bloque objetivo está DENTRO de una zona, el ataque no sale ('Zona protegida: aquí no caen ataques orbitales'); 2) a cada /fill del addon (terra.js fill y fillNow) le resta las zonas y solo rellena lo que queda afuera; 3) la colocación bloque por bloque (terra.js setBlocks) y el congelado de Cryo se saltan los bloques dentro de una zona. Así un ataque apuntado junto al spawn hace su cráter afuera pero no toca ni un bloque del hub."
+ ],
+ "tips": [
+  "Lo primero: baja el daño en Settings si vas a disparar cerca de algo vivo que quieras (perros, gatos, caballos, aldeanos, amigos). Por defecto mata todo.",
+  "En cel apaga las cinemáticas si se traba (menú > Cutscenes OFF).",
+  "Meteor Shower (OA-6) es la más útil: hace cráteres chicos y deja Meteorite Ore con hierro, oro y a veces diamante.",
+  "Orbital Drop (OA-9) es un viaje rápido: pon X/Z en Settings (o 'Use the block I was aiming at') y caes ahí sin daño.",
+  "Recon Drone (OA-10) sirve para ver desde arriba y sacar coordenadas para Orbital Drop o la Launch Console.",
+  "Para cuidar tu base: Shield Projector cargado (y recárgalo), un Decoy Beacon lejos de la casa y un Radar para saber cuándo viene algo.",
+  "Fallen Starstone (OA-3) da luz 15: buenísimo para decorar.",
+  "Regla del server: nunca contra bases ajenas sin permiso."
+ ],
+ "ojo": [
+  "Rompe MUCHO: Helios borra columnas enteras hasta el vacío (bedrock incluida), Saturn Spike aplana todo en 36 bloques, Gravity Rift arranca un cuadrado de 48. Usa /fill y setType por script: Endstone no puede cancelarlo; lo único que lo detiene es el parche (zonas de zc_zonas).",
+  "El parche solo protege BLOQUES dentro de las zonas publicadas, y hoy la única zona es el hub (y=175-290). Todo lo demás queda expuesto: las bases de los jugadores, el suelo debajo del hub y la arena de boss planeada en x 4..28, y 110..125, z 4..28 (bajo el hub, fuera de la caja). Para cuidarlas hay que agregarlas en [zonas_protegidas].extra del config.toml del hub.",
+  "El parche no protege a los seres vivos: un ataque apuntado afuera con radio grande sí puede pegarle a mobs o mascotas dentro de una zona (a los jugadores en el hub los cuida el plugin, que cancela todo daño ahí).",
+  "Si el plugin no publicó el scoreboard zc_zonas (falló o no ha arrancado), el addon no ve ninguna zona y no protege nada.",
+  "Daño por defecto infinito: mata a jugadores en survival, mascotas, aldeanos y caballos que estén en la zona. Helios y Sweep además borran los items tirados.",
+  "Orbital Drop es un teletransporte a cualquier X/Z (no pasa por el parche porque no es un ataque): podría dejarte caer en el hub con el inventario del survival o junto a la base de alguien. El borde del mundo debería cancelar los que te dejan afuera.",
+  "Las estaciones no tienen dueño: cualquiera puede abrir, apagar o reconfigurar el escudo o la consola de otro.",
+  "Un ataque bloqueado por una zona o un escudo igual gasta la carga y el enfriamiento.",
+  "Menús, nombres y mensajes en inglés (el es_MX.lang del addon también viene en inglés)."
+ ],
+ "conteo": "1 item (Uplink Remote) con 12 habilidades, 4 bloques-estación crafteables (Launch Console, Shield Projector, Radar Station, Decoy Beacon), 13 bloques que dejan los ataques (Meteorite Ore, Spike Tungsten, Heat Seam, Fallen Starstone, Starburn Trail, Hypergiant Slag y 7 Rift Lattice), 5 recetas, 3 loot tables de bloques, 7 entidades de efectos (oa:lance, oa:planet, oa:planet_ring, oa:rift_engine, oa:sky_dome, oa:spike, oa:terra_cell), 1 comando (/oa:remote)."
+}

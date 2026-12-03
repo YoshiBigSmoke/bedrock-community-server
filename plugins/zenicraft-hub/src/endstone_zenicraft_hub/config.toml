@@ -1,0 +1,108 @@
+# Ajustes del hub. Viven en git: el plugin lee ESTE archivo (empaquetado en la wheel).
+# Las coordenadas salen de config/hub.conf (dónde se colocó el build).
+
+[hub]
+# Caja protegida (esquinas, inclusivas). El build ocupa x -52..50, y 180..282, z -54..46;
+# le damos 2 bloques de margen por los lados y un poco más arriba/abajo.
+min = [-54, 175, -56]
+max = [52, 290, 48]
+# Dónde aparece la gente: la plaza, mirando al norte (hacia la pagoda). yaw 180 = norte
+spawn = [0.5, 230.0, 16.5]
+spawn_yaw = 180.0
+
+[portal_survival]
+# El pozo de la pagoda central (cilindro de radio 5 con agua al fondo)
+min = [-6, 198, -6]
+max = [6, 222, 6]
+
+[caida]
+# Si alguien cae por debajo de esta altura cerca de la isla, lo regresamos a la plaza
+y_limite = 175
+# Cuántos bloques alrededor de la caja del hub cuentan como "cerca de la isla"
+margen = 24
+
+[survival]
+# Primer viaje al survival: un punto al azar a esta distancia del centro (x=0, z=0)
+rtp_min = 200
+rtp_max = 800
+# Cada cuántos segundos se guarda la posición de quien está en el survival
+guardar_cada = 30
+
+[camas]
+# Cada cama que tocas se guarda (la más reciente primero). El pozo te lleva a la más reciente; al
+# morir te sale un menú para elegir en cuál aparecer (o quedarte donde reapareciste, gratis).
+maximo = 3   # camas por jugador: al guardar una más, se olvida la más vieja
+precio = 5   # Pines por ir a una cama desde el menú de la muerte
+# Llavero de camas (item zenicraft:llavero_camas, 300 Pines en la tienda): viajar a tus camas cuando
+# quieras. No se gasta y cada viaje es gratis, pero:
+llavero_espera_segundos = 120    # entre un viaje y otro
+llavero_sin_dano_segundos = 10   # no sirve si te pegaron hace menos de esto (para no huir de peleas)
+
+[avisos]
+# Avisos personales (bono, misión cumplida, compraste, premios) como TOAST: arriba, como un logro, sin
+# tapar el centro ni la barra (ver avisos.py). Si en algún cel/consola no se ven, false = van al chat.
+toasts = true
+
+[borde]
+# El TAMAÑO del borde vive en config/temporada.toml (crece con las semanas). Aquí solo cómo se siente:
+# a cuántos bloques del borde empieza a salir el aviso en pantalla
+aviso = 24
+
+[muerte]
+# "Volver a donde moriste": al reaparecer te llega una estrella (item zenicraft:regreso); tocarla te lleva (1 vez por muerte)
+precio = 50            # Pines; pasa por cobrar() del plugin de economía
+inmune_segundos = 5    # al llegar no te pasa NADA (y tú tampoco le puedes pegar a otros jugadores)
+# Si moriste en lava o al vacío, te dejamos en el último suelo firme donde estuviste, si está a menos de
+# estos bloques. Si está más lejos: en lava, justo donde moriste; en el vacío, no hay a dónde volver.
+orilla_max = 48
+
+[intro]
+# El switch: false = sin animación (todos aparecen en la plaza del spawn, sin cámara ni HUD).
+activa = false
+# La animación al entrar al server (intro.py). La cámara vuela de `inicio` al primer punto de la
+# órbita, sale el título, aparece el menú con JUGAR y la cámara sigue girando de punto en punto
+# alrededor de la isla hasta que eliges. Siempre mirando a `mira` (el centro de la pagoda).
+# Para ajustarla: párate (o vuela en creativo) donde quieras la cámara, lee tus coordenadas y
+# cambia los puntos. Todos deben quedar cerca del spawn: el cel solo carga el mundo cerca de ti.
+mira = [0, 238, 0]
+# OJO con la distancia: el cel dibuja hasta su "distancia de renderizado" contada desde la CÁMARA.
+# En un cel con 6 chunks (96 bloques) una isla a más de ~90 bloques queda en la niebla y no se ve.
+# Por eso todo va a menos de ~75 bloques de la pagoda.
+inicio = [0, 268, 80]        # de dónde arranca el primer vuelo (alto, enfrente de la plaza)
+primer_vuelo = 6             # segundos del primer vuelo; al terminar sale el menú
+segundos_por_tramo = 3       # de un punto de la órbita al siguiente (más = más lento)
+# 12 puntos en círculo (radio 55, y=258). La altura sale de leer el build: lo más alto bajo todo el
+# recorrido de radio 55 es y=253 (árboles y techos), +4 de margen. Si mueves la órbita, revísalo.
+puntos = [
+  [0, 258, 55], [27, 258, 48], [48, 258, 28], [55, 258, 0],
+  [48, 258, -27], [27, 258, -48], [0, 258, -55], [-28, 258, -48],
+  [-48, 258, -28], [-55, 258, 0], [-48, 258, 28], [-28, 258, 48],
+]
+
+[comandos]
+# Comandos de addons que el addon deja usar a CUALQUIERA pero cambian cosas para todos:
+# aquí los dejamos solo para operadores.
+solo_ops = ["ws:adminpanel", "elevators:obeconfig"]
+
+[zonas_protegidas]
+# Además del hub, cajas que los addons destructivos (Orbital Arsenal parchado) no pueden tocar.
+# Formato: [x0, y0, z0, x1, y1, z1]  (esquinas inclusivas). Ej. la base de alguien:
+# extra = [[100, -64, 200, 160, 320, 260]]
+extra = []
+
+# KIT INICIAL: con lo que llega cada quien al survival, y nada más (los regalos de los addons al
+# entrar están apagados con parches/). Cada cosa se da UNA vez por jugador (kit.py). Si es de un
+# addon (`addon` = su slug), se da hasta que ese addon abra en la temporada.
+# `items` con varios = le toca uno al azar (cada quien su color de celular).
+[[kit_inicial]]
+id = "celular"
+nombre = "tu celular"
+addon = "mobile-phones"
+items = [
+  "s38_mp:mobile_phone_black", "s38_mp:mobile_phone_white", "s38_mp:mobile_phone_gray",
+  "s38_mp:mobile_phone_light_gray", "s38_mp:mobile_phone_red", "s38_mp:mobile_phone_orange",
+  "s38_mp:mobile_phone_yellow", "s38_mp:mobile_phone_lime", "s38_mp:mobile_phone_green",
+  "s38_mp:mobile_phone_cyan", "s38_mp:mobile_phone_light_blue", "s38_mp:mobile_phone_blue",
+  "s38_mp:mobile_phone_purple", "s38_mp:mobile_phone_magenta", "s38_mp:mobile_phone_pink",
+  "s38_mp:mobile_phone_brown",
+]

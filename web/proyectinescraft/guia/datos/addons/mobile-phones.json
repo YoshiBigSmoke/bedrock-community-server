@@ -1,0 +1,466 @@
+{
+ "slug": "mobile-phones",
+ "nombre": "Mobile Phones",
+ "autor": "Studio38",
+ "categoria": "rol",
+ "lema": "Un celular en el juego: agrega amigos, manda mensajes y pásales items",
+ "resumen": "Agrega un celular (16 colores) que abre un menú tipo app. Con él agregas amigos, les mandas mensajes de texto aunque no estén conectados y les puedes mandar items de tu inventario a distancia por 1 nivel de experiencia. No hay llamadas. Todo el menú está en inglés.",
+ "empezar": [
+  "En el server te llega un celular (de un color al azar) la primera vez que entras al survival con el addon abierto. Si lo pierdes, craftea otro: 6 lingotes de hierro (a los lados), 1 vidrio arriba al centro, 1 redstone en medio y 1 tinte del color que quieras abajo al centro.",
+  "Úsalo (tócalo / clic derecho con él en la mano) para abrir el menú DEVICE.",
+  "Ve a SOCIAL > ADD FRIEND y elige a un amigo que esté conectado: le llega una solicitud.",
+  "Tu amigo abre su celular, entra a SOCIAL > REQUESTS y toca \"Accept tu-nombre\". Ya son contactos.",
+  "Ahora puedes usar COMPOSE para escribirle o ITEM TRANSFER para mandarle cosas."
+ ],
+ "grupos": [
+  {
+   "nombre": "Celulares",
+   "cuantos": 16,
+   "ejemplos": [
+    "Black Mobile Phone",
+    "Red Mobile Phone",
+    "Light Blue Mobile Phone",
+    "Pink Mobile Phone"
+   ],
+   "como_conseguir": "Mesa de crafteo: 6 hierro + 1 vidrio + 1 redstone + 1 tinte del color. Solo cambia el color."
+  },
+  {
+   "nombre": "Apps del menú",
+   "cuantos": 4,
+   "ejemplos": [
+    "MESSAGES",
+    "SOCIAL",
+    "ITEM TRANSFER",
+    "COMPOSE"
+   ],
+   "como_conseguir": "Salen al usar cualquier celular."
+  }
+ ],
+ "items": [
+  {
+   "id": "s38_mp:mobile_phone_black",
+   "nombre": "Black Mobile Phone",
+   "que_hace": "Celular color negro. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte negro abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:black_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_black",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_blue",
+   "nombre": "Blue Mobile Phone",
+   "que_hace": "Celular color azul. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte azul abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:blue_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_blue",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_brown",
+   "nombre": "Brown Mobile Phone",
+   "que_hace": "Celular color café. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte café abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:brown_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_brown",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_cyan",
+   "nombre": "Cyan Mobile Phone",
+   "que_hace": "Celular color cian. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte cian abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:cyan_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_cyan",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_gray",
+   "nombre": "Gray Mobile Phone",
+   "que_hace": "Celular color gris. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte gris abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:gray_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_gray",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_green",
+   "nombre": "Green Mobile Phone",
+   "que_hace": "Celular color verde. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte verde abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:green_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_green",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_light_blue",
+   "nombre": "Light Blue Mobile Phone",
+   "que_hace": "Celular color azul claro. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte azul claro abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:light_blue_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_light_blue",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_light_gray",
+   "nombre": "Light Gray Mobile Phone",
+   "que_hace": "Celular color gris claro. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte gris claro abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:light_gray_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_light_gray",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_lime",
+   "nombre": "Lime Mobile Phone",
+   "que_hace": "Celular color verde lima. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte verde lima abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:lime_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_lime",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_magenta",
+   "nombre": "Magenta Mobile Phone",
+   "que_hace": "Celular color magenta. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte magenta abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:magenta_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_magenta",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_orange",
+   "nombre": "Orange Mobile Phone",
+   "que_hace": "Celular color naranja. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte naranja abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:orange_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_orange",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_pink",
+   "nombre": "Pink Mobile Phone",
+   "que_hace": "Celular color rosa. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte rosa abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:pink_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_pink",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_purple",
+   "nombre": "Purple Mobile Phone",
+   "que_hace": "Celular color morado. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte morado abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:purple_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_purple",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_red",
+   "nombre": "Red Mobile Phone",
+   "que_hace": "Celular color rojo. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte rojo abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:red_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_red",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_white",
+   "nombre": "White Mobile Phone",
+   "que_hace": "Celular color blanco. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte blanco abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:white_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_white",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "s38_mp:mobile_phone_yellow",
+   "nombre": "Yellow Mobile Phone",
+   "que_hace": "Celular color amarillo. Úsalo para abrir el menú: mensajes, amigos y mandar items. Todos los colores hacen lo mismo.",
+   "como_conseguir": "Mesa de crafteo: 6 lingotes de hierro a los lados, vidrio arriba al centro, redstone en medio y tinte amarillo abajo al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "#A#",
+     "#B#",
+     "#C#"
+    ],
+    "clave": {
+     "#": "minecraft:iron_ingot",
+     "A": "minecraft:glass",
+     "B": "minecraft:redstone",
+     "C": "minecraft:yellow_dye"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "s38_mp:mobile_phone_yellow",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "mecanicas": [
+  "MESSAGES (bandeja): lista tus mensajes; los no leídos salen con un punto. Al abrir uno ves de quién es, la hora y el texto. Puedes borrarlo (DELETE) o, si trae un item, reclamarlo (CLAIM ITEM).",
+  "SOCIAL: REQUESTS (solicitudes que te llegaron, toca para aceptar), CONTACTS (tus amigos; toca uno para quitarlo con REMOVE) y ADD FRIEND (manda solicitud a alguien conectado).",
+  "COMPOSE (solo texto): eliges un contacto, escribes y se envía. Si tu amigo no está conectado, el mensaje se guarda y le llega cuando entre.",
+  "ITEM TRANSFER: eliges un contacto y un item de tu inventario. Se manda el montón completo de ese espacio, te cuesta 1 nivel de experiencia y el item sale de tu inventario al momento. Le llega como mensaje con adjunto y lo reclama con CLAIM ITEM (necesita un espacio libre).",
+  "Mientras tengas mensajes sin leer, cada 2 segundos te sale arriba de la barra: \"You have N unread message(s)\".",
+  "Si te llegaron mensajes estando desconectado, al entrar te avisa: \"PHONE You have N new messages!\".",
+  "Todo se guarda en el mundo (amigos, solicitudes y mensajes por jugador, y un buzón general para los que están desconectados): sobrevive a reinicios.",
+  "Para agregar a alguien tiene que estar conectado en ese momento. Aceptar sí lo puedes hacer después.",
+  "No puedes borrar un mensaje con item sin reclamar el item primero."
+ ],
+ "tips": [
+  "Para pasarle algo a un amigo que está lejos sin viajar: ITEM TRANSFER por 1 nivel de XP.",
+  "Deja mensajes a quien no está conectado (\"te dejé hierro en el cofre\"): le llegan cuando entre.",
+  "Si tu bandeja se llena, borra los mensajes viejos con DELETE.",
+  "El celular es tu item de survival: en el spawn traes el kit del hub, así que úsalo ya en survival."
+ ],
+ "ojo": [
+  "ITEM TRANSFER solo guarda el tipo de item, la cantidad y el nombre: se PIERDEN los encantamientos, la durabilidad y lo que tenga adentro (shulkers, mochilas, libros escritos, etc.). Solo manda cosas simples como bloques, minerales o comida.",
+  "Si aceptas una solicitud cuando quien te la mandó está desconectado, tú lo tienes de contacto pero él a ti no; que te vuelva a agregar.",
+  "Todo el menú y los avisos están en inglés.",
+  "La hora de los mensajes es la del server, no necesariamente la de México, y no trae fecha.",
+  "El aviso de mensajes sin leer en pantalla no se quita hasta que los abras."
+ ],
+ "conteo": "16 celulares (uno por color de tinte, todos iguales), 16 recetas de mesa, 1 script con 4 apps: mensajes, social, transferir items y escribir."
+}

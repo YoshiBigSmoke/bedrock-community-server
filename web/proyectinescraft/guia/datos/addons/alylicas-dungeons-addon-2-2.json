@@ -1,0 +1,2133 @@
+{
+ "slug": "alylicas-dungeons-addon-2-2",
+ "nombre": "Alylica's Dungeons",
+ "autor": "Alylica",
+ "categoria": "bosses",
+ "lema": "Jefes dormidos, cofres con llave y armas épicas de Minecraft Dungeons",
+ "resumen": "Trae media saga de Minecraft Dungeons al juego: 16 tipos de estructuras nuevas (13 con un jefe adentro), mobs nuevos, ~150 armas, 91 artefactos con poderes y ~75 sets de armadura. Cada jefe suelta su llave y con ella abres el Cofre de Diamante de su guarida. Además hay 26 Ancient Hunts: mini-dimensiones a las que entras con un portal de runas.",
+ "empezar": [
+  "Las mazmorras solo salen en terreno nuevo: salgan lejos del spawn. Cada una tiene su bioma: desierto = Nameless Ruins, pantano = Corrupt Coven, jungla = Overgrown Temple, montañas = Gale Sanctum, nieve = Lone Fortress, bosque oscuro = Arch Castle u Obsidian Pinnacle, océano profundo = Abyssal Monument, islas de champiñones = Mycelia Ruin.",
+  "La primera recomendada: el Corrupt Coven en un pantano (es la más común) o las Nameless Ruins en el desierto (se ven desde lejos).",
+  "Lleven armadura de hierro o diamante con Protección, escudo, comida, arco y flechas, cubeta de agua y vayan mínimo 2-3. Un jefe tiene entre 500 y 1500 de vida.",
+  "El jefe está dormido y NO despierta solo: lo despiertan ustedes tocándolo (en cel sale un botón; en control es el gatillo izquierdo). Prepárense antes.",
+  "Al matarlo suelta una llave: tóquenle al Cofre de Diamante (parece cofre pero es un mob) con la llave en la mano y el botín cae al piso.",
+  "¿No encuentran nada? El Comerciante Errante vende mapas a la Forja, al Pináculo de Obsidiana y a las guaridas del Endersent."
+ ],
+ "estructuras": [
+  {
+   "id": "dungeons:nameless_ruins",
+   "nombre": "Nameless Ruins (Ruinas del Sin Nombre)",
+   "familia": "nameless_ruins",
+   "donde": "Overworld, desierto. Arriba se ven unas ruinas de ladrillo del desierto (custom); bajas por una sala hasta la arena del fondo.",
+   "que_tiene": "El Nameless One dormido en la arena y su Cofre de Diamante en el salón. Ladrillos y pilares del desierto del addon.",
+   "rareza": "1 cada ~560x560 bloques de desierto (rejilla de 35 chunks).",
+   "botin_destacado": [
+    "Truthseeker, Frost Scythe, Eternal Knife o Jailor's Scythe",
+    "Bonebow, Twin Bow, The Green Menace o The Pink Scoundrel",
+    "Artefacto raro: Harvester, Shock Powder o Gong of Weakening",
+    "Set Wither o Ghost Kindler"
+   ]
+  },
+  {
+   "id": "dungeons:corrupt_coven",
+   "nombre": "Corrupt Coven (Aquelarre Corrupto)",
+   "familia": "corrupt_coven",
+   "donde": "Overworld, pantano, en la superficie. Es chiquita (25x7x25).",
+   "que_tiene": "El Corrupted Cauldron dormido y su Cofre de Diamante. Hay un cofre normal vacío.",
+   "rareza": "La más común: 1 cada ~240 bloques de pantano.",
+   "botin_destacado": [
+    "Corrupted Crossbow o Soul Hunter Crossbow",
+    "Moon Daggers, Fangs of Frost, Sheer Daggers, Nameless Blade o Dancer's Sword",
+    "Artefacto raro: Boots of Swiftness, Lightning Wand o Buzzy Nest",
+    "Set Ember, Verdant o Splendid"
+   ]
+  },
+  {
+   "id": "dungeons:overgrown_temple",
+   "nombre": "Overgrown Temple (Templo Cubierto)",
+   "familia": "overgrown_temple",
+   "donde": "Overworld, jungla (no en la orilla de la jungla), en la superficie. 43x19x43.",
+   "que_tiene": "La Jungle Abomination dormida y su Cofre de Diamante. 13 bloques de grava sospechosa (no traen nada).",
+   "rareza": "1 cada ~512 bloques de jungla.",
+   "botin_destacado": [
+    "Vine Whip, Diamond Longsword o Hawkbrand",
+    "Red Snake o Guardian Bow",
+    "Artefacto raro: Corrupted Seeds, Light Feather o Golem Kit",
+    "Set Shadow Walker, Black Spot o Renegade"
+   ]
+  },
+  {
+   "id": "dungeons:gale_sanctum",
+   "nombre": "Gale Sanctum (Santuario del Vendaval)",
+   "familia": "gale_sanctum",
+   "donde": "Overworld, montañas y colinas (extreme hills / mountains), sobre la superficie. 38x29x25.",
+   "que_tiene": "El Tempest Golem dormido, 2 Tótems de Viento, 6 Squall Golems dormidos, illagers (saqueadores, Royal Guards, Wind Callers), 6 cofres y el Cofre de Diamante.",
+   "rareza": "1 cada ~544 bloques de montaña.",
+   "botin_destacado": [
+    "Battlestaff of Terror, Resolute Tempest Knife, Chill Gale Knife o Growing Staff",
+    "Echo of the Valley, Burst Gale Bow, Mechanical Shortbow, Purple Storm o Love Spell Bow",
+    "Artefacto raro: Updraft Tome, Enchanter's Tome o Scatter Mines",
+    "Cofres normales: cargas de viento y armadura Emerald"
+   ]
+  },
+  {
+   "id": "dungeons:lone_fortress",
+   "nombre": "Lone Fortress (Fortaleza Solitaria)",
+   "familia": "lone_fortress",
+   "donde": "Overworld, biomas fríos o nevados (no océano, río ni montaña). Torre de piedra y hielo de 64 de alto.",
+   "que_tiene": "El Wretched Wraith dormido arriba, su Cofre de Diamante, cofres y barriles con botín, Royal Guards en la torre.",
+   "rareza": "1 cada ~720 bloques de nieve.",
+   "botin_destacado": [
+    "Cursed Axe, Whirlwind, Freezing Foil o Bee Stinger",
+    "Winter's Touch, Doom Crossbow o Slayer Crossbow",
+    "Artefacto raro: Wind Horn, Ice Wand o Satchel of Elements",
+    "Set Frost, Full Metal o Highland"
+   ]
+  },
+  {
+   "id": "dungeons:mycelia_ruin",
+   "nombre": "Mycelia Ruin (Ruina de Micelio)",
+   "familia": "mycelia_ruin",
+   "donde": "Overworld, islas de champiñones (mooshroom island). Chiquita (16x8x16).",
+   "que_tiene": "La Mooshroom Monstrosity dormida y su Cofre de Diamante.",
+   "rareza": "1 cada ~208 bloques, pero las islas de champiñones son rarísimas: es de las más difíciles de encontrar.",
+   "botin_destacado": [
+    "Broadsword, Heartstealer, Firebrand, Highland Axe o Great Axeblade",
+    "Ancient Bow, Master's Bow, Hunter's Promise, Voidcaller o Feral Soul Crossbow",
+    "Artefacto raro: Death Cap Mushroom, Enchanted Grass o Totem of Casting",
+    "Set Fox, Black Wolf o armadura misteriosa"
+   ]
+  },
+  {
+   "id": "dungeons:fiery_forge",
+   "nombre": "Fiery Forge / Buried Forge (Forja Ardiente)",
+   "familia": "fiery_forge",
+   "donde": "Overworld, cualquier bioma, MUY abajo (empieza en y = -59, zona de deepslate). Es un laberinto de pasillos y salas (hasta 15 piezas de profundidad). Casi siempre está justo debajo de un Campamento Illager (usan la misma rejilla).",
+   "que_tiene": "La Redstone Monstrosity dormida en la sala del jefe, un Redstone Golem (minijefe) dormido en otra sala, Núcleos de Forja, saqueadores y vindicadores, un spawner de zombies, cofres y barriles, y el Cofre de Diamante.",
+   "rareza": "La más rara: 1 cada ~1230 bloques.",
+   "botin_destacado": [
+    "Stormlander, Master's Katana, Hammer of Gravity o Dark Katana",
+    "Imploding Crossbow, Firebolt Thrower, Butterfly Crossbow o Auto Crossbow",
+    "Artefacto raro: Iron Hide Amulet, Soul Healer o Totem of Regeneration",
+    "Set Titan's Shroud o Spider",
+    "En octubre: Haunted Monstrosity y botín de Halloween"
+   ]
+  },
+  {
+   "id": "dungeons:illager_camp",
+   "nombre": "Illager Camp (Campamento Illager)",
+   "familia": "illager_camp",
+   "donde": "Overworld, superficie (no ríos, océanos ni montañas). Torres de madera oscura unidas por caminos.",
+   "que_tiene": "Saqueadores (con armadura normal, de oro o de diamante), muñecos de práctica (Target Dummy) y cofres. Marca el lugar de una Forja Ardiente muy abajo.",
+   "rareza": "1 cada ~1230 bloques (misma rejilla que la Forja).",
+   "botin_destacado": [
+    "Dual Crossbows o Heavy Crossbow (a veces Doom, Slayer, Baby o Spellbound Crossbow)",
+    "5% de traer el mapa al Pináculo de Obsidiana"
+   ]
+  },
+  {
+   "id": "dungeons:abyssal_monument",
+   "nombre": "Abyssal Monument (Monumento Abisal)",
+   "familia": "abyssal_monument",
+   "donde": "Overworld, océano profundo, medio enterrado bajo el fondo del mar. 47x48x47.",
+   "que_tiene": "El Ancient Guardian dormido, guardianes y un Elder Guardian (te da fatiga de minería), 5 cofres, 7 arenas sospechosas y el Cofre de Diamante.",
+   "rareza": "1 cada ~640 bloques de océano profundo.",
+   "botin_destacado": [
+    "Encrusted Anchor o Sponge Striker",
+    "Nautical Crossbow o Bubble Burster",
+    "Artefacto raro: Satchel of Snacks, Satchel of Elixirs, Eye of the Guardian o Reeling Rod",
+    "Set Nimble Turtle o Glow Squid"
+   ]
+  },
+  {
+   "id": "dungeons:obsidian_pinnacle",
+   "nombre": "Obsidian Pinnacle (Pináculo de Obsidiana)",
+   "familia": "obsidian_pinnacle",
+   "donde": "Overworld, bosque oscuro o jardín pálido. Torre enorme de obsidiana, obsidiana llorona y andesita (52x85x52).",
+   "que_tiene": "La Obsidian Monstrosity dormida arriba y su Cofre de Diamante.",
+   "rareza": "1 cada ~640 bloques; comparte lugar con el Castillo del Arch-Illager (sale uno u otro, 50/50).",
+   "botin_destacado": [
+    "The Monkey Motivator, Sharpened Diamond Pickaxe, Sun's Grace o Flail",
+    "Baby, Spellbound, Harp o Lightning Harp Crossbow",
+    "Artefacto raro: Wonderful Wheat o Totem of Soul Protection",
+    "Set Hero's, Frost Bite o Stalwart"
+   ]
+  },
+  {
+   "id": "dungeons:arch_castle",
+   "nombre": "Arch Castle (Castillo del Arch-Illager)",
+   "familia": "arch_castle",
+   "donde": "Overworld, bosque oscuro o jardín pálido, en la superficie. 57x28x43.",
+   "que_tiene": "El Arch-Illager dormido y su Cofre de Diamante. A mitad de la pelea se convierte en el Heart of Ender.",
+   "rareza": "1 cada ~640 bloques; comparte lugar con el Pináculo de Obsidiana (50/50).",
+   "botin_destacado": [
+    "Fortune Spear, Whispering Spear, The Last Laugh o Nightmare's Bite",
+    "Elite Power Bow, Sabrewing, Azure Seeker o The Slicer",
+    "Artefacto raro: Love Medallion, Tasty Bone o Totem of Shielding",
+    "Set Souldancer o Beehive; a veces una runa"
+   ]
+  },
+  {
+   "id": "dungeons:binding_eye_lair",
+   "nombre": "Buried Enchanted Lair: Binding Eye (Guarida del Endersent)",
+   "familia": "endersent_lair",
+   "donde": "Overworld, mesa o sabana. Enterrada 32 bloques bajo la superficie (22x17x22). Encima suele haber un tótem raro de toba y obsidiana.",
+   "que_tiene": "El Binding Eye dormido, su Cofre de Diamante y charcos de Void (bloque morado que te hace recibir más daño).",
+   "rareza": "1 cada ~640 bloques; en cada región sale solo una guarida y el bioma decide cuál de las 6.",
+   "botin_destacado": [
+    "Venom Glaive, Grave Bane, Maulers, Soul Fists o Fighter's Bindings",
+    "Nocturnal Bow o Bow of Lost Souls",
+    "Artefacto raro: Soulfire Lantern, Ghost Cloak o Corrupted Beacon",
+    "El ojo suelta 1 Ojo de Ender Encantado (se necesitan 6 para el Vengeful Heart of Ender)"
+   ]
+  },
+  {
+   "id": "dungeons:blight_eye_lair",
+   "nombre": "Buried Enchanted Lair: Blight Eye (Guarida del Endersent)",
+   "familia": "endersent_lair",
+   "donde": "Overworld, pantano o manglar. Enterrada 32 bloques bajo la superficie (22x17x22). Encima suele haber un tótem raro de toba y obsidiana.",
+   "que_tiene": "El Blight Eye dormido, su Cofre de Diamante y charcos de Void (bloque morado que te hace recibir más daño).",
+   "rareza": "1 cada ~640 bloques; en cada región sale solo una guarida y el bioma decide cuál de las 6.",
+   "botin_destacado": [
+    "Venom Glaive, Grave Bane, Maulers, Soul Fists o Fighter's Bindings",
+    "Nocturnal Bow o Bow of Lost Souls",
+    "Artefacto raro: Soulfire Lantern, Ghost Cloak o Corrupted Beacon",
+    "El ojo suelta 1 Ojo de Ender Encantado (se necesitan 6 para el Vengeful Heart of Ender)"
+   ]
+  },
+  {
+   "id": "dungeons:ravenous_eye_lair",
+   "nombre": "Buried Enchanted Lair: Ravenous Eye (Guarida del Endersent)",
+   "familia": "endersent_lair",
+   "donde": "Overworld, colinas (extreme hills) o bosque oscuro. Enterrada 32 bloques bajo la superficie (22x17x22). Encima suele haber un tótem raro de toba y obsidiana.",
+   "que_tiene": "El Ravenous Eye dormido, su Cofre de Diamante y charcos de Void (bloque morado que te hace recibir más daño).",
+   "rareza": "1 cada ~640 bloques; en cada región sale solo una guarida y el bioma decide cuál de las 6.",
+   "botin_destacado": [
+    "Venom Glaive, Grave Bane, Maulers, Soul Fists o Fighter's Bindings",
+    "Nocturnal Bow o Bow of Lost Souls",
+    "Artefacto raro: Soulfire Lantern, Ghost Cloak o Corrupted Beacon",
+    "El ojo suelta 1 Ojo de Ender Encantado (se necesitan 6 para el Vengeful Heart of Ender)"
+   ]
+  },
+  {
+   "id": "dungeons:reaping_eye_lair",
+   "nombre": "Buried Enchanted Lair: Reaping Eye (Guarida del Endersent)",
+   "familia": "endersent_lair",
+   "donde": "Overworld, desierto. Enterrada 32 bloques bajo la superficie (22x17x22). Encima suele haber un tótem raro de toba y obsidiana.",
+   "que_tiene": "El Reaping Eye dormido, su Cofre de Diamante y charcos de Void (bloque morado que te hace recibir más daño).",
+   "rareza": "1 cada ~640 bloques; en cada región sale solo una guarida y el bioma decide cuál de las 6.",
+   "botin_destacado": [
+    "Venom Glaive, Grave Bane, Maulers, Soul Fists o Fighter's Bindings",
+    "Nocturnal Bow o Bow of Lost Souls",
+    "Artefacto raro: Soulfire Lantern, Ghost Cloak o Corrupted Beacon",
+    "El ojo suelta 1 Ojo de Ender Encantado (se necesitan 6 para el Vengeful Heart of Ender)"
+   ]
+  },
+  {
+   "id": "dungeons:savage_eye_lair",
+   "nombre": "Buried Enchanted Lair: Savage Eye (Guarida del Endersent)",
+   "familia": "endersent_lair",
+   "donde": "Overworld, llanura o pradera. Enterrada 32 bloques bajo la superficie (22x17x22). Encima suele haber un tótem raro de toba y obsidiana.",
+   "que_tiene": "El Savage Eye dormido, su Cofre de Diamante y charcos de Void (bloque morado que te hace recibir más daño).",
+   "rareza": "1 cada ~640 bloques; en cada región sale solo una guarida y el bioma decide cuál de las 6.",
+   "botin_destacado": [
+    "Venom Glaive, Grave Bane, Maulers, Soul Fists o Fighter's Bindings",
+    "Nocturnal Bow o Bow of Lost Souls",
+    "Artefacto raro: Soulfire Lantern, Ghost Cloak o Corrupted Beacon",
+    "El ojo suelta 1 Ojo de Ender Encantado (se necesitan 6 para el Vengeful Heart of Ender)"
+   ]
+  },
+  {
+   "id": "dungeons:spiked_eye_lair",
+   "nombre": "Buried Enchanted Lair: Spiked Eye (Guarida del Endersent)",
+   "familia": "endersent_lair",
+   "donde": "Overworld, bosque normal (no oscuro ni de montaña). Enterrada 32 bloques bajo la superficie (22x17x22). Encima suele haber un tótem raro de toba y obsidiana.",
+   "que_tiene": "El Spiked Eye dormido, su Cofre de Diamante y charcos de Void (bloque morado que te hace recibir más daño).",
+   "rareza": "1 cada ~640 bloques; en cada región sale solo una guarida y el bioma decide cuál de las 6.",
+   "botin_destacado": [
+    "Venom Glaive, Grave Bane, Maulers, Soul Fists o Fighter's Bindings",
+    "Nocturnal Bow o Bow of Lost Souls",
+    "Artefacto raro: Soulfire Lantern, Ghost Cloak o Corrupted Beacon",
+    "El ojo suelta 1 Ojo de Ender Encantado (se necesitan 6 para el Vengeful Heart of Ender)"
+   ]
+  },
+  {
+   "id": "dungeons:endersent_totem",
+   "nombre": "Endersent Totem (Tótem de la guarida)",
+   "familia": "endersent_lair",
+   "donde": "Overworld, superficie, en los mismos biomas que las guaridas. Pequeño (7x8x7) de toba, obsidiana y pizarra.",
+   "que_tiene": "Nada adentro: es la señal de que hay una guarida del Endersent 32 bloques abajo.",
+   "rareza": "Misma rejilla que las guaridas (~640 bloques).",
+   "botin_destacado": []
+  },
+  {
+   "id": "dungeons:broken_citadel",
+   "nombre": "Broken Citadel (Ciudadela Rota)",
+   "familia": "broken_citadel",
+   "donde": "The End, a y = 64. Ciudadela de purpur y ladrillo de End (55x45x50).",
+   "que_tiene": "Un Portal del Vacío con 6 huecos y el Cofre de Diamante. Al meter 6 Ojos de Ender Encantados aparece el Vengeful Heart of Ender (con cinemática).",
+   "rareza": "1 cada ~940 bloques del End.",
+   "botin_destacado": [
+    "Swift Striker, The Beginning and The End o The Starless Night",
+    "Call of the Void o Veiled Crossbow",
+    "Artefacto raro: Vexing Chant, Shadow Shifter o Tome of Duplication",
+    "Pink Print, 2-5 Ojos de Ender Encantados, set Sturdy Shulker o Unstable"
+   ]
+  },
+  {
+   "id": "dungeons:nether_arena",
+   "nombre": "Nether Arena (Arena del Nether)",
+   "familia": "nether_arena",
+   "donde": "Nether, a baja altura, de ladrillo rojo del Nether (21x16x21).",
+   "que_tiene": "El Hovering Inferno dormido y su Cofre de Diamante.",
+   "rareza": "1 cada ~480 bloques del Nether.",
+   "botin_destacado": [
+    "Mechanised Sawblade o Bone Cudgel",
+    "Weeping Vine Bow o Pride of the Piglins",
+    "Artefacto raro: Blast Fungus, Powershaker o Spinblade",
+    "Set Living Vines, Golden Piglin o Archer's"
+   ]
+  },
+  {
+   "id": "dungeons:ancient_portal",
+   "nombre": "Ancient Portal (Ruina del Portal Ancestral)",
+   "familia": "ancient_portal",
+   "donde": "Nether, entre y 25 y 75, metido en la roca. 24x18x28.",
+   "que_tiene": "Un portal en ruinas con hasta 6 Marcos de Portal Ancestral (vacíos, sin runas), una Piedra de Afilar de Netherita, un Comerciante Piglin y 2 cofres.",
+   "rareza": "1 cada ~576 bloques del Nether.",
+   "botin_destacado": [
+    "Runas A, I y R casi seguro; a veces C, O, P o S",
+    "Book of Ancients (50%)",
+    "Un poco de Oro Ancestral"
+   ]
+  },
+  {
+   "id": "dungeons:trial_arena",
+   "nombre": "Trial Arenas (Arenas de Prueba / Trial Totems)",
+   "familia": "trial_arena",
+   "donde": "Overworld. Variantes: dungeons:trial_arena (bosque), dungeons:desert_trial_arena (desierto), dungeons:jungle_trial_arena (jungla), dungeons:mountains_trial_arena (montaña), dungeons:snowy_trial_arena (nieve), dungeons:cave_trial_arena (bajo tierra, y -45 a 20). Son chiquitas (13x4x13).",
+   "que_tiene": "Tótems de prueba (spawner de prueba con mobs del bioma) y 3 bóvedas. Matas la oleada, el tótem suelta una Llave de Prueba y con ella abres una bóveda.",
+   "rareza": "1 cada ~560 bloques en superficie y otra rejilla igual bajo tierra.",
+   "botin_destacado": [
+    "Runa U, Sword, Katana, polvo de diamante, Totem of Regeneration, Boots of Swiftness, Tasty Bone",
+    "Esmeraldas, hierro, manzana dorada, botella ominosa"
+   ]
+  },
+  {
+   "id": "dungeons:end_trial_arena",
+   "nombre": "End Trial Arena (Arena de Prueba del End)",
+   "familia": "trial_arena_end",
+   "donde": "The End, entre y 55 y 75 (17x11x17).",
+   "que_tiene": "Tótems del vacío (endermites, watchlings, blastlings) y 3 bóvedas que se abren con la Void Trial Key.",
+   "rareza": "1 cada ~656 bloques del End.",
+   "botin_destacado": [
+    "Botín de bóveda del End (ver loot_tables/trial_arena/vault/end.json)"
+   ]
+  },
+  {
+   "id": "dungeons:spider_cave_ancient_hunt",
+   "nombre": "Ancient Hunt: Spider Cave",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_spider_cave). Se entra con un Portal Ancestral cuyas 6 runas incluyan: A S T.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Abominable Weaver, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Cursed Axe, Whirlwind",
+    "Green Menace, Pink Scoundrel",
+    "sets Black Wolf, Fox, Splendid"
+   ]
+  },
+  {
+   "id": "dungeons:ancient_crypt_ancient_hunt",
+   "nombre": "Ancient Hunt: Ancient Crypt",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_ancient_crypt). Se entra con un Portal Ancestral cuyas 6 runas incluyan: A I I.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Grim Guardian, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Diamond Longsword, Hawkbrand",
+    "sets Grim, Wither, Titan's Shroud"
+   ]
+  },
+  {
+   "id": "dungeons:slimy_sewer_ancient_hunt",
+   "nombre": "Ancient Hunt: Slimy Sewer",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_slimy_sewer). Se entra con un Portal Ancestral cuyas 6 runas incluyan: R C U.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Oozing Menace, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Battlestaff of Terror, Growing Staff",
+    "Purple Storm, Love Spell Bow",
+    "set Renegade"
+   ]
+  },
+  {
+   "id": "dungeons:mushroom_dimension_ancient_hunt",
+   "nombre": "Ancient Hunt: ??? (Mushroom Dimension)",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_mushroom_dimension). Se entra con un Portal Ancestral cuyas 6 runas incluyan: A I C P.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral ????? (Ancient Mooshroom), que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Maulers, Soul Fists, Fighter's Bindings",
+    "Master's/Dark Katana",
+    "set Ghost Kindler"
+   ]
+  },
+  {
+   "id": "dungeons:woodland_mansion_ancient_hunt",
+   "nombre": "Ancient Hunt: Woodland Mansion",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_woodland_mansion). Se entra con un Portal Ancestral cuyas 6 runas incluyan: O S S.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The First Enchanter, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Broadsword, Heartstealer, Great Axeblade",
+    "Frost Scythe, Jailor's Scythe",
+    "set Highland"
+   ]
+  },
+  {
+   "id": "dungeons:creepy_stronghold_ancient_hunt",
+   "nombre": "Ancient Hunt: Creepy Stronghold",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_creepy_stronghold). Se entra con un Portal Ancestral cuyas 6 runas incluyan: A A C I.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Scuttling Torment, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Obsidian Claymore, Starless Night",
+    "Call of the Void",
+    "set Unstable"
+   ]
+  },
+  {
+   "id": "dungeons:faraway_fortress_ancient_hunt",
+   "nombre": "Ancient Hunt: Faraway Fortress",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_faraway_fortress). Se entra con un Portal Ancestral cuyas 6 runas incluyan: T U U.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Undending, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Bone Cudgel",
+    "Weeping Vine Bow",
+    "set Golden Piglin"
+   ]
+  },
+  {
+   "id": "dungeons:obsidian_fortress_ancient_hunt",
+   "nombre": "Ancient Hunt: Obsidian Fortress",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_obsidian_fortress). Se entra con un Portal Ancestral cuyas 6 runas incluyan: S R P T.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Solemn Giant, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Corrupted Crossbow, Soul Hunter Crossbow",
+    "Bee Stinger, Freezing Foil",
+    "set Ender"
+   ]
+  },
+  {
+   "id": "dungeons:corrupted_jungle_ancient_hunt",
+   "nombre": "Ancient Hunt: Corrupted Jungle",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_corrupted_jungle). Se entra con un Portal Ancestral cuyas 6 runas incluyan: C C U.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Thundering Growth, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Vine Whip",
+    "sets Shadow Walker, Black Spot"
+   ]
+  },
+  {
+   "id": "dungeons:lower_forge_ancient_hunt",
+   "nombre": "Ancient Hunt: Lower Forge",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_lower_forge). Se entra con un Portal Ancestral cuyas 6 runas incluyan: T T I.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Unbreakable One, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Stormlander, Hammer of Gravity, Broadsword",
+    "Elite Power Bow, Sabrewing",
+    "set Full Metal"
+   ]
+  },
+  {
+   "id": "dungeons:woodland_prison_ancient_hunt",
+   "nombre": "Ancient Hunt: Woodland Prison",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_woodland_prison). Se entra con un Portal Ancestral cuyas 6 runas incluyan: O O.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Seeking Flame, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Firebrand, Highland Axe",
+    "Eternal Knife, Truthseeker",
+    "sets Ember, Verdant"
+   ]
+  },
+  {
+   "id": "dungeons:misty_peak_ancient_hunt",
+   "nombre": "Ancient Hunt: Misty Peak",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_misty_peak). Se entra con un Portal Ancestral cuyas 6 runas incluyan: A U A.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral Windbeard, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Chill Gale/Resolute Tempest Knife",
+    "Burst Gale Bow, Echo of the Valley",
+    "sets Gilded Glory, Opulent"
+   ]
+  },
+  {
+   "id": "dungeons:grand_bastion_ancient_hunt",
+   "nombre": "Ancient Hunt: Grand Bastion",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_grand_bastion). Se entra con un Portal Ancestral cuyas 6 runas incluyan: R A I.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Unstoppable Tusk, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Mechanised Sawblade",
+    "Pride of the Piglins",
+    "set Living Vines"
+   ]
+  },
+  {
+   "id": "dungeons:desert_tomb_ancient_hunt",
+   "nombre": "Ancient Hunt: Desert Tomb",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_desert_tomb). Se entra con un Portal Ancestral cuyas 6 runas incluyan: C O I.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Cursed Presence, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Nameless Blade, Dancer's Sword",
+    "Voidcaller, Feral Soul Crossbow",
+    "set Frost Bite"
+   ]
+  },
+  {
+   "id": "dungeons:forgotten_citadel_ancient_hunt",
+   "nombre": "Ancient Hunt: Forgotten Citadel",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_forgotten_citadel). Se entra con un Portal Ancestral cuyas 6 runas incluyan: T C A.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Watcher of The End, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "The Beginning and The End",
+    "Veiled Crossbow",
+    "set Troubadour"
+   ]
+  },
+  {
+   "id": "dungeons:ominous_castle_ancient_hunt",
+   "nombre": "Ancient Hunt: Ominous Castle",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_ominous_castle). Se entra con un Portal Ancestral cuyas 6 runas incluyan: O R R.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Barrage, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Nocturnal Bow, Bow of Lost Souls, Twin Bow",
+    "sets Hunter's, Archer's"
+   ]
+  },
+  {
+   "id": "dungeons:deepsea_monument_ancient_hunt",
+   "nombre": "Ancient Hunt: Deepsea Monument",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_deepsea_monument). Se entra con un Portal Ancestral cuyas 6 runas incluyan: C I T.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Abyssal Eye, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Coral Blade, Sponge Striker",
+    "Nautical Crossbow",
+    "set Glow Squid"
+   ]
+  },
+  {
+   "id": "dungeons:pumpkin_forest_ancient_hunt",
+   "nombre": "Ancient Hunt: Pumpkin Forest",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_pumpkin_forest). Se entra con un Portal Ancestral cuyas 6 runas incluyan: C T C O.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Tiny Scourge, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Moon Daggers, Fangs of Frost, Sheer Daggers",
+    "set Souldancer"
+   ]
+  },
+  {
+   "id": "dungeons:silent_woods_ancient_hunt",
+   "nombre": "Ancient Hunt: Silent Woods",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_silent_woods). Se entra con un Portal Ancestral cuyas 6 runas incluyan: O P U U.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Tower, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Ancient Bow, Master's Bow, Hunter's Promise",
+    "The Monkey Motivator",
+    "set Beehive"
+   ]
+  },
+  {
+   "id": "dungeons:soggy_cave_ancient_hunt",
+   "nombre": "Ancient Hunt: Soggy Cave",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_soggy_cave). Se entra con un Portal Ancestral cuyas 6 runas incluyan: R C I.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Pestilent Conjurer, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Venom Glaive, Grave Bane, Fortune/Whispering Spear",
+    "Harp, Doom, Slayer Crossbow"
+   ]
+  },
+  {
+   "id": "dungeons:sanctum_summit_ancient_hunt",
+   "nombre": "Ancient Hunt: Sanctum Summit",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_sanctum_summit). Se entra con un Portal Ancestral cuyas 6 runas incluyan: R I I T.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Vigilant Scoundrel, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Flail, Sun's Grace",
+    "Azure Seeker, The Slicer",
+    "set Stalwart"
+   ]
+  },
+  {
+   "id": "dungeons:cursed_halls_ancient_hunt",
+   "nombre": "Ancient Hunt: Cursed Halls",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_cursed_halls). Se entra con un Portal Ancestral cuyas 6 runas incluyan: S U O A.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Ancient Terror, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Firebolt Thrower, Imploding Crossbow",
+    "set Hero's, armadura misteriosa con gild"
+   ]
+  },
+  {
+   "id": "dungeons:coral_cave_ancient_hunt",
+   "nombre": "Ancient Hunt: Coral Cave",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_coral_cave). Se entra con un Portal Ancestral cuyas 6 runas incluyan: S S T.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Vengeful Mariner, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Encrusted Anchor",
+    "Bubble Burster",
+    "set Nimble Turtle"
+   ]
+  },
+  {
+   "id": "dungeons:frosted_fjord_ancient_hunt",
+   "nombre": "Ancient Hunt: Frosted Fjord",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_frosted_fjord). Se entra con un Portal Ancestral cuyas 6 runas incluyan: U S R.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Frostwarden, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Winter's Touch, Snow Bow",
+    "sets Snow, Frost"
+   ]
+  },
+  {
+   "id": "dungeons:soul_ruins_ancient_hunt",
+   "nombre": "Ancient Hunt: Soul Ruins",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_soul_ruins). Se entra con un Portal Ancestral cuyas 6 runas incluyan: R A R.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Haunted Caller, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "The Last Laugh, Nightmare's Bite",
+    "Red Snake, Guardian Bow, Auto/Butterfly Crossbow",
+    "set Cave Crawler"
+   ]
+  },
+  {
+   "id": "dungeons:outer_end_ancient_hunt",
+   "nombre": "Ancient Hunt: Outer End",
+   "familia": "ancient_hunt",
+   "donde": "Dimensión aparte (dungeons:ancientdim_outer_end). Se entra con un Portal Ancestral cuyas 6 runas incluyan: C R C S.",
+   "que_tiene": "Mobs encantados del tema, cofres/vasijas, salas bonus con puertas de runa, y el jefe ancestral The Swarm, que se invoca tocando su bloque.",
+   "rareza": "No está en el mundo normal: se genera al entrar (una instancia por zona del portal).",
+   "botin_destacado": [
+    "6-12 Oro Ancestral por el jefe",
+    "Swift Striker",
+    "Veiled Crossbow",
+    "set Sturdy Shulker"
+   ]
+  }
+ ],
+ "mobs": [
+  {
+   "id": "dungeons:nameless_one",
+   "nombre": "Nameless One (El Sin Nombre)",
+   "es_boss": true,
+   "donde": "Nameless Ruins (desierto)",
+   "que_hace": "Lanza proyectiles mágicos y se teletransporta. Si no hay Vanguards cerca los invoca (esqueletos con escudo); cuando sí hay, hace ilusiones/clones de sí mismo.",
+   "vida": 600,
+   "suelta": "Nameless Key, 3-5 esmeraldas, 3-5 hierro, huesos",
+   "como_despierta": "Está dormido: tócalo (clic derecho; en control gatillo izquierdo; en cel sale un botón en pantalla). No despierta en Pacífico."
+  },
+  {
+   "id": "dungeons:corrupted_cauldron",
+   "nombre": "Corrupted Cauldron (Caldero Corrupto)",
+   "es_boss": true,
+   "donde": "Corrupt Coven (pantano)",
+   "que_hace": "Echa fuego que deja el piso en llamas, invoca ayudantes del pantano (Bogged y slimes rosas) y se cura absorbiendo a los mobs que mueren cerca.",
+   "vida": 700,
+   "suelta": "Corrupted Key, 12-19 hierro, 10-20 bolas de slime",
+   "como_despierta": "Está dormido: tócalo (clic derecho; en control gatillo izquierdo; en cel sale un botón en pantalla). No despierta en Pacífico."
+  },
+  {
+   "id": "dungeons:jungle_abomination",
+   "nombre": "Jungle Abomination (Abominación de la Jungla)",
+   "es_boss": true,
+   "donde": "Overgrown Temple (jungla)",
+   "que_hace": "Dardos venenosos, enredaderas que salen del piso, invoca ayudantes y con poca vida entra en furia (más fuerza y velocidad).",
+   "vida": 900,
+   "suelta": "Jungle Key, 20-30 palos, 47-64 troncos de jungla, 50% un bloque de oro",
+   "como_despierta": "Está dormido: tócalo (clic derecho; en control gatillo izquierdo; en cel sale un botón en pantalla). No despierta en Pacífico."
+  },
+  {
+   "id": "dungeons:tempest_golem",
+   "nombre": "Tempest Golem (Gólem de la Tempestad)",
+   "es_boss": true,
+   "donde": "Gale Sanctum (montañas)",
+   "que_hace": "Golpe de área que te avienta y rayos alrededor. Sus dos brazos dependen de los dos Tótems de Viento: cada tótem que rompan le apaga un brazo. Al despertar pone tormenta en TODO el mundo por 20 minutos.",
+   "vida": 600,
+   "suelta": "Tempest Key, 20-30 oro, amatista, 50% 2 bloques de oro",
+   "como_despierta": "Está dormido: tócalo (clic derecho; en control gatillo izquierdo; en cel sale un botón en pantalla). No despierta en Pacífico."
+  },
+  {
+   "id": "dungeons:wind_totem_left",
+   "nombre": "Wind Totem (Tótem de Viento)",
+   "es_boss": false,
+   "donde": "Gale Sanctum (2: izquierdo y derecho; el otro id es dungeons:wind_totem_right)",
+   "que_hace": "Cuando le pegas a veces suelta una ráfaga de viento que te avienta y puede invocar un saqueador. Romper los dos debilita al Tempest Golem (le apaga los brazos).",
+   "vida": 100,
+   "suelta": "Nada",
+   "como_despierta": "Ya está activo."
+  },
+  {
+   "id": "dungeons:squall_golem",
+   "nombre": "Squall Golem (Gólem de Ráfaga)",
+   "es_boss": false,
+   "donde": "Gale Sanctum (6 dormidos, id dormido dungeons:squall_golem_resting)",
+   "que_hace": "Gólem de viento que pega y avienta.",
+   "vida": 100,
+   "suelta": "Botín menor (loot_tables/entities/squall_golem.json)",
+   "como_despierta": "Solo despierta si lo tocas con una Carga de Viento en la mano."
+  },
+  {
+   "id": "dungeons:wretched_wraith",
+   "nombre": "Wretched Wraith (Espectro Miserable)",
+   "es_boss": true,
+   "donde": "Lone Fortress (nieve)",
+   "que_hace": "Se teletransporta, su golpe da lentitud, hace una 'lluvia de balas' de fuego en círculo, deja fuego en el piso e invoca ayudantes.",
+   "vida": 500,
+   "suelta": "Wretched Key, amatista, a veces lapislázuli",
+   "como_despierta": "Está dormido: tócalo (clic derecho; en control gatillo izquierdo; en cel sale un botón en pantalla). No despierta en Pacífico."
+  },
+  {
+   "id": "dungeons:mooshroom_monstrosity",
+   "nombre": "Mooshroom Monstrosity (Monstruosidad Champiñón)",
+   "es_boss": true,
+   "donde": "Mycelia Ruin (islas de champiñones)",
+   "que_hace": "Abre grietas en el piso, lanza cohetes de hongo e invoca mooshrooms furiosas. Débil a los Núcleos de Forja.",
+   "vida": 1000,
+   "suelta": "Questionable Key, redstone, 18-20 hierro, bloques de champiñón, 50% bloque de hierro",
+   "como_despierta": "Está dormido: tócalo (clic derecho; en control gatillo izquierdo; en cel sale un botón en pantalla). No despierta en Pacífico."
+  },
+  {
+   "id": "dungeons:redstone_monstrosity",
+   "nombre": "Redstone Monstrosity (Monstruosidad de Redstone)",
+   "es_boss": true,
+   "donde": "Fiery Forge (subterránea, y -59)",
+   "que_hace": "Abre grietas de lava/redstone, lanza proyectiles y suelta Cubos de Redstone. Débil a los Núcleos de Forja de su sala: actívalos cuando esté cerca y explotan haciéndole daño extra.",
+   "vida": 700,
+   "suelta": "Redstone Key, 20-30 redstone, 18-28 hierro, 50% 2 bloques de hierro",
+   "como_despierta": "Está dormido: tócalo (clic derecho; en control gatillo izquierdo; en cel sale un botón en pantalla). No despierta en Pacífico. Si lo tocas con Mal Presagio (Bad Omen) en octubre, sale la Haunted Monstrosity."
+  },
+  {
+   "id": "dungeons:spooky_monstrosity",
+   "nombre": "Haunted Monstrosity (Monstruosidad Embrujada)",
+   "es_boss": true,
+   "donde": "Fiery Forge, SOLO en octubre (según el reloj del server)",
+   "que_hace": "Como la de Redstone pero con fuego y llamas rodantes. Le pone Mal Presagio a todos a 32 bloques.",
+   "vida": 900,
+   "suelta": "Skeleton Key (abre el cofre de la Forja con botín de Halloween: armas y cascos de temporada), calabaza, lapislázuli",
+   "como_despierta": "Toca a la Redstone Monstrosity dormida teniendo el efecto Mal Presagio, en octubre."
+  },
+  {
+   "id": "dungeons:redstone_golem",
+   "nombre": "Redstone Golem (Gólem de Redstone)",
+   "es_boss": true,
+   "donde": "Minijefe. Dormido en una sala de la Fiery Forge; también aparece suelto, muy rara vez, de noche/en cuevas del overworld.",
+   "que_hace": "Pone minas de redstone en el piso que explotan.",
+   "vida": 250,
+   "suelta": "2/3 polvo de diamante, redstone, hierro, 1/3 bloque de hierro, 20% su cabeza (trofeo)",
+   "como_despierta": "En la Forja está dormido: tócalo. Los que salen solos ya vienen despiertos."
+  },
+  {
+   "id": "dungeons:ancient_guardian",
+   "nombre": "Ancient Guardian (Guardián Ancestral)",
+   "es_boss": true,
+   "donde": "Abyssal Monument (océano profundo)",
+   "que_hace": "Nube venenosa (veneno fuerte), explosiones e invoca guardianes. Al despertar convierte parte del piso en agua.",
+   "vida": 550,
+   "suelta": "Ancient Key, 20-30 fragmentos de prismarina, 18-28 obsidiana, diamantes y obsidiana llorona",
+   "como_despierta": "Está dormido: tócalo ('Reach for the Treasure'). No en Pacífico."
+  },
+  {
+   "id": "dungeons:obsidian_monstrosity",
+   "nombre": "Obsidian Monstrosity (Monstruosidad de Obsidiana)",
+   "es_boss": true,
+   "donde": "Obsidian Pinnacle (bosque oscuro / jardín pálido). Otra dormida dentro de la Ancient Hunt Obsidian Fortress.",
+   "que_hace": "Bombas y minas, proyectiles, golpes fuertes, invoca vindicadores y más ayudantes. Débil a los Núcleos de Forja. Es el jefe con más vida de las mazmorras.",
+   "vida": 1400,
+   "suelta": "Obsidian Key, 20-30 obsidiana llorona, 18-28 obsidiana, hierro y oro",
+   "como_despierta": "Está dormido: tócalo (clic derecho; en control gatillo izquierdo; en cel sale un botón en pantalla). No despierta en Pacífico."
+  },
+  {
+   "id": "dungeons:arch_illager",
+   "nombre": "The Arch-Illager (El Archi-Illager)",
+   "es_boss": true,
+   "donde": "Arch Castle (bosque oscuro / jardín pálido)",
+   "que_hace": "Dispara proyectiles, se teletransporta (abre huecos en los bloques donde aparece), invoca illagers y les pone encantamientos. Al bajarle a 40 de vida NO muere: desaparece con una cinemática y sale el Heart of Ender.",
+   "vida": 500,
+   "suelta": "Nada directo: la llave la suelta el Heart of Ender",
+   "como_despierta": "Está dormido: tócalo (clic derecho; en control gatillo izquierdo; en cel sale un botón en pantalla). No despierta en Pacífico."
+  },
+  {
+   "id": "dungeons:heart_of_ender",
+   "nombre": "Heart of Ender (Corazón de Ender)",
+   "es_boss": true,
+   "donde": "Fase 2 del Arch-Illager, en el Arch Castle",
+   "que_hace": "Vuela, suelta bombas, lanza láseres hacia el centro y un rayo giratorio.",
+   "vida": 1000,
+   "suelta": "Heart Key",
+   "como_despierta": "Aparece solo cuando derrotas al Arch-Illager."
+  },
+  {
+   "id": "dungeons:savage_eye",
+   "nombre": "Savage Eye (Ojo del Endersent)",
+   "es_boss": true,
+   "donde": "Buried Enchanted Lair (savage_eye_lair), 32 bloques bajo la superficie",
+   "que_hace": "Ojo encantado que se teletransporta e invoca Watchlings y otros ayudantes. Encantamientos fijos: frenesí + golpe crítico.",
+   "vida": 600,
+   "suelta": "Echo Key, 1 Ojo de Ender Encantado, 1-2 perlas de ender",
+   "como_despierta": "Está dormido: tócalo ('Challenge the Enchanted Eye'). No en Pacífico."
+  },
+  {
+   "id": "dungeons:spiked_eye",
+   "nombre": "Spiked Eye (Ojo del Endersent)",
+   "es_boss": true,
+   "donde": "Buried Enchanted Lair (spiked_eye_lair), 32 bloques bajo la superficie",
+   "que_hace": "Ojo encantado que se teletransporta e invoca Watchlings y otros ayudantes. Encantamientos fijos: filo + espinas.",
+   "vida": 600,
+   "suelta": "Echo Key, 1 Ojo de Ender Encantado, 1-2 perlas de ender",
+   "como_despierta": "Está dormido: tócalo ('Challenge the Enchanted Eye'). No en Pacífico."
+  },
+  {
+   "id": "dungeons:ravenous_eye",
+   "nombre": "Ravenous Eye (Ojo del Endersent)",
+   "es_boss": true,
+   "donde": "Buried Enchanted Lair (ravenous_eye_lair), 32 bloques bajo la superficie",
+   "que_hace": "Ojo encantado que se teletransporta e invoca Watchlings y otros ayudantes. Encantamientos fijos: comprometido + arrasador.",
+   "vida": 600,
+   "suelta": "Echo Key, 1 Ojo de Ender Encantado, 1-2 perlas de ender",
+   "como_despierta": "Está dormido: tócalo ('Challenge the Enchanted Eye'). No en Pacífico."
+  },
+  {
+   "id": "dungeons:blight_eye",
+   "nombre": "Blight Eye (Ojo del Endersent)",
+   "es_boss": true,
+   "donde": "Buried Enchanted Lair (blight_eye_lair), 32 bloques bajo la superficie",
+   "que_hace": "Ojo encantado que se teletransporta e invoca Watchlings y otros ayudantes. Encantamientos fijos: nube venenosa + debilidad.",
+   "vida": 600,
+   "suelta": "Echo Key, 1 Ojo de Ender Encantado, 1-2 perlas de ender",
+   "como_despierta": "Está dormido: tócalo ('Challenge the Enchanted Eye'). No en Pacífico."
+  },
+  {
+   "id": "dungeons:reaping_eye",
+   "nombre": "Reaping Eye (Ojo del Endersent)",
+   "es_boss": true,
+   "donde": "Buried Enchanted Lair (reaping_eye_lair), 32 bloques bajo la superficie",
+   "que_hace": "Ojo encantado que se teletransporta e invoca Watchlings y otros ayudantes. Encantamientos fijos: onda expansiva + electrificado.",
+   "vida": 600,
+   "suelta": "Echo Key, 1 Ojo de Ender Encantado, 1-2 perlas de ender",
+   "como_despierta": "Está dormido: tócalo ('Challenge the Enchanted Eye'). No en Pacífico."
+  },
+  {
+   "id": "dungeons:binding_eye",
+   "nombre": "Binding Eye (Ojo del Endersent)",
+   "es_boss": true,
+   "donde": "Buried Enchanted Lair (binding_eye_lair), 32 bloques bajo la superficie",
+   "que_hace": "Ojo encantado que se teletransporta e invoca Watchlings y otros ayudantes. Encantamientos fijos: cadenas + eco + rastro de fuego (el más difícil).",
+   "vida": 600,
+   "suelta": "Echo Key, 1 Ojo de Ender Encantado, 1-2 perlas de ender",
+   "como_despierta": "Está dormido: tócalo ('Challenge the Enchanted Eye'). No en Pacífico."
+  },
+  {
+   "id": "dungeons:vengeful_heart_of_ender",
+   "nombre": "Vengeful Heart of Ender (Corazón de Ender Vengativo)",
+   "es_boss": true,
+   "donde": "Broken Citadel (The End)",
+   "que_hace": "El jefe final. Big Bang (explosión enorme), Agujero Negro que te jala hacia él y bombas dispersas.",
+   "vida": 1500,
+   "suelta": "Void Key",
+   "como_despierta": "Mete 6 Ojos de Ender Encantados en el Portal del Vacío de la ciudadela: aparece con una cinemática."
+  },
+  {
+   "id": "dungeons:boss_wildfire",
+   "nombre": "Hovering Inferno (Infierno Flotante)",
+   "es_boss": true,
+   "donde": "Nether Arena (Nether)",
+   "que_hace": "Tiene escudo; cuando se lo quitas suelta una onda explosiva (hasta 20 de daño) e invoca blazes.",
+   "vida": 500,
+   "suelta": "Blaze Key, varas de blaze, oro",
+   "como_despierta": "Está dormido: tócalo (clic derecho; en control gatillo izquierdo; en cel sale un botón en pantalla). No despierta en Pacífico."
+  },
+  {
+   "id": "dungeons:illusioner",
+   "nombre": "Illusioner (Ilusionista)",
+   "es_boss": true,
+   "donde": "Minijefe. Aparece raro en biomas nevados (no océano).",
+   "que_hace": "Hace clones de sí mismo y te ciega.",
+   "vida": 100,
+   "suelta": "2-6 esmeraldas, flechas de fuegos artificiales, a veces polvo de diamante o libros",
+   "como_despierta": "Ya viene despierto."
+  },
+  {
+   "id": "dungeons:wildfire",
+   "nombre": "Wildfire",
+   "es_boss": true,
+   "donde": "Minijefe del Nether: algunos blazes (aprox. 1 de cada 25) se convierten en Wildfire.",
+   "que_hace": "Blaze grande con escudos que lanza bolas de fuego.",
+   "vida": 90,
+   "suelta": "Varas y polvo de blaze, oro, 1/3 su cabeza (trofeo)",
+   "como_despierta": "Ya viene despierto."
+  },
+  {
+   "id": "dungeons:drowned_necromancer",
+   "nombre": "Drowned Necromancer (Nigromante Ahogado)",
+   "es_boss": true,
+   "donde": "Minijefe. Océano profundo.",
+   "que_hace": "Dispara magia y levanta ahogados.",
+   "vida": 100,
+   "suelta": "4-12 oro, carne podrida, a veces Corazón del Mar o libros",
+   "como_despierta": "Ya viene despierto."
+  },
+  {
+   "id": "dungeons:endersent",
+   "nombre": "Endersent",
+   "es_boss": false,
+   "donde": "The End, aparece solo (no es el jefe de las guaridas; esos son los 6 ojos).",
+   "que_hace": "Enderman gigante que se teletransporta e invoca ayudantes.",
+   "vida": 250,
+   "suelta": "Ojo de ender, 1-2 perlas",
+   "como_despierta": "Ya viene despierto."
+  },
+  {
+   "id": "dungeons:wraith",
+   "nombre": "Wraith (Espectro)",
+   "es_boss": false,
+   "donde": "Overworld de noche y en cuevas (no en nieve).",
+   "que_hace": "Fantasma que deja fuego/hielo en el piso y se teletransporta.",
+   "vida": 16,
+   "suelta": "Botín menor",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:necromancer",
+   "nombre": "Necromancer (Nigromante)",
+   "es_boss": false,
+   "donde": "Overworld de noche y en cuevas (no en nieve).",
+   "que_hace": "Dispara energía e invoca no-muertos.",
+   "vida": 50,
+   "suelta": "Botín menor",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:frozen_zombie",
+   "nombre": "Frozen Zombie (Zombie Congelado)",
+   "es_boss": false,
+   "donde": "Biomas nevados.",
+   "que_hace": "Zombie que avienta bolas de nieve.",
+   "vida": 20,
+   "suelta": "Botín de zombie",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:icy_creeper",
+   "nombre": "Icy Creeper (Creeper Helado)",
+   "es_boss": false,
+   "donde": "Biomas nevados (ahí reemplaza al creeper normal).",
+   "que_hace": "Explota igual que un creeper (rompe bloques) y además te pone lentitud.",
+   "vida": 20,
+   "suelta": "Pólvora",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:iceologer",
+   "nombre": "Iceologer",
+   "es_boss": false,
+   "donde": "Biomas nevados.",
+   "que_hace": "Illager que te deja caer bloques de hielo encima.",
+   "vida": 24,
+   "suelta": "Botín menor",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:vanguard",
+   "nombre": "Vanguard",
+   "es_boss": false,
+   "donde": "Desierto de noche.",
+   "que_hace": "Esqueleto con escudo.",
+   "vida": 24,
+   "suelta": "Botín menor",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:leapleaf",
+   "nombre": "Leapleaf",
+   "es_boss": false,
+   "donde": "Jungla.",
+   "que_hace": "Monstruo de hojas que salta encima de ti.",
+   "vida": 60,
+   "suelta": "Botín menor",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:whisperer",
+   "nombre": "Whisperer",
+   "es_boss": false,
+   "donde": "Jungla.",
+   "que_hace": "Planta que saca enredaderas del piso para atraparte.",
+   "vida": 24,
+   "suelta": "Botín menor",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:wavewhisperer",
+   "nombre": "Wavewhisperer",
+   "es_boss": false,
+   "donde": "Océano profundo.",
+   "que_hace": "Como el Whisperer pero con algas, bajo el agua.",
+   "vida": 24,
+   "suelta": "Botín menor",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:sunken_skeleton",
+   "nombre": "Sunken Skeleton (Esqueleto Hundido)",
+   "es_boss": false,
+   "donde": "Océanos.",
+   "que_hace": "Esqueleto submarino.",
+   "vida": 20,
+   "suelta": "Botín de esqueleto",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:tropical_slime",
+   "nombre": "Tropical Slime",
+   "es_boss": false,
+   "donde": "Océanos y playas cálidas.",
+   "que_hace": "Slime que se divide.",
+   "vida": 22,
+   "suelta": "Bolas de slime",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:jungle_zombie",
+   "nombre": "Mossy Zombie (Zombie Musgoso)",
+   "es_boss": false,
+   "donde": "Jungla.",
+   "que_hace": "Zombie de la jungla.",
+   "vida": 20,
+   "suelta": "Botín de zombie",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:watchling",
+   "nombre": "Watchling",
+   "es_boss": false,
+   "donde": "The End.",
+   "que_hace": "Ojo que te dispara.",
+   "vida": 30,
+   "suelta": "Botín menor",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:blastling",
+   "nombre": "Blastling",
+   "es_boss": false,
+   "donde": "The End.",
+   "que_hace": "Dispara proyectiles explosivos.",
+   "vida": 36,
+   "suelta": "Botín menor",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:snareling",
+   "nombre": "Snareling",
+   "es_boss": false,
+   "donde": "The End.",
+   "que_hace": "Te atrapa con trampas.",
+   "vida": 16,
+   "suelta": "Botín menor",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:piglin_fungus_thrower",
+   "nombre": "Piglin Fungus Thrower",
+   "es_boss": false,
+   "donde": "Nether.",
+   "que_hace": "Piglin que avienta hongos explosivos.",
+   "vida": 16,
+   "suelta": "Botín de piglin",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:piglin_merchant",
+   "nombre": "Piglin Merchant (Comerciante Piglin)",
+   "es_boss": false,
+   "donde": "Ruina del Portal Ancestral (Nether).",
+   "que_hace": "No pelea: vende 'Gilds' (encantamientos extra para armas y armaduras) a cambio de Oro Ancestral.",
+   "vida": 40,
+   "suelta": "-",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:royal_guard",
+   "nombre": "Royal Guard (Guardia Real)",
+   "es_boss": false,
+   "donde": "Gale Sanctum y Lone Fortress.",
+   "que_hace": "Illager con armadura pesada y maza.",
+   "vida": 40,
+   "suelta": "Botín menor",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:key_golem",
+   "nombre": "Key Golem (Gólem Llave)",
+   "es_boss": false,
+   "donde": "Ancient Hunts.",
+   "que_hace": "Carga la llave de una cerradura dorada: síguelo/llévalo a la puerta.",
+   "vida": 10,
+   "suelta": "-",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:piggy_bank",
+   "nombre": "Piggy Bank (Cochinito)",
+   "es_boss": false,
+   "donde": "Ancient Hunts.",
+   "que_hace": "Huye; si lo matas suelta botín.",
+   "vida": 20,
+   "suelta": "Mapas exploradores, artefactos, Oro Ancestral, runas",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:enchanted_creeper",
+   "nombre": "Mobs Encantados (dungeons:enchanted_*)",
+   "es_boss": false,
+   "donde": "Donde sea: ~1 de cada 10 a 14 creepers, esqueletos, arañas, brujas, endermans, blazes, etc. sale encantado (zombies y husks también, y algunos ahogados).",
+   "que_hace": "Doble de vida, 10% más grandes, brillan, y traen poderes al azar: quemar, congelar, frenesí, protección, rapidez, espinas, debilidad, rayos, gravedad, curar aliados, etc. Ej.: el creeper encantado tiene 40 de vida.",
+   "vida": 40,
+   "suelta": "Lo mismo que el mob normal + más experiencia (25)",
+   "como_despierta": "-"
+  },
+  {
+   "id": "dungeons:abominable_weaver",
+   "nombre": "The Abominable Weaver (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Spider Cave",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 320,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Cursed Axe, Whirlwind; Green Menace, Pink Scoundrel; sets Black Wolf, Fox, Splendid",
+   "como_despierta": "Toca su bloque de invocación (dungeons:abominable_weaver_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:grim_guardian",
+   "nombre": "The Grim Guardian (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Ancient Crypt",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 400,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Diamond Longsword, Hawkbrand; sets Grim, Wither, Titan's Shroud",
+   "como_despierta": "Toca su bloque de invocación (dungeons:grim_guardian_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:oozing_menace",
+   "nombre": "The Oozing Menace (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Slimy Sewer",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 320,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Battlestaff of Terror, Growing Staff; Purple Storm, Love Spell Bow; set Renegade",
+   "como_despierta": "Toca su bloque de invocación (dungeons:oozing_menace_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:ancient_mooshroom",
+   "nombre": "????? (Ancient Mooshroom) (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt ??? (Mushroom Dimension)",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 400,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Maulers, Soul Fists, Fighter's Bindings; Master's/Dark Katana; set Ghost Kindler",
+   "como_despierta": "Toca su bloque de invocación (dungeons:ancient_mooshroom_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:first_enchanter",
+   "nombre": "The First Enchanter (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Woodland Mansion",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 600,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Broadsword, Heartstealer, Great Axeblade; Frost Scythe, Jailor's Scythe; set Highland",
+   "como_despierta": "Toca su bloque de invocación (dungeons:first_enchanter_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:scuttling_torment",
+   "nombre": "The Scuttling Torment (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Creepy Stronghold",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 160,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Obsidian Claymore, Starless Night; Call of the Void; set Unstable",
+   "como_despierta": "Toca su bloque de invocación (dungeons:scuttling_torment_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:the_unending",
+   "nombre": "The Undending (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Faraway Fortress",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 1200,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Bone Cudgel; Weeping Vine Bow; set Golden Piglin",
+   "como_despierta": "Toca su bloque de invocación (dungeons:the_unending_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:solemn_giant",
+   "nombre": "The Solemn Giant (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Obsidian Fortress",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 480,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Corrupted Crossbow, Soul Hunter Crossbow; Bee Stinger, Freezing Foil; set Ender",
+   "como_despierta": "Toca su bloque de invocación (dungeons:solemn_giant_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:thundering_growth",
+   "nombre": "The Thundering Growth (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Corrupted Jungle",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 120,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Vine Whip; sets Shadow Walker, Black Spot",
+   "como_despierta": "Toca su bloque de invocación (dungeons:thundering_growth_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:unbreakable_one",
+   "nombre": "The Unbreakable One (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Lower Forge",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 1250,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Stormlander, Hammer of Gravity, Broadsword; Elite Power Bow, Sabrewing; set Full Metal",
+   "como_despierta": "Toca su bloque de invocación (dungeons:unbreakable_one_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:seeking_flame",
+   "nombre": "The Seeking Flame (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Woodland Prison",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 280,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Firebrand, Highland Axe; Eternal Knife, Truthseeker; sets Ember, Verdant",
+   "como_despierta": "Toca su bloque de invocación (dungeons:seeking_flame_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:windbeard",
+   "nombre": "Windbeard (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Misty Peak",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 200,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Chill Gale/Resolute Tempest Knife; Burst Gale Bow, Echo of the Valley; sets Gilded Glory, Opulent",
+   "como_despierta": "Toca su bloque de invocación (dungeons:windbeard_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:unstoppable_tusk",
+   "nombre": "The Unstoppable Tusk (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Grand Bastion",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 800,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Mechanised Sawblade; Pride of the Piglins; set Living Vines",
+   "como_despierta": "Toca su bloque de invocación (dungeons:unstoppable_tusk_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:cursed_presence",
+   "nombre": "The Cursed Presence (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Desert Tomb",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 480,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Nameless Blade, Dancer's Sword; Voidcaller, Feral Soul Crossbow; set Frost Bite",
+   "como_despierta": "Toca su bloque de invocación (dungeons:cursed_presence_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:watcher_of_the_end",
+   "nombre": "The Watcher of The End (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Forgotten Citadel",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 600,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): The Beginning and The End; Veiled Crossbow; set Troubadour",
+   "como_despierta": "Toca su bloque de invocación (dungeons:watcher_of_the_end_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:barrage",
+   "nombre": "The Barrage (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Ominous Castle",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 400,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Nocturnal Bow, Bow of Lost Souls, Twin Bow; sets Hunter's, Archer's",
+   "como_despierta": "Toca su bloque de invocación (dungeons:barrage_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:abyssal_eye",
+   "nombre": "The Abyssal Eye (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Deepsea Monument",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 600,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Coral Blade, Sponge Striker; Nautical Crossbow; set Glow Squid",
+   "como_despierta": "Toca su bloque de invocación (dungeons:abyssal_eye_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:the_tiny_scourge",
+   "nombre": "The Tiny Scourge (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Pumpkin Forest",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 400,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Moon Daggers, Fangs of Frost, Sheer Daggers; set Souldancer",
+   "como_despierta": "Toca su bloque de invocación (dungeons:the_tiny_scourge_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:the_tower",
+   "nombre": "The Tower (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Silent Woods",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 400,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Ancient Bow, Master's Bow, Hunter's Promise; The Monkey Motivator; set Beehive",
+   "como_despierta": "Toca su bloque de invocación (dungeons:the_tower_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:pestilent_conjurer",
+   "nombre": "The Pestilent Conjurer (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Soggy Cave",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 520,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Venom Glaive, Grave Bane, Fortune/Whispering Spear; Harp, Doom, Slayer Crossbow",
+   "como_despierta": "Toca su bloque de invocación (dungeons:pestilent_conjurer_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:vigilant_scoundrel",
+   "nombre": "The Vigilant Scoundrel (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Sanctum Summit",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 800,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Flail, Sun's Grace; Azure Seeker, The Slicer; set Stalwart",
+   "como_despierta": "Toca su bloque de invocación (dungeons:vigilant_scoundrel_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:ancient_terror",
+   "nombre": "The Ancient Terror (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Cursed Halls",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 320,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Firebolt Thrower, Imploding Crossbow; set Hero's, armadura misteriosa con gild",
+   "como_despierta": "Toca su bloque de invocación (dungeons:ancient_terror_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:vengeful_mariner",
+   "nombre": "The Vengeful Mariner (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Coral Cave",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 400,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Encrusted Anchor; Bubble Burster; set Nimble Turtle",
+   "como_despierta": "Toca su bloque de invocación (dungeons:vengeful_mariner_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:frostwarden",
+   "nombre": "The Frostwarden (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Frosted Fjord",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 400,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Winter's Touch, Snow Bow; sets Snow, Frost",
+   "como_despierta": "Toca su bloque de invocación (dungeons:frostwarden_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:haunted_caller",
+   "nombre": "The Haunted Caller (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Soul Ruins",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 1000,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): The Last Laugh, Nightmare's Bite; Red Snake, Guardian Bow, Auto/Butterfly Crossbow; set Cave Crawler",
+   "como_despierta": "Toca su bloque de invocación (dungeons:haunted_caller_spawn) dentro de la Ancient Hunt."
+  },
+  {
+   "id": "dungeons:the_swarm",
+   "nombre": "The Swarm (jefe ancestral)",
+   "es_boss": true,
+   "donde": "Ancient Hunt Outer End",
+   "que_hace": "Jefe ancestral: mob encantado gigante con varios poderes, sale junto con un grupo de ayudantes (minions).",
+   "vida": 320,
+   "suelta": "6-12 Oro Ancestral + 1 objeto único con un 'gild' (encantamiento extra): Swift Striker; Veiled Crossbow; set Sturdy Shulker",
+   "como_despierta": "Toca su bloque de invocación (dungeons:the_swarm_spawn) dentro de la Ancient Hunt."
+  }
+ ],
+ "items": [
+  {
+   "id": "dungeons:diamond_dust",
+   "nombre": "Diamond Dust (Polvo de Diamante)",
+   "que_hace": "Material base de casi todo el addon: artefactos, planos y armas.",
+   "como_conseguir": "Se craftea (3 pieles de conejo + 1 bloque de diamante), sale en cofres de jefe, bóvedas y del Redstone Golem.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "HDH",
+     " H "
+    ],
+    "clave": {
+     "H": "minecraft:rabbit_hide",
+     "D": "minecraft:diamond_block"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:diamond_dust",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:blue_print",
+   "nombre": "Blue Print (Plano Azul)",
+   "que_hace": "Duplica armas y arcos únicos: plano arriba + arma abajo en la mesa = 2 armas iguales (hay 90 recetas así).",
+   "como_conseguir": "Se craftea (4 papel + 1 polvo de diamante) o sale en los cofres de jefe.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " G ",
+     "GBG",
+     " G "
+    ],
+    "clave": {
+     "G": "minecraft:paper",
+     "B": "dungeons:diamond_dust"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:blue_print",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:pink_print",
+   "nombre": "Pink Print (Plano Rosa)",
+   "que_hace": "Sirve para duplicar Ojos de Ender Encantados. Plano Rosa + Plano Azul = 2 Planos Rosas.",
+   "como_conseguir": "Solo en el cofre del Vengeful Heart of Ender.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": [],
+    "clave": {},
+    "ingredientes": [
+     "dungeons:pink_print",
+     "dungeons:blue_print"
+    ],
+    "resultado": {
+     "id": "dungeons:pink_print",
+     "cantidad": 2
+    }
+   }
+  },
+  {
+   "id": "dungeons:enchanted_eye_of_ender",
+   "nombre": "Enchanted Eye of Ender (Ojo de Ender Encantado)",
+   "que_hace": "Hacen falta 6 en el Portal del Vacío de la Ciudadela Rota para invocar al Vengeful Heart of Ender.",
+   "como_conseguir": "Lo suelta cada uno de los 6 ojos del Endersent; el cofre del VHoE da 2-5; se duplica con Plano Rosa.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "DZD",
+     "DPD",
+     "DED"
+    ],
+    "clave": {
+     "D": "minecraft:diamond",
+     "Z": "dungeons:enchanted_eye_of_ender",
+     "P": "dungeons:pink_print",
+     "E": "minecraft:ender_eye"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:enchanted_eye_of_ender",
+     "cantidad": 2
+    }
+   }
+  },
+  {
+   "id": "dungeons:*_key",
+   "nombre": "Llaves de jefe",
+   "que_hace": "Abren el Cofre de Diamante de cada mazmorra (se gastan). Ids: ancient_key, corrupted_key, echo_key, heart_key, jungle_key, nameless_key, obsidian_key, questionable_key (Mooshroom), redstone_key, skeleton_key (Halloween), tempest_key, void_key, wretched_key, blaze_key.",
+   "como_conseguir": "Cada jefe suelta la suya al morir (la del Arch-Illager la suelta el Heart of Ender).",
+   "receta": null
+  },
+  {
+   "id": "dungeons:trial_key_stone",
+   "nombre": "Trial Keys (Llaves de Prueba)",
+   "que_hace": "Abren las bóvedas de las Arenas de Prueba. Hay 4: trial_key_stone, trial_key_mossy (jungla), trial_key_calcite (montaña) y trial_key_void (End).",
+   "como_conseguir": "Las sueltan los tótems de prueba al vencer su oleada.",
+   "receta": null
+  },
+  {
+   "id": "dungeons:enchanted_rune_a",
+   "nombre": "Enchanted Runes (Runas Encantadas A, C, I, O, P, R, S, T, U)",
+   "que_hace": "Se ponen en los Marcos de Portal Ancestral (tocas el marco con la runa) y deciden a qué Ancient Hunt vas. Cada viaje gasta las 6 runas.",
+   "como_conseguir": "Cofres de la Ruina del Portal Ancestral (Nether), reciclando objetos en la Piedra de Afilar de Netherita, cofre del Arch-Illager, bóvedas y Cochinitos de las Hunts.",
+   "receta": null
+  },
+  {
+   "id": "dungeons:ancient_gold_ingot",
+   "nombre": "Ancient Gold Ingot (Oro Ancestral)",
+   "que_hace": "Moneda de las Ancient Hunts: compra 'gilds' con el Comerciante Piglin y sirve para craftear Marcos de Portal y el Book of Ancients.",
+   "como_conseguir": "Matando jefes ancestrales (6-12), mobs de las Hunts, al salir de una Hunt y reciclando objetos con gild.",
+   "receta": null
+  },
+  {
+   "id": "dungeons:book_of_heroes",
+   "nombre": "Book of Heroes (Libro de Héroes)",
+   "que_hace": "Libro de colección: te cuenta la historia y poderes de cada objeto que has encontrado.",
+   "como_conseguir": "Sale siempre en los cofres de jefe; también se craftea.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " G ",
+     "GBG",
+     " G "
+    ],
+    "clave": {
+     "G": "minecraft:gold_ingot",
+     "B": "minecraft:book"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:book_of_heroes",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:book_of_ancients",
+   "nombre": "Book of Ancients (Libro de los Ancestrales)",
+   "que_hace": "Explica las Ancient Hunts.",
+   "como_conseguir": "50% en los cofres de la Ruina del Portal Ancestral, o crafteado.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " G ",
+     "GBG",
+     " G "
+    ],
+    "clave": {
+     "G": "dungeons:ancient_gold_ingot",
+     "B": "minecraft:book"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:book_of_ancients",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:redstone_monstrosity_explorer_map",
+   "nombre": "Explorer Maps (Mapas Exploradores)",
+   "que_hace": "Al usarlo en el overworld se convierte en un mapa que marca la mazmorra más cercana. Hay uno por mazmorra (forja, ruinas, champiñón, fortaleza, aquelarre, templo, santuario, monumento, obsidiana, castillo y el de guaridas del Endersent).",
+   "como_conseguir": "Comerciante Errante (mapa de Forja o de Obsidiana por 25 esmeraldas + papel; de Endersent por 10 esmeraldas + ojo de ender), cofres de puestos de saqueadores y mansiones, Campamento Illager y Cochinitos.",
+   "receta": null
+  },
+  {
+   "id": "dungeons:corrupted_beacon",
+   "nombre": "Corrupted Beacon (Faro Corrupto)",
+   "que_hace": "Artefacto: mientras lo usas dispara un láser muy fuerte; gasta almas mientras dura.",
+   "como_conseguir": "Se craftea; la versión rara sale en el cofre del Endersent.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "PDP",
+     "DED",
+     "PDP"
+    ],
+    "clave": {
+     "P": "minecraft:amethyst_shard",
+     "D": "dungeons:diamond_dust",
+     "E": "minecraft:end_crystal"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:corrupted_beacon",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:golem_kit",
+   "nombre": "Golem Kit (Kit de Gólem)",
+   "que_hace": "Artefacto: invoca un Gólem de Hierro aliado (enfriamiento 120 s).",
+   "como_conseguir": "Se craftea; la rara en el cofre de la Jungle Abomination.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "IDI",
+     "DPD",
+     "IDI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_block",
+     "D": "dungeons:diamond_dust",
+     "P": "minecraft:carved_pumpkin"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:golem_kit",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:totem_of_soul_protection",
+   "nombre": "Totem of Soul Protection",
+   "que_hace": "Artefacto: planta un tótem que evita que mueran los jugadores cercanos (gasta almas por cada muerte que evita).",
+   "como_conseguir": "Se craftea con un Tótem de la Inmortalidad; la rara en el cofre de la Obsidian Monstrosity.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "PDB",
+     "DED",
+     "BDP"
+    ],
+    "clave": {
+     "P": "minecraft:iron_ingot",
+     "D": "dungeons:diamond_dust",
+     "B": "minecraft:lapis_lazuli",
+     "E": "minecraft:totem_of_undying"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:totem_of_soul_protection",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:totem_of_regeneration",
+   "nombre": "Totem of Regeneration",
+   "que_hace": "Artefacto: tótem que cura a los jugadores cercanos (enfriamiento 40 s). Ideal en peleas de jefe en grupo.",
+   "como_conseguir": "Se craftea; la rara en el cofre de la Forja; también en bóvedas de prueba.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "SDS",
+     "DGD",
+     "SDS"
+    ],
+    "clave": {
+     "S": "minecraft:stick",
+     "D": "dungeons:diamond_dust",
+     "G": "minecraft:gold_block"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:totem_of_regeneration",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:soul_healer",
+   "nombre": "Soul Healer (Sanador de Almas)",
+   "que_hace": "Artefacto: te cura al instante gastando hasta 10 almas (enfriamiento 5 s).",
+   "como_conseguir": "Se craftea (necesita fragmento de eco); la rara en el cofre de la Forja.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "BDS",
+     "DED",
+     "SDB"
+    ],
+    "clave": {
+     "B": "minecraft:bone_block",
+     "D": "dungeons:diamond_dust",
+     "S": "minecraft:soul_soil",
+     "E": "minecraft:echo_shard"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:soul_healer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:light_feather",
+   "nombre": "Light Feather (Pluma Ligera)",
+   "que_hace": "Artefacto: dash hacia adelante esquivando daño (enfriamiento 5 s).",
+   "como_conseguir": "Se craftea; la rara en el cofre de la Jungle Abomination.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "WDW",
+     "DHD",
+     "WDW"
+    ],
+    "clave": {
+     "W": "minecraft:wind_charge",
+     "D": "dungeons:diamond_dust",
+     "H": "minecraft:feather"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:light_feather",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:tasty_bone",
+   "nombre": "Tasty Bone (Hueso Sabroso)",
+   "que_hace": "Artefacto: invoca un lobo aliado (35 s).",
+   "como_conseguir": "Se craftea; la rara en el cofre del Arch-Illager; también en bóvedas.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "BDB",
+     "DED",
+     "BDB"
+    ],
+    "clave": {
+     "B": "minecraft:bone",
+     "D": "dungeons:diamond_dust",
+     "E": "minecraft:golden_dandelion"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:tasty_bone",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:harvester",
+   "nombre": "Harvester (Cosechador)",
+   "que_hace": "Artefacto: explosión fuerte alrededor de ti; gasta 15 almas (4 s).",
+   "como_conseguir": "Se craftea; la rara en el cofre del Nameless One.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "BDS",
+     "DbD",
+     "SDB"
+    ],
+    "clave": {
+     "B": "minecraft:bone_block",
+     "D": "dungeons:diamond_dust",
+     "S": "minecraft:soul_soil",
+     "b": "minecraft:book"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:harvester",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:lightning_rod",
+   "nombre": "Lightning Wand (Vara de Rayos)",
+   "que_hace": "Artefacto: cae un rayo sobre el enemigo; gasta 8 almas (5 s).",
+   "como_conseguir": "Se craftea; la rara en el cofre del Corrupted Cauldron.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "PDB",
+     "DED",
+     "BDP"
+    ],
+    "clave": {
+     "P": "minecraft:copper_ingot",
+     "D": "dungeons:diamond_dust",
+     "B": "minecraft:gold_ingot",
+     "E": "minecraft:lapis_lazuli"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:lightning_rod",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:shock_powder",
+   "nombre": "Shock Powder (Polvo Aturdidor)",
+   "que_hace": "Artefacto: aturde a todos los mobs cercanos (15 s).",
+   "como_conseguir": "Se craftea; la rara en el cofre del Nameless One.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "CDI",
+     "DLD",
+     "IDC"
+    ],
+    "clave": {
+     "C": "minecraft:copper_ingot",
+     "D": "dungeons:diamond_dust",
+     "I": "minecraft:iron_ingot",
+     "L": "minecraft:lightning_rod"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:shock_powder",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:iron_hide_amulet",
+   "nombre": "Iron Hide Amulet (Amuleto Piel de Hierro)",
+   "que_hace": "Artefacto: te da mucha resistencia al daño por un rato (25 s).",
+   "como_conseguir": "Se craftea; el raro en el cofre de la Forja.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "IDI",
+     "DED",
+     "IDI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_block",
+     "D": "dungeons:diamond_dust",
+     "E": "minecraft:emerald_block"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:iron_hide_amulet",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:boots_of_swiftness",
+   "nombre": "Boots of Swiftness (Botas de Rapidez)",
+   "que_hace": "Artefacto: velocidad por un momento (5 s). Bueno para huir de un jefe.",
+   "como_conseguir": "Se craftea; las raras en el cofre del Corrupted Cauldron; también en bóvedas.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "PDB",
+     "DED",
+     "BDP"
+    ],
+    "clave": {
+     "P": "minecraft:feather",
+     "D": "dungeons:diamond_dust",
+     "B": "minecraft:sugar",
+     "E": "minecraft:leather_boots"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:boots_of_swiftness",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:ice_wand",
+   "nombre": "Ice Wand (Varita de Hielo)",
+   "que_hace": "Artefacto: deja caer trozos de hielo mágico sobre los enemigos (15 s).",
+   "como_conseguir": "Se craftea; la rara en el cofre del Wretched Wraith.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "PDB",
+     "DED",
+     "BDP"
+    ],
+    "clave": {
+     "P": "minecraft:packed_ice",
+     "D": "dungeons:diamond_dust",
+     "B": "minecraft:blue_ice",
+     "E": "minecraft:emerald"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:ice_wand",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:flaming_quiver",
+   "nombre": "Flaming Quiver (Carcaj Llameante)",
+   "que_hace": "Artefacto: tus siguientes 5 flechas salen en llamas. Hay carcajes de cada flecha especial (thundering, harpoon, torment, void, firework).",
+   "como_conseguir": "Se craftea; los raros salen en cofres de jefe.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ADA",
+     "DBD",
+     "ADA"
+    ],
+    "clave": {
+     "A": "dungeons:burning_arrow",
+     "D": "dungeons:diamond_dust",
+     "B": "minecraft:bundle"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:flaming_quiver",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "dungeons:rare_corrupted_beacon",
+   "nombre": "Artefactos raros (dungeons:rare_*)",
+   "que_hace": "Versión 'rara' (nombre en verde) de cada artefacto: mismo poder, mejorado, y vale más al reciclar (más runas).",
+   "como_conseguir": "Solo en los Cofres de Diamante de los jefes (uno por cofre).",
+   "receta": null
+  },
+  {
+   "id": "dungeons:broadsword",
+   "nombre": "Broadsword (Espadón)",
+   "que_hace": "Espadón de dos manos: mucho empuje y filo extra (Sharpened).",
+   "como_conseguir": "Cofre de la Mooshroom Monstrosity; jefes ancestrales First Enchanter y Unbreakable One. Es premio de la noche de boss y de la misión de 3 bosses.",
+   "receta": null
+  },
+  {
+   "id": "dungeons:battlestaff_of_terror",
+   "nombre": "Battlestaff of Terror (Bastón del Terror)",
+   "que_hace": "Bastón con +6 de daño en área y golpes que explotan (Exploding).",
+   "como_conseguir": "Cofre del Tempest Golem; jefe ancestral Oozing Menace. Premio de la noche de boss.",
+   "receta": null
+  },
+  {
+   "id": "dungeons:ancient_bow",
+   "nombre": "Ancient Bow (Arco Ancestral)",
+   "que_hace": "Arco único: tus mascotas/invocaciones atacan a lo que le disparas y carga artefactos (Artefact Charge).",
+   "como_conseguir": "Cofre de la Mooshroom Monstrosity; jefe ancestral The Tower. Premio de la misión 'mazmorra'.",
+   "receta": null
+  },
+  {
+   "id": "dungeons:heartstealer",
+   "nombre": "Heartstealer (Robacorazones)",
+   "que_hace": "Espadón que te cura con cada golpe (Leeching) y empuja fuerte.",
+   "como_conseguir": "Cofre de la Mooshroom Monstrosity; jefes ancestrales First Enchanter y Unbreakable One.",
+   "receta": null
+  },
+  {
+   "id": "dungeons:stormlander",
+   "nombre": "Stormlander (Martillo de Tormenta)",
+   "que_hace": "Martillo con +9 de daño en área que lanza rayos (Thundering).",
+   "como_conseguir": "Cofre de la Forja (Redstone Monstrosity) y a veces en cofres normales de la Forja; jefe ancestral Unbreakable One.",
+   "receta": null
+  },
+  {
+   "id": "dungeons:hammer_of_gravity",
+   "nombre": "Hammer of Gravity (Martillo de Gravedad)",
+   "que_hace": "Martillo con +9 de daño en área que jala a los enemigos hacia el golpe (Gravity).",
+   "como_conseguir": "Cofre de la Forja; jefe ancestral Unbreakable One.",
+   "receta": null
+  },
+  {
+   "id": "dungeons:the_beginning_and_the_end",
+   "nombre": "The Beginning and The End",
+   "que_hace": "Espadas dobles: golpe múltiple que te cura (Leeching).",
+   "como_conseguir": "Cofre del Vengeful Heart of Ender; jefe ancestral Watcher of The End.",
+   "receta": null
+  },
+  {
+   "id": "dungeons:burning_arrow",
+   "nombre": "Flechas especiales (Burning, Thundering, Harpoon, Torment, Firework, Void)",
+   "que_hace": "Burning: prenden fuego. Thundering: rayo. Harpoon: más daño bajo el agua. Torment: atraviesan y empujan. Firework: explotan. Void: debilitan con 'Voided'.",
+   "como_conseguir": "Se craftean: 4 flechas + 1 polvo de blaze = 4 Burning; 4 flechas + 4 lingotes de cobre = 4 Thundering; 4 flechas + 2 hierro = 6 Harpoon; 4 flechas + 4 arena de almas = 4 Torment; 1 flecha + 4 TNT = 1 Firework; 1 flecha + 2 obsidiana + 2 Void = 6 Void. También salen en cofres de jefe.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": [],
+    "clave": {},
+    "ingredientes": [
+     "minecraft:arrow",
+     "minecraft:arrow",
+     "minecraft:arrow",
+     "minecraft:arrow",
+     "minecraft:blaze_powder"
+    ],
+    "resultado": {
+     "id": "dungeons:burning_arrow",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "dungeons:sword",
+   "nombre": "Armas y armaduras comunes",
+   "que_hace": "Espadas, katanas, dagas, guadañas, martillos, lanzas, arcos, ballestas y unas 30 armaduras de Minecraft Dungeons; cada una con su efecto (ej. Katana, Gauntlets, Scythe).",
+   "como_conseguir": "Casi todas se craftean en la mesa (hierro, oro, cuero, palos, polvo de diamante). Ej. Sword: 2 hierro + 1 palo en diagonal.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "  I",
+     " I ",
+     "S  "
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "S": "minecraft:stick"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "dungeons:sword",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "bloques": [
+  {
+   "id": "dungeons:netherite_grindstone",
+   "nombre": "Netherite Grindstone (Piedra de Afilar de Netherita)",
+   "que_hace": "Recicla armas, armaduras y artefactos del addon: te devuelve materiales y a veces runas (más si el objeto es único o encantado). Si el objeto tenía gild, también da Oro Ancestral.",
+   "como_conseguir": "En la Ruina del Portal Ancestral (Nether) o crafteada: plantilla de mejora de netherita + afiladora + lingote de netherita (sin forma)."
+  },
+  {
+   "id": "dungeons:ancient_portal_frame",
+   "nombre": "Ancient Portal Frame (Marco de Portal Ancestral)",
+   "que_hace": "Va en el marco del portal ancestral (6 por portal) y guarda una runa.",
+   "como_conseguir": "Hasta 6 en la Ruina del Portal Ancestral, o crafteado: 8 Oro Ancestral alrededor de 1 obsidiana."
+  },
+  {
+   "id": "dungeons:redstone_core_block",
+   "nombre": "Forge Core (Núcleo de Forja)",
+   "que_hace": "Lo tocas, le das con redstone o una flecha: a los ~5 s explota en 7 bloques (hasta 30 de daño, x1.33 a las Monstruosidades), rompe tierra/piedra/madera en 5x3x5 (si la regla tntexplodes está activa) y se recarga.",
+   "como_conseguir": "En la Fiery Forge, o crafteado: 3 ladrillos de piedra arriba, ladrillos de pizarra a los lados, bloque de redstone al centro y chatarra de netherita abajo."
+  },
+  {
+   "id": "dungeons:void_fluid",
+   "nombre": "Void (Vacío)",
+   "que_hace": "Charco morado: si estás dentro recibes más daño. Ingrediente de las flechas Void.",
+   "como_conseguir": "Solo en las guaridas del Endersent y la Ciudadela Rota (no se craftea)."
+  },
+  {
+   "id": "dungeons:trial_totem_stone",
+   "nombre": "Trial Totems (Tótems de Prueba: stone, mossy_stone, calcite, void)",
+   "que_hace": "Spawner de prueba con mobs del bioma; al ganar la oleada suelta una Llave de Prueba. Con Mal Presagio se vuelve ominoso y más difícil.",
+   "como_conseguir": "Solo en las Arenas de Prueba."
+  },
+  {
+   "id": "dungeons:tempest_golem_plushie",
+   "nombre": "Trofeos: peluches, cuadros y estatuas",
+   "que_hace": "Decoración de presumir: cuadro y trofeo de cada jefe (ej. Whirlwindgig, Silver Crown, Blaze Cage, Obsidian Claw, Eternal Brazier).",
+   "como_conseguir": "Última tirada de cada Cofre de Diamante."
+  }
+ ],
+ "mecanicas": [
+  "Jefes dormidos: cada mazmorra trae a su jefe en versión '_resting' (no se mueve ni recibe daño). Despierta cuando un jugador lo toca (clic derecho; en control, gatillo izquierdo; en cel aparece un botón tipo 'Awaken the Golem'). No despiertan en Pacífico.",
+  "Llave y Cofre de Diamante: al morir el jefe suelta su llave. El Cofre de Diamante es un mob con forma de cofre junto al jefe; tócalo con la llave en la mano: la llave se gasta y el botín cae al piso (Libro de Héroes, artefacto raro, arma y arco únicos, set de armadura, planos, diamantes/oro/esmeraldas, cuadro y trofeo). El cofre desaparece 2 minutos después.",
+  "Planos (Blue Print): ponen un arma única + un plano en la mesa y sale doble. Así todo el grupo puede tener la misma arma chida.",
+  "Almas: barra de almas en el HUD (máx. 100, 200 con ciertas armaduras). Solo se juntan matando monstruos con un arma de '+1 Soul Gathering' en la mano (guadañas, Eternal Knife, Moon Daggers...) o con armaduras de almas. Algunos artefactos (Harvester, Soul Healer, Lightning Wand, Corrupted Beacon...) gastan almas.",
+  "Artefactos: objetos con poder (clic derecho / mantener presionado). Cada uno tiene enfriamiento. Los comunes se craftean con Polvo de Diamante; los 'raros' (nombre verde) solo salen en cofres de jefe.",
+  "Mobs encantados: ~1 de cada 10 mobs comunes sale con doble vida, más grande, brillando y con 1-2 poderes al azar (quemar, congelar, frenesí, espinas, rayos, gravedad, curar aliados, etc.). Los 6 ojos del Endersent traen encantamientos fijos.",
+  "Núcleos de Forja (Forge Core): en la Forja hay núcleos; los activas tocándolos, con redstone o con una flecha y a los ~5 s explotan. Hacen x1.33 de daño a las 4 Monstruosidades (Redstone, Mooshroom, Obsidian, Haunted). Se pueden craftear y llevar a las otras peleas.",
+  "Tempest Golem: los 2 Tótems de Viento le dan poder a sus brazos; cada tótem roto apaga un brazo. Los 6 Squall Golems solo despiertan si los tocas con una Carga de Viento en la mano.",
+  "Arch-Illager: al bajarle a 40 de vida se 'muere' con cinemática y sale el Heart of Ender (fase 2, 1000 de vida), que es quien suelta la llave.",
+  "Vengeful Heart of Ender: junta los 6 Ojos de Ender Encantados (uno por cada ojo del Endersent: Binding, Blight, Ravenous, Reaping, Savage y Spiked, cada uno en su bioma) y ponlos en el Portal del Vacío de la Ciudadela Rota (End).",
+  "Guaridas del Endersent: hay 6 tipos según el bioma (mesa/sabana, pantano/manglar, colinas/bosque oscuro, desierto, llanura/pradera, bosque). Están 32 bloques bajo un tótem de toba y obsidiana en la superficie.",
+  "Forja Ardiente: comparte rejilla con los Campamentos Illager; si ves un campamento, la Forja suele estar abajo, cerca de y -59.",
+  "Ancient Hunts (portal): construye un marco como el del Nether pero con exactamente 6 Marcos de Portal Ancestral y el resto obsidiana (4 de ancho x 5 de alto, hueco de 2x3). Pon una runa en cada marco (tocas el marco con la runa) y préndelo con encendedor o carga ígnea. Te manda al azar a una Hunt cuyas runas mínimas estén en tu marco. Al regresar el portal se rompe y las 6 runas se gastan.",
+  "Runas mínimas por Hunt: Spider Cave A S T; Ancient Crypt A I I; Slimy Sewer R C U; Mushroom A I C P; Woodland Mansion O S S; Creepy Stronghold A A C I; Faraway Fortress T U U; Obsidian Fortress S R P T; Corrupted Jungle C C U; Lower Forge T T I; Woodland Prison O O; Misty Peak A U A; Grand Bastion R A I; Desert Tomb C O I; Forgotten Citadel T C A; Ominous Castle O R R; Deepsea Monument C I T; Pumpkin Forest C T C O; Silent Woods O P U U; Soggy Cave R C I; Sanctum Summit R I I T; Cursed Halls S U O A; Coral Cave S S T; Frosted Fjord U S R; Soul Ruins R A R; Outer End C R C S.",
+  "Dentro de una Hunt: llegas sobre obsidiana especial, recorres el nivel, hay puertas bonus que se abren con la runa correcta, Gólems Llave que cargan llaves para cerraduras doradas y Cochinitos con botín. El jefe ancestral se invoca tocando su bloque. Todo suelta Oro Ancestral. Sales por el portal de salida (te da Oro Ancestral extra) y la Hunt se cierra para todos.",
+  "Oro Ancestral y gilds: el Comerciante Piglin (en la ruina del Portal Ancestral) vende 'gilds' (un encantamiento extra para tu arma o armadura) por Oro Ancestral. La Piedra de Afilar de Netherita recicla objetos en materiales y runas.",
+  "Arenas de Prueba: los tótems sueltan oleadas de mobs; al ganar sueltan una Llave de Prueba del tipo del tótem (piedra, musgo, calcita o vacío) que abre una de las 3 bóvedas. Con Mal Presagio se vuelven ominosos (más difíciles, mejor botín).",
+  "Halloween (solo en octubre según el reloj del server): si despiertas a la Redstone Monstrosity teniendo Mal Presagio sale la Haunted Monstrosity, cuya Skeleton Key abre el cofre de la Forja con armas y cascos de temporada. Algunos jefes salen disfrazados.",
+  "Mapas exploradores: se usan en el overworld y se transforman en un mapa a la mazmorra más cercana de ese tipo."
+ ],
+ "tips": [
+  "Vayan en bola: los jefes tienen de 500 a 1500 de vida (un zombie tiene 20) y se curan 5% cada vez que matan a alguien, así que no entren de uno por uno.",
+  "La más fácil para empezar es el Corrupt Coven en pantanos (sale cada ~240 bloques). Las más difíciles de encontrar son la Forja (muy rara y muy profunda) y la Mycelia Ruin (islas de champiñones).",
+  "Antes de tocar al jefe: armadura con Protección, escudo, comida, arco con flechas, cubeta de agua y pociones. Para el Abyssal Monument lleven respiración acuática.",
+  "Contra las Monstruosidades (Redstone, Mooshroom, Obsidian) usen Núcleos de Forja: actívenlos cuando el jefe esté encima y aléjense, que también les pegan a ustedes.",
+  "Contra el Tempest Golem, rompan primero los dos Tótems de Viento.",
+  "Contra el Corrupted Cauldron, maten rápido a sus ayudantes: se cura con los mobs que mueren cerca.",
+  "Abran el Cofre de Diamante juntos: el botín cae al piso y se lo reparten. Luego copien las armas buenas con Planos Azules.",
+  "Guarden los Ojos de Ender Encantados: con 6 se invoca al jefe final en el End.",
+  "Si buscan una Forja, busquen un Campamento Illager y caven hacia abajo hasta y -59. Si buscan una guarida del Endersent, busquen un tótem raro de toba y obsidiana y caven 32 bloques.",
+  "El Comerciante Errante vende mapas a la Forja, al Pináculo de Obsidiana y a las guaridas del Endersent.",
+  "Para usar artefactos que gastan almas, traigan en la mano un arma con '+1 Soul Gathering' mientras matan mobs.",
+  "El Totem of Regeneration y el Totem of Soul Protection son lo mejor para peleas en grupo."
+ ],
+ "ojo": [
+  "Despertar al Tempest Golem pone tormenta eléctrica en TODO el mundo por 20 minutos (rayos, incendios).",
+  "No pueden dormir si hay un jefe a menos de 64 bloques ('There is a boss nearby').",
+  "Los jefes se curan 5% de su vida cada vez que matan a un jugador.",
+  "Los Núcleos de Forja se pueden craftear: explotan con hasta 30 de daño a jugadores y rompen tierra, piedra, troncos y menas en 5x3x5 con un comando setblock (posiblemente sin pasar por la protección de zonas del hub). El Arch-Illager también abre huecos (fill ... air destroy) donde se teletransporta.",
+  "Saqueadores y vindicadores ahora salen en 3 niveles: normal (24 de vida), con armadura de oro (36) y de diamante (48).",
+  "El creeper está modificado así: ~1 de cada 10 sale 'encantado' (40 de vida, más grande, brilla y con un poder al azar como protección, rapidez, espinas, frenesí o quemar). En biomas nevados el creeper normal ya no sale y en su lugar está el Icy Creeper (explota igual, rompe bloques, y además te alenta). Lo mismo pasa con esqueletos, arañas, brujas, zombies, blazes, endermans y más.",
+  "El Abyssal Monument tiene un Elder Guardian: fatiga de minería.",
+  "Los charcos morados de Void en las guaridas del Endersent y la Ciudadela te hacen recibir más daño: no peleen parados ahí.",
+  "En las Ancient Hunts no se pueden usar cubetas, botes, encendedor, cargas ígneas, perlas de ender ni cojines de muebles; las explosiones no rompen bloques. Cada viaje gasta 6 runas.",
+  "El addon reemplaza el piglin vanilla (también lo toca Invasion Code Red; gana Alylica's por ir antes en addons.toml), el botín de los cofres de puestos de saqueadores y mansiones (agrega mapas) y los tratos del Comerciante Errante.",
+  "La Haunted Monstrosity (dungeons:spooky_monstrosity) solo se puede invocar en octubre: después del 31 ya no cuenta para misiones.",
+  "Para la misión de bosses: 'dungeons:endersent' es el Endersent suelto del End (250 de vida), NO los jefes de las guaridas (dungeons:binding_eye, blight_eye, ravenous_eye, reaping_eye, savage_eye, spiked_eye). El Arch-Illager nunca dispara 'muerte' (el script lo borra con remove()): para contarlo hay que usar dungeons:heart_of_ender. Faltan también dungeons:ancient_guardian y los jefes ancestrales.",
+  "La misión 'mazmorra' con 'dungeons:*' cuenta cualquier mob del addon, incluidos los mobs encantados (dungeons:enchanted_zombie, etc.), wraiths, zombies congelados y creepers helados que salen por todo el mundo: es más fácil de lo que suena.",
+  "El addon redefine ui/hud_screen.json (barra de almas y de artefactos)."
+ ],
+ "conteo": "85 armas cuerpo a cuerpo, 38 arcos, 30 ballestas, 6 flechas especiales, 91 artefactos (45 comunes + 45 raros + Corrupted Pumpkin de Halloween), 300 piezas de armadura (~75 sets: 30 crafteables, 34 únicos, 6 de temporada y armadura misteriosa), 18 llaves, 9 runas, 11 mapas, 14 cuadros y 7 peluches trofeo. 207 bloques (90 son bloques de invocación de las Hunts, 27 decorativos, ladrillos de desierto/océano/purpur oscuro crafteables). 340 entidades: 13 jefes de mazmorra (6 ojos del Endersent), Heart of Ender, Haunted Monstrosity, 26 jefes ancestrales, 6 minijefes, ~35 mobs nuevos y ~35 variantes 'encantadas'; el resto son proyectiles y marcadores. 16 familias de estructura en el mundo (29 ids que generan) + 26 Ancient Hunts. 350 recetas de mesa (90 son duplicados con Plano Azul)."
+}

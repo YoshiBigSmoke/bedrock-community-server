@@ -1,0 +1,106 @@
+{
+ "slug": "orbital-railgun",
+ "nombre": "Orbital Railgun",
+ "autor": "ExterLeo",
+ "categoria": "armas",
+ "lema": "Apuntas, disparas y desde el espacio baja un rayo que abre un cráter",
+ "resumen": "Un solo item: el Orbital Railgun. Apuntas a un bloque (hasta 120 bloques), y unos 12 segundos después baja un rayo desde el espacio que hace un cráter enorme, avienta y luego jala a todo lo que esté cerca y le pega fuertísimo. Tiene 30 segundos de enfriamiento compartidos por TODO el server, no gasta munición y NO respeta ninguna protección.",
+ "empezar": [
+  "Junta los materiales (es caro: estrella del Nether, bloque de netherita y 2 lingotes de netherita) y craftéalo en la mesa.",
+  "Agárralo en la mano: en el bloque al que apuntas aparece una mira (anillo con cruz) del tamaño del cráter, hasta 120 bloques de distancia.",
+  "Agáchate + usar (clic derecho / mantener en cel) para abrir la configuración: tipo de hoyo, calidad de efectos, cielo oscuro, modo de jalar, tamaño del hoyo, alcance del empujón, daño y fuerza.",
+  "Usar sin agacharte para disparar. Aléjate: todo lo que esté a 50 bloques del impacto recibe daño, TÚ incluido.",
+  "Espera 30 segundos para volver a disparar (y mientras, nadie más del server puede)."
+ ],
+ "items": [
+  {
+   "id": "leo:orbital_railgun",
+   "nombre": "Orbital Railgun",
+   "que_hace": "Ataque orbital: disparas al bloque que ves y ~12 s después cae el rayo. Hace un cráter (o un pozo hasta el fondo del mundo), avienta y luego jala a los mobs hacia el centro, y les pega cada segundo durante 18 s. Sin munición: solo 30 s de enfriamiento global.",
+   "como_conseguir": "Crafteo en la mesa. No sale en cofres ni lo suelta ningún mob.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "GIE",
+     "SNI",
+     "LR"
+    ],
+    "clave": {
+     "G": "minecraft:glass_pane",
+     "I": "minecraft:netherite_ingot",
+     "E": "minecraft:emerald",
+     "S": "minecraft:nether_star",
+     "N": "minecraft:netherite_block",
+     "L": "minecraft:lapis_lazuli",
+     "R": "minecraft:redstone"
+    },
+    "ingredientes": [
+     {
+      "id": "minecraft:nether_star",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:netherite_block",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:netherite_ingot",
+      "cantidad": 2
+     },
+     {
+      "id": "minecraft:emerald",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:glass_pane",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:lapis_lazuli",
+      "cantidad": 1
+     },
+     {
+      "id": "minecraft:redstone",
+      "cantidad": 1
+     }
+    ],
+    "resultado": {
+     "id": "leo:orbital_railgun",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "mecanicas": [
+  "Alcance: 120 bloques. Apunta a un bloque que no sea aire; si no hay nada, sale 'Target acquisition failed'.",
+  "Línea de tiempo (aprox.): 0 s disparas; ~2.5 s empieza el empujón y el daño; ~12 s cae el rayo (explosión, temblor de cámara a 200 bloques, destello y neblina a 90 bloques); ~17 s se excava el cráter (unos segundos, 3 filas por tick); ~20 s se acaba el jalón.",
+  "Daño: una vez por segundo durante 18 s, a TODA entidad a menos de 50 bloques del impacto (mobs, mascotas, aldeanos y jugadores, incluido quien dispara) le quita 'daño / 5'. Por defecto daño = 100, o sea 20 de vida (10 corazones) por golpe, 18 golpes. Ajustable de 0 a 1,000,000.",
+  "Fuerza (modo 'pull', prendido por defecto): los primeros 6 s avienta hacia afuera lo que esté en la mitad del radio; luego 12 s jala todo hacia el centro del cráter. Sin 'pull', solo los lanza hacia arriba. Radio de fuerza 10-100 bloques (50 por defecto) y multiplicador 0-3.",
+  "Cráter (modo Crater, el de por defecto): radio 25 (ajustable 0-50). En el centro borra 35 bloques hacia ARRIBA y 35 hacia ABAJO del punto de impacto (alto = 1.4 x radio) y menos hacia las orillas: queda una esfera aplastada. Pone 30 fuegos al azar dentro del radio.",
+  "Modo Drill: borra columnas COMPLETAS, desde y=-64 hasta y=319, en todo el radio, bedrock incluida: deja un hoyo al vacío.",
+  "Siempre, en cualquier modo: una columna de 7 bloques de ancho (radio 3) desde el impacto hasta el techo del mundo se llena de bloques de luz, y 30 s después se vuelve aire. Borra todo lo que haya encima del punto de impacto.",
+  "Con tamaño de hoyo 0 no excava nada (solo daño, empujón y efectos).",
+  "Cielo oscuro ('Turn the sky dark', prendido por defecto): cambia la hora de TODO el mundo a medianoche unos segundos y luego la regresa a la hora que era.",
+  "Enfriamiento: 30 s GLOBAL (una sola variable para todo el server): si alguien dispara, nadie más puede hasta que pase ('Capacitor recharge active').",
+  "Si el impacto queda lejos de los jugadores, carga los chunks (tickingarea + 5 cargadores) para terminar; las columnas que no se pudieron cargar quedan en cola hasta 10 min y se excavan cuando alguien pasa cerca.",
+  "La configuración se guarda en cada jugador: cada quien tiene la suya.",
+  "Si lo tiras al suelo se vuelve una entidad que cae; si cae de alto, aplasta (2 a 20 de daño a 1.8 bloques). Se recoge acercándote (lo jala como imán a 2 bloques) y desaparece a los 5 minutos si nadie lo recoge."
+ ],
+ "tips": [
+  "Dispara SIEMPRE a más de 50 bloques de ti y de tus amigos: el daño no distingue a nadie.",
+  "En cel o consola pon 'Effects quality' en Low para que no se trabe.",
+  "Contra un boss sin destrozar el terreno: pon 'Hole size' en 0. Solo pega y jala.",
+  "Para abrir una mina o un sótano gigante, el modo Crater con radio chico (5-10) es buenísimo.",
+  "Avisa en el chat antes de disparar: el enfriamiento es de todos y el temblor se siente a 200 bloques."
+ ],
+ "ojo": [
+  "NO está parchado: no respeta las zonas protegidas (scoreboard zc_zonas) ni el spawn. Borra con setType y /fill por script, que Endstone no puede cancelar. Un disparo al suelo debajo del hub (el hub flota en y=175-290 sobre x -54..52, z -56..48) borra hacia arriba una columna de 7 bloques hasta y=319, y con radio grande el cráter sube 35+ bloques; en modo Drill borra TODO lo que esté en el radio. La arena de boss (y=110-125, bajo el hub) también queda expuesta.",
+  "Rompe todo en el radio: bases, camas, cofres (lo de adentro se pierde, no cae) y, en modo Drill, la bedrock (hoyo al vacío; en el Nether rompe techo y piso).",
+  "Daña a jugadores (incluido quien dispara) a 50 bloques. Cualquiera puede subir el daño a 1,000,000, el hoyo a radio 50 o elegir Drill: sin parche no hay forma de limitarlo.",
+  "Prende fuego alrededor del cráter.",
+  "Cambia la hora del mundo para todos (opción del cielo oscuro).",
+  "Un solo jugador puede bloquear a los demás con el enfriamiento global.",
+  "Menús y mensajes en inglés."
+ ],
+ "conteo": "1 item (Orbital Railgun), 1 receta, 3 entidades técnicas (leo:chunk_loader, leo:railgun_drop, leo:shockwave_sphere), 0 bloques, 0 estructuras."
+}

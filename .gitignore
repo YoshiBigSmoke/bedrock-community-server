@@ -1,0 +1,40 @@
+# Estado del server (mundos, binarios de BDS, logs) — se respalda, no se versiona
+data/
+
+# Variables por máquina (en el VPS: COMPOSE_PROFILES=prod)
+.env
+
+# Respaldos bajados a la PC
+respaldos/
+
+__pycache__/
+*.pyc
+
+# venv de herramientas (amulet-core para convertir builds)
+.venv/
+
+# Wheels de los plugins (se construyen con scripts/zeni.sh; deploy.sh las sube al VPS)
+build/
+
+# Addons de terceros: licencias "All Rights Reserved" → no se resuben (se bajan con scripts/addons.py)
+packs/terceros/
+
+# Rocola: las canciones originales (derechos de autor) y el resource pack que se genera (scripts/rocola.py:
+# texturas de packs/zenicraft_rp_base/ + canciones)
+musica/
+packs/zenicraft_rp/
+
+# Vínculo local con el proyecto de Vercel (lo crea `vercel deploy`)
+.vercel/
+
+# Mapa de la web: teselas y marcadores (se generan con scripts/mapa.sh; cambian cada semana y pesan)
+web/proyectinescraft/mapa/datos/
+
+# Taller (fase 7): planos de granjas bajados de internet (de sus autores, no nuestros). Se prueban en local.
+packs/zenicraft_bp/structures/taller/
+
+# Allow-list y operadores reales (gamertags/XUIDs de jugadores): cada quien crea los suyos desde los .example
+#   cp config/allowlist.json.example config/allowlist.json
+#   cp config/permissions.json.example config/permissions.json
+config/allowlist.json
+config/permissions.json

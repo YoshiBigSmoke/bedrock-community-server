@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Player1",
+    "ignoresPlayerLimit": false
+  },
+  {
+    "name": "Player2",
+    "ignoresPlayerLimit": false
+  }
+]

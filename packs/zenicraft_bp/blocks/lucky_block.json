@@ -1,0 +1,20 @@
+{
+  "format_version": "1.21.50",
+  "minecraft:block": {
+    "description": {
+      "identifier": "zenicraft:lucky_block",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:display_name": "§e§lLucky Block",
+      "minecraft:destructible_by_mining": { "seconds_to_destroy": 0.4 },
+      "minecraft:destructible_by_explosion": { "explosion_resistance": 3 },
+      "minecraft:material_instances": {
+        "*": { "texture": "zenicraft_lucky_block", "render_method": "opaque" }
+      },
+      "minecraft:light_emission": 6,
+      "minecraft:map_color": "#f7c518",
+      "minecraft:loot": "loot_tables/zenicraft/vacio.json"
+    }
+  }
+}

@@ -1,0 +1,1033 @@
+{
+ "slug": "utilitycraft",
+ "nombre": "UtilityCraft",
+ "autor": "Dorios Studios",
+ "categoria": "tecnologia",
+ "lema": "Máquinas, energía y fábricas: automatiza todo, del acero a la netherita",
+ "resumen": "El addon técnico grande del server (v3.6.0): primero haces acero con una forja de ladrillo, luego una Mesa de Máquinas, y de ahí generadores, cables, baterías y máquinas que duplican minerales, funden, prensan, cosechan, pescan y craftean solas. Todo se maneja con menús al tocar los bloques; no necesitas comandos. Es totalmente opcional y es para quien quiera armar fábricas.",
+ "empezar": [
+  "Junta lo básico en survival normal: hierro crudo, carbón, ladrillos, bolas de arcilla y una losa de ladrillos de barro.",
+  "Craftea un Martillo de UtilityCraft (madera: tablas, un tronco arriba al centro y palos). Truco para tu primer Polvo de Hierro: 9 hierros crudos = 1 Bloque de Hierro Crudo; ponlo y rómpelo con el martillo y debe soltar 12 Polvos de Hierro.",
+  "Craftea 2 veces la receta de Forja Primitiva (sale de a 4) y pon los 8 bloques formando un cubo de 2x2x2: se arma sola.",
+  "Abre la forja por el frente: arriba Polvo de Hierro + carbón, abajo combustible. Saca Acero Bruto y fúndelo en un horno normal: Lingote de Acero.",
+  "Con 10 aceros (9 hacen un bloque) + 4 hierros + 1 cobre craftea la Mesa de Máquinas. De aquí en adelante todo lo técnico se craftea en ella.",
+  "En la Mesa de Máquinas: Carcasa de Máquina, Chips, un Horno Generador Básico y un Triturador. Ponlos pegados (o únelos con Cable de Energía), mete carbón al generador y minerales crudos al triturador: te da el doble de polvo para fundir.",
+  "Craftea la Llave Inglesa en la mesa normal (hierro y redstone): sirve para girar máquinas y configurar tubos y generadores.",
+  "Si te pierdes: Ajustes > Cómo jugar > UtilityCraft trae una guía del propio addon (pensada para skyblock, pero sirve)."
+ ],
+ "items": [
+  {
+   "id": "utilitycraft:wooden_hammer",
+   "nombre": "Martillo de Madera",
+   "que_hace": "Al romper un bloque con él lo convierte en el siguiente: adoquín → grava → tierra → arena (también infiedra, piedra del End, pizarra y piedra negra → versión triturada para el tamiz). Agachado + clic en tierra/pasto saca guijarros, puñados de arena y tierra y a veces polvo de hueso. Hay de madera, piedra, cobre, hierro, oro, acero, diamante y netherita (misma forma: material, bloque arriba al centro, palos).",
+   "como_conseguir": "Mesa de crafteo normal. Ojo: NO es el martillo de Capytator (ese rompe en área); este va con un bloque arriba al centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ASA",
+     "ADA",
+     " D "
+    ],
+    "clave": {
+     "A": "minecraft:planks",
+     "S": "minecraft:log",
+     "D": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:wooden_hammer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:flint_knife",
+   "nombre": "Cuchillo de Pedernal",
+   "que_hace": "Rompe hojas con él y sueltan Fibra Vegetal; 4 fibras = 1 hilo. Sirve para la primera malla del tamiz.",
+   "como_conseguir": "Mesa normal. Si no tienes pedernal: 3 de grava en forma de L = 1 pedernal.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " F",
+     "S "
+    ],
+    "clave": {
+     "F": "minecraft:flint",
+     "S": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:flint_knife",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:string_mesh",
+   "nombre": "Malla de Hilo",
+   "que_hace": "La malla más básica para el Tamiz (solo saca cosas de nivel carbón/pedernal). Se mejora rodeándola de 8 del siguiente material: Pedernal (hierro) → Cobre (cobre, prismarina, redstone) → Hierro (oro, lapis) → Oro (diamante, esmeralda, plomo) → Esmeralda → Diamante → Netherita (en la mesa de herrería). Cada nivel multiplica lo que sale: x0.75, x1, x1.25, x1.5, x2, x2.5, x3, x4.",
+   "como_conseguir": "Mesa normal.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "SPS",
+     "PSP",
+     "SPS"
+    ],
+    "clave": {
+     "S": "minecraft:string",
+     "P": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:string_mesh",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:steel_ingot",
+   "nombre": "Lingote de Acero",
+   "que_hace": "EL material de todo UtilityCraft: chips, carcasas, máquinas, cables y mejoras.",
+   "como_conseguir": "Al principio: Acero Bruto de la Forja Primitiva (polvo de hierro + carbón) y lo fundes en un horno. Ya con máquinas: en el Infusor, carbón + lingote de hierro = lingote de acero directo.",
+   "receta": {
+    "tipo": "horno",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "utilitycraft:raw_steel"
+    ],
+    "resultado": {
+     "id": "utilitycraft:steel_ingot",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:chip",
+   "nombre": "Chip",
+   "que_hace": "Componente base de las máquinas. Se sube de nivel: Chip → Chip Básico (oro) → Avanzado (hierro energizado) → Experto (diamante) → Definitivo (netherita). Cada nivel de máquina/generador pide su chip.",
+   "como_conseguir": "En la Mesa de Máquinas (4 aceros + 1 redstone) o, mucho más barato, en el Infusor: 1 Placa de Acero + 2 redstone.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     " S ",
+     "SRS",
+     " S "
+    ],
+    "clave": {
+     "S": "utilitycraft:steel_ingot",
+     "R": "minecraft:redstone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:chip",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:basic_chip",
+   "nombre": "Chip Básico",
+   "que_hace": "El chip de las máquinas y generadores básicos (Horno Generador, Panel Solar, Batería, Infusor, Incinerador...).",
+   "como_conseguir": "Mesa de Máquinas, o en el Infusor: Chip + 2 Polvos de Oro.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "RGR",
+     "GCG",
+     "RGR"
+    ],
+    "clave": {
+     "R": "minecraft:redstone",
+     "G": "minecraft:gold_ingot",
+     "C": "utilitycraft:chip"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:basic_chip",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:energized_iron_ingot",
+   "nombre": "Lingote de Hierro Energizado",
+   "que_hace": "Material de nivel Avanzado: sus placas y el Chip Avanzado.",
+   "como_conseguir": "Infusor: 4 redstone (catalizador) + 1 lingote de hierro. También fundiendo Polvo de Hierro Energizado.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:redstone x4 (catalizador)",
+     "minecraft:iron_ingot"
+    ],
+    "resultado": {
+     "id": "utilitycraft:energized_iron_ingot",
+     "cantidad": 1
+    },
+    "estacion": "Infusor (utilitycraft:infuser)"
+   }
+  },
+  {
+   "id": "utilitycraft:base_upgrade",
+   "nombre": "Mejora Base",
+   "que_hace": "No hace nada sola: es la base para craftear todas las mejoras (velocidad, energía, rango, filtro, daño, cantidad).",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "SLS",
+     "RGR",
+     "SRS"
+    ],
+    "clave": {
+     "S": "utilitycraft:steel_ingot",
+     "L": "minecraft:iron_ingot",
+     "R": "minecraft:redstone",
+     "G": "minecraft:gold_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:base_upgrade",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:speed_upgrade",
+   "nombre": "Mejora de Velocidad",
+   "que_hace": "Se mete en la ranura de mejoras de la máquina; se apilan hasta 8. Con 1 va 25% más rápido... con 8 va 10 veces más rápido, PERO cada operación gasta lo mismo de más en energía (x10). Combínala con Mejoras de Energía.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "SDS",
+     "RBR",
+     "SIS"
+    ],
+    "clave": {
+     "S": "utilitycraft:steel_plate",
+     "D": "utilitycraft:emerald_dust",
+     "R": "minecraft:redstone_block",
+     "B": "utilitycraft:base_upgrade",
+     "I": "minecraft:emerald_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:speed_upgrade",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:energy_upgrade",
+   "nombre": "Mejora de Energía",
+   "que_hace": "Baja lo que gasta la máquina por operación; se apilan hasta 8 (con 8 rinde x20). Con 8 de velocidad + 8 de energía la máquina va 10 veces más rápido gastando la mitad por item.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "SDS",
+     "DBD",
+     "SRS"
+    ],
+    "clave": {
+     "S": "utilitycraft:steel_plate",
+     "D": "utilitycraft:diamond_dust",
+     "B": "utilitycraft:base_upgrade",
+     "R": "minecraft:redstone_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:energy_upgrade",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:filter_upgrade",
+   "nombre": "Mejora de Filtro",
+   "que_hace": "Se pone en Exportadores, Importadores y Tolvas Mecánicas para filtrar qué items pasan (lista blanca o lista negra, se agregan con el item en la mano desde el menú). Sin filtro no puedes agregar items a la lista.",
+   "como_conseguir": "Mesa de Máquinas. (La Mejora de Rango sale igual pero con placas de acero, tinte azul y oro: agranda el Cosechador, la Tolva del Ender y el Centro de Destinos.)",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "RCR",
+     "SBS",
+     "RHR"
+    ],
+    "clave": {
+     "R": "minecraft:redstone",
+     "C": "minecraft:comparator",
+     "S": "utilitycraft:steel_ingot",
+     "B": "utilitycraft:base_upgrade",
+     "H": "minecraft:hopper"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:filter_upgrade",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:wrench",
+   "nombre": "Llave Inglesa",
+   "que_hace": "Clic en un tubo: prende/apaga la conexión de esa cara. Clic en un generador: elige cómo reparte la energía (más cercano, más lejano o rotativo). Clic en Transmisor/Receptor: canales de color. Agachado + clic en una máquina: la gira.",
+   "como_conseguir": "Mesa normal.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " R",
+     " IR",
+     "I"
+    ],
+    "clave": {
+     "R": "minecraft:redstone",
+     "I": "minecraft:iron_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:wrench",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:settings",
+   "nombre": "Configuración",
+   "que_hace": "Abre los ajustes de UtilityCraft: velocidad de refresco de las máquinas (Rápido/Normal/Bajo, es para TODO el server) y el Auto-rellenado de la mano (solo para ti).",
+   "como_conseguir": "Mesa de Máquinas: 1 lingote de acero.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "I"
+    ],
+    "clave": {
+     "I": "utilitycraft:steel_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:settings",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:drill",
+   "nombre": "Taladro de Mano",
+   "que_hace": "Pico/pala/hacha en uno que al romper un bloque rompe también todo un CUBO de 3x3x3 alrededor (el Pesado, un cubo de 5x5x5). Rompe casi todo menos bedrock, barreras y portales.",
+   "como_conseguir": "Mesa normal (no necesita máquinas). El Pesado: mismo patrón con diamantes, bloque de diamante y un Taladro en el centro.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " ZX",
+     "ASZ",
+     "DA"
+    ],
+    "clave": {
+     "Z": "minecraft:iron_ingot",
+     "X": "minecraft:iron_block",
+     "A": "minecraft:repeater",
+     "S": "minecraft:amethyst_block",
+     "D": "minecraft:redstone_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:drill",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:lucky_pickaxe_item",
+   "nombre": "Pico de la Suerte",
+   "que_hace": "Al tenerlo en la mano se convierte en un pico con Fortuna V (más que el máximo normal). Hay también Espada de la Suerte (Saqueo V) y Caña de la Suerte (Suerte Marina V + Atracción V).",
+   "como_conseguir": "Mesa normal: 4 esmeraldas, 1 bloque de oro y 2 palos.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "EEO",
+     " SE",
+     "S E"
+    ],
+    "clave": {
+     "E": "minecraft:emerald",
+     "O": "minecraft:gold_block",
+     "S": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:lucky_pickaxe_item",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "bloques": [
+  {
+   "id": "utilitycraft:sieve",
+   "nombre": "Tamiz",
+   "que_hace": "Ponle una malla (clic con ella) y luego mete grava, tierra, arena, arena de almas o bloques triturados: suelta trozos de mineral (4 trozos = 1 bloque de mineral), fragmentos de diamante/esmeralda (4 = 1 gema), redstone, lapis, semillas, arcilla y más. Hasta 25 tamices juntos (5x5) trabajan a la vez.",
+   "como_conseguir": "Mesa normal.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "P P",
+     "PSP",
+     "A A"
+    ],
+    "clave": {
+     "P": "minecraft:planks",
+     "S": "minecraft:wooden_slab",
+     "A": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:sieve",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:primitive_forge",
+   "nombre": "Forja Primitiva",
+   "que_hace": "Tu primera fábrica de acero. Pon 8 bloques en un cubo de 2x2x2 y se arma sola (el último que pongas decide el frente). Arriba: Polvo de Hierro + carbón (o carbón vegetal o sus polvos); abajo: combustible. Hace hasta 4 Aceros Brutos cada 8 s. Con un solo ingrediente funciona como horno rápido (4 items en 2 s).",
+   "como_conseguir": "Mesa normal; la receta da 4, así que hazla 2 veces.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "BCB",
+     "C C",
+     "BSB"
+    ],
+    "clave": {
+     "B": "minecraft:brick",
+     "C": "minecraft:clay_ball",
+     "S": "minecraft:mud_brick_slab"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:primitive_forge",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:workbench",
+   "nombre": "Mesa de Máquinas",
+   "que_hace": "Mesa de crafteo especial: TODAS las máquinas, generadores, chips, tubos, mejoras y hasta los elevadores de UtilityCraft se craftean aquí, no en la mesa normal.",
+   "como_conseguir": "Mesa normal: 4 hierro, 1 cobre, 1 lingote de acero y 1 bloque de acero (10 aceros en total).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ICI",
+     " S ",
+     "IBI"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "C": "minecraft:copper_ingot",
+     "S": "utilitycraft:steel_ingot",
+     "B": "utilitycraft:steel_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:workbench",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:machine_case",
+   "nombre": "Carcasa de Máquina",
+   "que_hace": "El 'chasis' que va en el centro de casi todas las máquinas.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "SIS",
+     "GRG",
+     "SIS"
+    ],
+    "clave": {
+     "S": "utilitycraft:steel_ingot",
+     "I": "minecraft:iron_ingot",
+     "G": "minecraft:gold_ingot",
+     "R": "minecraft:redstone_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:machine_case",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:cobble_gen_0",
+   "nombre": "Generador de Adoquín (Nivel I)",
+   "que_hace": "Hace adoquín solo, sin agua ni lava: 0.25 por segundo. Lo empuja al cofre o máquina pegado por su lado de salida; si no hay, lo guarda adentro (hasta un stack) y lo sacas tocándolo con la mano vacía. Se sube de nivel rodeándolo de 8 hierros (0.5/s), oros (1/s), esmeraldas (2/s), diamantes (4/s) y fragmentos de netherita (20/s).",
+   "como_conseguir": "Mesa normal; te regresa las 2 cubetas.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "MOM",
+     "WCL",
+     "MOM"
+    ],
+    "clave": {
+     "M": "minecraft:copper_ingot",
+     "O": "minecraft:obsidian",
+     "W": "minecraft:water_bucket",
+     "C": "minecraft:glass",
+     "L": "minecraft:lava_bucket"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:cobble_gen_0",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "utilitycraft:basic_furnator",
+   "nombre": "Horno Generador Básico",
+   "que_hace": "Tu primer generador: quema combustible y da 40 DE/t (guarda hasta 64,000 DE). Un carbón = 8,000 DE (10 segundos), un bloque de carbón = 80,000, un tronco o tablas = 1,500, una vara de blaze = 12,000. Sube a Avanzado (160), Experto (640) y Definitivo (4,000 DE/t).",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "AEA",
+     "EBE",
+     "CDC"
+    ],
+    "clave": {
+     "A": "utilitycraft:steel_ingot",
+     "E": "utilitycraft:basic_chip",
+     "B": "minecraft:blast_furnace",
+     "C": "minecraft:iron_ingot",
+     "D": "minecraft:redstone_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:basic_furnator",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:basic_solar_panel",
+   "nombre": "Panel Solar Básico",
+   "que_hace": "Energía gratis de día: sube desde el amanecer, llega a 12 DE/t al mediodía y baja a 0 al atardecer (de noche nada). No revisa si ve el cielo. Niveles: 48, 192 y 1,200 DE/t.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "AEA",
+     "ECE",
+     "CDC"
+    ],
+    "clave": {
+     "A": "utilitycraft:steel_ingot",
+     "E": "utilitycraft:basic_chip",
+     "C": "minecraft:gold_ingot",
+     "D": "minecraft:redstone_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:basic_solar_panel",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:basic_magmator",
+   "nombre": "Magmador Básico",
+   "que_hace": "Quema lava de su tanque: cada mB da 100 DE (una cubeta = 100,000 DE) a 50 DE/t. Niveles: 200, 800 y 5,000 DE/t. Junto con la Cámara Magmática es la mejor energía del addon.",
+   "como_conseguir": "Mesa de Máquinas (necesita placas de la Prensa y un Tanque de Líquidos Básico).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "GDG",
+     "EBE",
+     "SES"
+    ],
+    "clave": {
+     "G": "utilitycraft:gold_plate",
+     "D": "utilitycraft:basic_fluid_tank",
+     "E": "utilitycraft:basic_chip",
+     "B": "minecraft:furnace",
+     "S": "utilitycraft:steel_plate"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:basic_magmator",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:basic_battery",
+   "nombre": "Batería Básica",
+   "que_hace": "Guarda 256,000 DE y la reparte sola a su red (100 DE/t). Avanzada 1.02 M (400 DE/t), Experta 4.1 M (1,600), Definitiva 25.6 M (10,000).",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "CAC",
+     "ABA",
+     "CDC"
+    ],
+    "clave": {
+     "C": "utilitycraft:basic_chip",
+     "A": "minecraft:redstone",
+     "B": "minecraft:redstone_block",
+     "D": "utilitycraft:gold_dust"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:basic_battery",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:energy_cable",
+   "nombre": "Cable de Energía",
+   "que_hace": "Une generadores, baterías y máquinas en una red. No tiene límite de largo ni pierde energía; con la Llave puedes apagar caras para que no se conecte a algo.",
+   "como_conseguir": "Mesa de Máquinas, sale de a 8 (pepitas de acero = 1 lingote en la mesa; las de cobre son vanilla).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "SRS",
+     "CCC",
+     "SRS"
+    ],
+    "clave": {
+     "S": "utilitycraft:steel_nugget",
+     "R": "minecraft:redstone",
+     "C": "minecraft:copper_nugget"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:energy_cable",
+     "cantidad": 8
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:crusher",
+   "nombre": "Triturador",
+   "que_hace": "DUPLICA minerales: mena o mineral crudo de hierro/oro/cobre → 2 polvos (fúndelos), carbón → 4, lapis y redstone → 8, cuarzo → 6, diamante/esmeralda → 2 gemas, escombros ancestrales → 2 polvos de netherita. También muele bloques (adoquín → grava → tierra → arena). 800 DE por item (2 s sin mejoras).",
+   "como_conseguir": "Mesa de Máquinas (lleva un Martillo de Hierro de UtilityCraft).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "SHS",
+     "IMI",
+     "SRS"
+    ],
+    "clave": {
+     "S": "minecraft:redstone",
+     "H": "utilitycraft:iron_hammer",
+     "I": "utilitycraft:chip",
+     "M": "utilitycraft:machine_case",
+     "R": "minecraft:gold_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:crusher",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:electro_press",
+   "nombre": "Prensa Electro",
+   "que_hace": "Hace placas (1 lingote = 1 placa de hierro, oro, cobre, acero, hierro energizado, plomo o netherita), arma menas con 4 trozos y comprime bloques de 9 en 9. Las placas se piden para casi todo lo de nivel 2 en adelante.",
+   "como_conseguir": "Mesa de Máquinas (el adoquín comprimido = 9 adoquines en la mesa normal).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "PAP",
+     "CBC",
+     "PRP"
+    ],
+    "clave": {
+     "P": "minecraft:redstone",
+     "A": "minecraft:piston",
+     "C": "utilitycraft:chip",
+     "B": "utilitycraft:machine_case",
+     "R": "utilitycraft:compressed_cobblestone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:electro_press",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:infuser",
+   "nombre": "Infusor",
+   "que_hace": "Mezcla un catalizador con un item: carbón + lingote de hierro = acero, 4 redstone + hierro = hierro energizado, chips más baratos, 4 polvos de fragmento de netherita + 1 lingote de oro = lingote de netherita, polvo de blaze + perla = ojo de ender, oro en polvo + zanahoria/manzana/sandía = versiones doradas, y bloques decorativos. 1,600 DE por operación.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "RSR",
+     "CMC",
+     "RDR"
+    ],
+    "clave": {
+     "R": "minecraft:redstone",
+     "S": "minecraft:lapis_lazuli",
+     "C": "utilitycraft:basic_chip",
+     "M": "utilitycraft:machine_case",
+     "D": "minecraft:redstone_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:infuser",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:incinerator",
+   "nombre": "Incinerador",
+   "que_hace": "Horno eléctrico: funde cualquier receta de horno con energía en vez de carbón (800 DE por item). Ideal detrás del Triturador para fundir los polvos.",
+   "como_conseguir": "Mesa de Máquinas (necesita placas de oro de la Prensa).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "PAP",
+     "CBC",
+     "PRP"
+    ],
+    "clave": {
+     "P": "utilitycraft:gold_plate",
+     "A": "minecraft:blast_furnace",
+     "C": "utilitycraft:basic_chip",
+     "B": "utilitycraft:machine_case",
+     "R": "minecraft:redstone_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:incinerator",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:magmatic_chamber",
+   "nombre": "Cámara Magmática",
+   "que_hace": "Derrite cosas en lava: infiedra o magma = 1,000 mB (una cubeta) por bloque; adoquín, piedra, diorita, granito o piedra negra = 250 mB. Gasta 8,000 DE por bloque, pero esa cubeta en un Magmador da 100,000 DE: es energía casi gratis.",
+   "como_conseguir": "Mesa de Máquinas (pide una placa de netherita).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "CAC",
+     "EBE",
+     "FDF"
+    ],
+    "clave": {
+     "C": "utilitycraft:gold_plate",
+     "A": "utilitycraft:copper_plate",
+     "E": "utilitycraft:advanced_chip",
+     "B": "utilitycraft:machine_case",
+     "F": "minecraft:redstone_block",
+     "D": "utilitycraft:netherite_plate"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:magmatic_chamber",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:item_exporter",
+   "nombre": "Exportador de Objetos",
+   "que_hace": "Se pega a un cofre o máquina y SACA items de ahí hacia la red de conductos. Menú (clic): prender/apagar, modo (más cercano, más lejano, rotativo) y filtro (con Mejora de Filtro). Acepta hasta 4 Mejoras de Velocidad (más items por vez).",
+   "como_conseguir": "Mesa de Máquinas: 4 conductos + 1 tolva.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     " S",
+     "SHS",
+     " S"
+    ],
+    "clave": {
+     "S": "utilitycraft:item_conduit",
+     "H": "minecraft:hopper"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:item_exporter",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:item_conduit",
+   "nombre": "Conducto de Items (Verde)",
+   "que_hace": "El tubo que lleva los items del Exportador a los cofres/máquinas conectados. Hay 5 colores (verde, azul, morado, rojo, amarillo; se cambian en la mesa con un tinte) y los de distinto color NO se conectan entre sí: así puedes tener dos redes pegadas.",
+   "como_conseguir": "Mesa de Máquinas, sale de a 8.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "SSS",
+     "GCG",
+     "SSS"
+    ],
+    "clave": {
+     "S": "utilitycraft:steel_nugget",
+     "G": "minecraft:glass",
+     "C": "minecraft:chest"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:item_conduit",
+     "cantidad": 8
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:item_importer",
+   "nombre": "Importador de Objetos",
+   "que_hace": "Va entre el conducto y un cofre/máquina de destino y decide qué entra ahí (con Mejora de Filtro: lista blanca o negra). Así armas tu clasificador: cada cofre con su importador filtrado.",
+   "como_conseguir": "Mesa de Máquinas: 4 conductos + 1 tolva.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     " S",
+     "SSS",
+     " H"
+    ],
+    "clave": {
+     "S": "utilitycraft:item_conduit",
+     "H": "minecraft:hopper"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:item_importer",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:harvester",
+   "nombre": "Cosechador",
+   "que_hace": "Cosecha los cultivos maduros del área a la que apunta y los deja replantados (sin romper la planta). Base 3x3; cada Mejora de Rango lo agranda (5x5, 7x7, 9x9) y la 4ª hace que guarde la cosecha adentro en vez de tirarla al suelo. 100 DE por cosecha.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "PAP",
+     "CBC",
+     "PRP"
+    ],
+    "clave": {
+     "P": "utilitycraft:gold_plate",
+     "A": "minecraft:iron_hoe",
+     "C": "utilitycraft:advanced_chip",
+     "B": "utilitycraft:machine_case",
+     "R": "minecraft:redstone_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:harvester",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:waycenter",
+   "nombre": "Centro de Destinos",
+   "que_hace": "Teletransporte propio de UtilityCraft. Pones Alfombras de Destino donde quieras, vinculas un Chip de Destino a cada alfombra (le pones nombre), registras el chip en el Centro y desde su menú viajas. Cuesta niveles de XP: 1 nivel por cada 1,000 bloques (+2 si es al Nether, +5 al End; entre dimensiones la distancia cuenta x8). Alcance base 1,000 bloques; con Mejoras de Rango 2,500 / 5,000 / 10,000 / 25,000 / ilimitado y descuento 5/15/25/50/100%. Sin mejoras solo puedes registrar alfombras a menos de 1,000 bloques del Centro (y esos viajes salen gratis). Tocando una alfombra sin chip en la mano regresas a su Centro, también gratis.",
+   "como_conseguir": "Mesa de Máquinas (lleva fragmento de eco y chips expertos). Alfombra: ojo de ender + chip experto + 2 placas de acero. Chip de Destino: 4 lapis + 4 polvos de perla de ender + Mejora Base.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "CAC",
+     "EBE",
+     "FDF"
+    ],
+    "clave": {
+     "C": "minecraft:ender_eye",
+     "A": "minecraft:echo_shard",
+     "E": "utilitycraft:expert_chip",
+     "B": "utilitycraft:machine_case",
+     "F": "minecraft:lapis_block",
+     "D": "utilitycraft:diamond_dust"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:waycenter",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:elevator",
+   "nombre": "Elevador",
+   "que_hace": "Elevador propio de UtilityCraft (aparte del de OpenBlocks): parado encima, salta para subir o agáchate para bajar al siguiente elevador del mismo color en la columna, sin límite de distancia. También clic para subir y agachado + clic para bajar. Hay 16 colores.",
+   "como_conseguir": "Mesa de Máquinas (no la normal): 8 lanas de un color + 1 perla.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "WWW",
+     "WEW",
+     "WWW"
+    ],
+    "clave": {
+     "W": "minecraft:white_wool",
+     "E": "minecraft:ender_pearl"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:elevator",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:mechanical_spawner",
+   "nombre": "Generador de Mobs Mecánico",
+   "que_hace": "Spawner que fabricas tú: dale una Esencia del mob (clic con ella) y cada 25-35 s saca mobs normales de ese tipo encima (con Mejoras de Cantidad, más). No usa energía. Se prende/apaga con la mano vacía. Con una botella vacía recuperas la esencia.",
+   "como_conseguir": "Mesa de Máquinas: lleva un Núcleo Generador (bloque de diamante + 4 arena de almas + 4 bloques de redstone). La esencia: craftea un Recipiente de Esencia (lapis, arena y tierra de almas, botella), úsalo en un mob (ese mob desaparece) y mata mobs de ese tipo con el recipiente en la segunda mano (cada muerte suma 1-5%).",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     "ODO",
+     "ICI",
+     "OIO"
+    ],
+    "clave": {
+     "O": "minecraft:crying_obsidian",
+     "D": "minecraft:diamond",
+     "I": "minecraft:iron_bars",
+     "C": "utilitycraft:spawner_core"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:mechanical_spawner",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  },
+  {
+   "id": "utilitycraft:mob_grinder",
+   "nombre": "Triturador de Mobs",
+   "que_hace": "Le pega a todos los mobs (no jugadores) que estén muy cerca (0.5 a 2.5 bloques según el rango). Con la mano vacía abres su menú: prender, rango y nivel de daño (necesita Mejoras de Daño/Rango). Los mobs mueren como si los hubiera matado el jugador más cercano, así que sueltan su botín. El Imán de Experiencia junta la XP.",
+   "como_conseguir": "Mesa de Máquinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": [
+     " I",
+     "SRS",
+     "CCC"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "S": "minecraft:iron_sword",
+     "R": "minecraft:redstone_block",
+     "C": "minecraft:cobblestone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "utilitycraft:mob_grinder",
+     "cantidad": 1
+    },
+    "estacion": "Mesa de Máquinas (utilitycraft:workbench)"
+   }
+  }
+ ],
+ "progresion": [
+  "Etapa 0 (opcional, los primeros días): Martillo + Cuchillo de Pedernal + Tamiz con Malla de Hilo. Aquí puedes minar normal, así que el tamiz es un extra: sirve para sacar arcilla, redstone, cobre, prismarina y, con Malla de Oro o mejor, diamantes y esmeraldas de la grava. El martillo convierte adoquín → grava → tierra → arena para alimentarlo.",
+  "Etapa 1 - Acero: Forja Primitiva (cubo de 8 bloques). Polvo de hierro + carbón = Acero Bruto, 4 cada 8 segundos; al horno = Lingote de Acero. Junta unos 40: la Mesa de Máquinas pide 10, el primer generador unos 14 y el Triturador unos 12. Consejo: el Bloque de Acero Bruto también se funde entero en el horno.",
+  "Etapa 2 - Mesa de Máquinas: la llave de todo. Ahí salen Carcasa de Máquina, Chips, generadores, máquinas, cables y mejoras.",
+  "Etapa 3 - Primera energía y ore doubling: Horno Generador Básico (40 DE/t, quema carbón o madera) + Triturador pegado. Un carbón alcanza para triturar unos 10 minerales y cada mineral crudo da 2 polvos. Funde los polvos en un horno normal o en la forja.",
+  "Etapa 4 - Procesado: Prensa Electro (placas, la piden casi todas las recetas de nivel 2), Infusor (acero directo con carbón + lingote, hierro energizado, chips mucho más baratos) e Incinerador (horno eléctrico). Una Batería Básica para guardar lo que sobra. Un generador básico alimenta unas 2 máquinas básicas.",
+  "Etapa 5 - Logística: Cables de Energía, Exportadores + Conductos + Importadores con Mejoras de Filtro para mover y clasificar items solos, Tolva Mecánica / Elevador Mecánico / Tolva del Ender, y la Herramienta de Copiar/Pegar para copiar configuraciones. Empieza a meter Mejoras de Velocidad y de Energía (hasta 8 de cada una por máquina).",
+  "Etapa 6 - Energía en serio: Cámara Magmática (infiedra → lava) + Magmador (lava → 100,000 DE por cubeta) es la combinación más fuerte; súmale Paneles Solares (de día) y Turbinas Eólicas (mejor muy alto y con tormenta). Sube generadores de nivel: Básico → Avanzado (hierro energizado) → Experto (diamante) → Definitivo (netherita); cada nivel produce unas 4 veces más. Para llevar energía lejos: Transmisor + Receptor inalámbricos (32 a 512 bloques).",
+  "Etapa 7 - Automatización: Tamiz Automático, Cosechador, Pescador Automático (agua o Barril de Agua a un bloque), Rompe Bloques + Colocador de Bloques con un Generador de Adoquín, Digitalizador + Ensamblador (guardas una receta en un Plano y la craftea sola), Yunque de Inducción (repara herramientas con energía) y Condensador de Experiencia (banco de XP).",
+  "Etapa 8 - Endgame (todo opcional): Centro de Destinos (teletransporte con XP), granja de mobs (Generador de Mobs Mecánico + Triturador de Mobs + Imán de XP), cultivos de recursos (Semilla Base + materiales, en suelos Amarillo/Rojo/Azul/Negro según el nivel) y el Sintetizador de Semillas, Relojes Aceleradores en un Pedestal para que todo crezca rápido. La química (Electrolizador, Convertidor Químico, Generador de Gas, uranio) es para clavados."
+ ],
+ "mecanicas": [
+  "Energía: se mide en DE (Dorios Energy) por tick; 20 ticks = 1 segundo. Así que 40 DE/t son 800 DE por segundo.",
+  "Generadores (Básico / Avanzado / Experto / Definitivo): Horno Generador 40 / 160 / 640 / 4,000 DE/t con combustible sólido; Magmador 50 / 200 / 800 / 5,000 con lava (1 mB = 100 DE); Panel Solar 12 / 48 / 192 / 1,200 solo de día (pico al mediodía); Termogenerador 20 / 80 / 320 / 2,000 con agua (1 mB por cada DE) y algo caliente justo abajo; Turbina Eólica 8 / 32 / 128 / 800 a la altura del mar.",
+  "Termogenerador: lo que pongas debajo multiplica: Núcleo de Blaze x1.5, lava x1, fuego/antorcha/fogata de almas x0.75, fuego, fogata o magma x0.5, antorcha x0.25. Sin agua en su tanque no jala.",
+  "Turbina Eólica: base en Y 63; gana 12.5% por cada 16 bloques más arriba (máximo x2, la Definitiva x2.5) y pierde 12.5% por cada 8 abajo; debajo de Y 20 no jala. Con lluvia x1.5 y con tormenta x2.25. No necesita cielo abierto.",
+  "Combustibles del Horno Generador: carbón o carbón vegetal 8,000 DE; bloque de carbón 80,000; vara de blaze 12,000; bloque de alga seca 20,000; bola de lava 100,000; tronco, tablas, escaleras o cercas 1,500; palo, hojas o retoño 500. Los bloques de carbón comprimidos valen muchísimo (hasta 800 millones).",
+  "Cómo se mueve la energía: una máquina pegada a un generador o batería ya recibe; si no, únelos con Cable de Energía (sin límite de largo). Las baterías guardan y reparten solas. El generador reparte por 'más cercano', 'más lejano' o 'rotativo' (lo cambias con la Llave). Para distancias largas: Transmisor y Receptor con los mismos 3 canales de color (Llave): alcance 32 / 64 / 128 / 512 bloques y 1k / 4k / 16k / 100k DE/t según el nivel.",
+  "Cada máquina tiene un costo por operación y una velocidad: Triturador, Prensa e Incinerador 800 DE por item a 20 DE/t (2 s); Infusor 1,600 a 40 DE/t (2 s); Tamiz Automático y Pescador 6,400 a 40 DE/t (8 s); Rompe y Colocador de Bloques 200 (2 s); Cosechador 100 (5 s); Cámara Magmática 8,000 (10 s); Yunque de Inducción 10 DE por punto de durabilidad; Sintetizador de Semillas hasta 1 millón de DE por cosecha en semillas nivel IV.",
+  "Mejoras: se meten en la ranura de mejoras de cada máquina (ver panel 'Mejoras' en su interfaz) y se apilan hasta 8. Velocidad: x1.25, x1.75, x2.5, x3.5, x4.75, x6.25, x8, x10, pero cada item cuesta proporcionalmente más energía. Energía: rinde x1.25 hasta x20. Rango: agranda el área (Cosechador, Tolva del Ender, Centro de Destinos). Filtro: para tubos y tolvas.",
+  "Interfaz de máquina: al tocarla se abre con paneles de Información, Recetas, Mejoras y Configuración de Entrada/Salida por cara (por dónde entran y salen items, líquidos y gases). La mayoría manda lo que produce hacia el frente.",
+  "Items solos: Exportador pegado al cofre/máquina de origen → Conductos → Importador (opcional, con filtro) → cofre/máquina destino. Colores distintos de conducto = redes separadas. Las Tolvas Mecánicas (pueden filtrar y sacar de vagonetas), el Elevador Mecánico (sube items) y la Tolva del Ender (aspira items del suelo en un radio) también ayudan.",
+  "Procesado de minerales: Triturador (crudo/mena → 2 polvos) → horno, forja o Incinerador. Lapis y redstone salen x8, carbón x4, cuarzo x6. Netherita: 2 escombros ancestrales → 4 polvos de fragmento → en el Infusor con 1 lingote de oro = 1 lingote de netherita (en vanilla son 4 escombros + 4 oros).",
+  "Tamiz: la malla decide qué puede salir (nivel) y cuánto (multiplicador). Grava: carbón, pedernal, hierro, estalactita; con Malla de Hierro oro y lapis; con Malla de Oro o mejor diamante, esmeralda y plomo. Arena: cobre, redstone, arcilla, pólvora, polvo de blaze, prismarina. Infiedra triturada: cuarzo, oro y (Malla de Esmeralda o mejor) escombros ancestrales. Los bloques comprimidos se tamizan 9 de golpe.",
+  "Romper una máquina con pico la suelta como item y guarda su energía para cuando la vuelvas a poner. Nadie es 'dueño' de nada: cualquiera puede abrir, usar o romper cualquier máquina.",
+  "Elevador de UtilityCraft: te lleva al siguiente del MISMO color en la columna, sin límite de distancia. En el Nether, al usarlo con clic hay 10% de que te prenda fuego un segundo.",
+  "Centro de Destinos: el viaje cuesta niveles de experiencia (no Pines): 1 nivel por cada 1,000 bloques completos, así que a menos de 1,000 bloques es gratis. Sin Mejoras de Rango solo acepta alfombras a menos de 1,000 bloques.",
+  "Auto-rellenado: cuando se te acaba el bloque o la comida que traes en la mano, UtilityCraft te pone otro igual de tu inventario. Viene prendido para todos; se apaga con el item Configuración."
+ ],
+ "tips": [
+  "Bloque de hierro crudo (9 crudos) al horno = bloque de hierro: 9 lingotes por un solo 'cocinado' y gastas 9 veces menos carbón. Lo mismo con oro y cobre.",
+  "Hazte los chips en el Infusor: 1 Placa de Acero + 2 redstone = Chip (en la Mesa cuesta 4 aceros), y Chip + 2 polvos de oro = Chip Básico (en la Mesa cuesta 4 oros y 4 redstone).",
+  "Ya con Infusor olvídate de la forja: carbón + lingote de hierro = lingote de acero al instante.",
+  "Energía casi infinita: Cámara Magmática con infiedra (1 bloque = 1 cubeta de lava) conectada a un Magmador. Cada bloque de infiedra rinde unos 92,000 DE netos.",
+  "El Panel Solar no checa si ve el cielo: lo puedes esconder bajo techo para que no afee tu base (pero de noche no da nada; ponle batería).",
+  "La turbina rinde el doble a unos 128 bloques arriba del mar (Y 191) y todavía más con tormenta.",
+  "Recetas de regalo en la mesa normal: 8 troncos = 4 cofres, 2 troncos = 16 palos, tolva con 5 hierros y 2 troncos (sin cofre), 3 trigos = pan, 4 carnes podridas = Cuero Crudo (al horno = cuero), 9 pedernales = bloque.",
+  "Llamarada (2 papel + carbón + pedernal = 8): junta una con un mineral crudo o un tronco en la mesa y te da el lingote o el carbón vegetal al instante, sin horno.",
+  "Barril de Agua (corazón del mar, ojo de ender, barril...) es una fuente de agua infinita para el Termogenerador y el Pescador Automático.",
+  "Asfalto (grava, arena y adoquín, salen 8): te hace caminar más rápido; perfecto para caminos.",
+  "Condensador de Experiencia: guarda hasta 256,000 mB de XP y retiras niveles exactos cuando quieras (para encantar o para el Centro de Destinos).",
+  "Pico Fundidor (2 magma, cubeta de lava, pico de hierro, vara de blaze): los minerales sueltan lingotes directo.",
+  "Los Paxels juntan pico, hacha y pala; los AIOT además espada y azada (clic derecho ara 3x3 y cosecha; agachado + clic hace camino).",
+  "Si una máquina no avanza, abre su panel de Información: dice si le falta energía, si el combustible no sirve o si la salida está llena."
+ ],
+ "ojo": [
+  "El Taladro de Mano rompe un CUBO de 3x3x3 (el Pesado 5x5x5, hasta 125 bloques de un golpe) y se lleva todo menos bedrock, barreras y portales: obsidiana, cofres, construcciones ajenas. Úsalo solo en tu mina, nunca cerca de bases.",
+  "Dinamita y Bomba (se lanzan) SÍ rompen bloques (la dinamita como un TNT); la Granada no. Regla del server: nada de explosivos contra bases ajenas.",
+  "No hay candados: cualquiera puede abrir, vaciar o romper tus máquinas, y un Exportador pegado a tu cofre puede vaciarlo. Los destinos del Centro de Destinos los ve y usa cualquiera que lo toque.",
+  "El item Configuración cambia la velocidad de las máquinas de TODO el server (viene en 'Rápido', que es lo normal). Si alguien lo pone en 'Normal' o 'Bajo', las máquinas de todos trabajan más lento cuando nadie las está viendo. No le muevan sin avisar.",
+  "El Generador de Mobs Mecánico no tiene límite: si no tienes un Triturador de Mobs abajo, los mobs se acumulan (y los creepers explotan). Apágalo cuando no estés.",
+  "El Triturador de Mobs le pega a cualquier mob cerca: mascotas, aldeanos y animales de otros también. Y el Recipiente de Esencia borra al mob que tocas para 'capturarlo'.",
+  "Cada máquina, generador, batería y tanque es un bloque + una entidad invisible con su propio script; los exportadores revisan cada medio segundo. Muchas máquinas = lag para todos: respeten la regla de ~30 máquinas por persona (contando generadores, baterías y spawners).",
+  "Los bloques que rompe el Taladro (los de alrededor), el Rompe Bloques o el Cosechador no cuentan para la misión diaria de 'romper', ni lo que pone el Colocador para la de 'poner': solo lo que haces tú a mano.",
+  "Hay dos 'Martillos' distintos en el server: el de Capytator (rompe en área, receta de 5 materiales + 2 palos) y el de UtilityCraft (convierte bloques; lleva un bloque arriba al centro). El premio de misiones es el de Capytator.",
+  "UtilityCraft trae sus propios elevadores (8 lanas + perla, pero en la Mesa de Máquinas) y su propio teletransporte; no se mezclan con los de OpenBlocks ni con las Waystones.",
+  "Cosas muy chetas que existen: Pico de la Suerte con Fortuna V (4 esmeraldas + 1 bloque de oro), Espada Saqueo V, cultivos que dan tótems, estrellas del Nether y netherita, y Generador de Adoquín de 20 por segundo."
+ ],
+ "conteo": "Unos 270 items de verdad (más ~1,245 items invisibles que solo dibujan las barras de las interfaces), 504 bloques (274 son bloques comprimidos de x1 a x9, 32 cultivos de recursos, 19 máquinas, 37 generadores/baterías/inalámbricos en 4 niveles, 31 tanques —21 creativos—, 38 tubos y cables, 16 elevadores), 1,437 recetas (unas 600 de comprimir/descomprimir y unas 230 extra para la cortadora de piedra), 112 entidades (todas técnicas: máquinas, bonsáis, tanques; ningún mob nuevo) y 3 estructuras que solo sirven para entregar los items de la suerte."
+}

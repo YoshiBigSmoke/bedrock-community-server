@@ -1,0 +1,254 @@
+{
+ "slug": "item-pets",
+ "nombre": "Item Pets",
+ "autor": "Alylica (inspirado en PurpliciousCow)",
+ "categoria": "mascotas",
+ "lema": "Mascotas de bolsillo: ponlas en tu barra y te dan poderes",
+ "resumen": "21 mascotas que viven como item en tu barra rápida. Las pasivas te dan un efecto todo el tiempo (velocidad, supersalto, visión nocturna, trepar paredes...) y las activas se usan como item (teletransporte, dash, rayos X de minerales, saltarse la noche...). Gastan energía y se comen solas su comida de tu inventario.",
+ "empezar": [
+  "Consigue tu primera mascota matando mobs: es más fácil con breezes (1 de 25), ajolotes o camellos (1 de 30) y vexes (1 de 8). Cuando sale una, aparece con partículas y un sonido.",
+  "Ponla en tu barra rápida (los 9 espacios de abajo). Las pasivas funcionan solas, no tienes que traerlas en la mano.",
+  "Para las activas: selecciónala en la mano y úsala (clic derecho / botón \"Activate\" en el cel).",
+  "Lleva su comida en el inventario. La barrita verde del item es su energía; cuando se acaba, se come una sola y se llena.",
+  "Pasa el dedo/mouse sobre la mascota: la descripción (en inglés) te dice qué hace y qué come."
+ ],
+ "items": [
+  {
+   "id": "ip:chicken_pet",
+   "nombre": "Chicken Pet",
+   "que_hace": "Pasiva: funciona sola mientras esté en tu barra rápida. Te da Velocidad I y Caída lenta. Come semillas de trigo: cada semilla dura 3 min 20 s.",
+   "como_conseguir": "1 de cada 100 gallinas que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:slime_pet",
+   "nombre": "Slime Pet",
+   "que_hace": "Pasiva: funciona sola mientras esté en tu barra rápida. Te da Salto VI: brincas altísimo. Come bolas de slime: cada una dura 3 min 20 s.",
+   "como_conseguir": "1 de cada 66 slimes que mates (los chiquitos también cuentan).",
+   "receta": null
+  },
+  {
+   "id": "ip:blaze_pet",
+   "nombre": "Blaze Pet",
+   "que_hace": "Pasiva: funciona sola mientras esté en tu barra rápida. Te da Fuerza I y Resistencia al fuego. Come polvo de blaze: cada uno dura 2 min 30 s.",
+   "como_conseguir": "1 de cada 75 blazes que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:breeze_pet",
+   "nombre": "Breeze Pet",
+   "que_hace": "Pasiva: funciona sola mientras esté en tu barra rápida. Si te agachas estando en el aire, flotas hacia arriba (Levitación). Solo gasta energía mientras flotas. Come varas de breeze: 100 s de flotar por vara.",
+   "como_conseguir": "1 de cada 25 breezes que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:axolotl_pet",
+   "nombre": "Axolotl Pet",
+   "que_hace": "Pasiva: funciona sola mientras esté en tu barra rápida. Cuando te falta vida te cura rapidísimo (hasta 1.5 corazones por segundo). Solo gasta cuando cura, pero tiene poquita energía: cada Diamond Shard da 5 s de curación (unos 7 corazones).",
+   "como_conseguir": "1 de cada 30 ajolotes que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:spider_pet",
+   "nombre": "Spider Pet",
+   "que_hace": "Pasiva: funciona sola mientras esté en tu barra rápida. Trepas paredes: pégate a una pared y mantén saltar. Come carne de res cruda: cada una dura 2 min 30 s (gasta aunque no trepes).",
+   "como_conseguir": "1 de cada 111 arañas que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:squid_pet",
+   "nombre": "Squid Pet",
+   "que_hace": "Pasiva: funciona sola mientras esté en tu barra rápida. Nadas más rápido. Come bacalao crudo: cada uno dura 4 min.",
+   "como_conseguir": "1 de cada 75 calamares que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:glow_squid_pet",
+   "nombre": "Glow Squid Pet",
+   "que_hace": "Pasiva: funciona sola mientras esté en tu barra rápida. Te da Visión nocturna. Come polvo de piedra luminosa: cada uno dura 4 min.",
+   "como_conseguir": "1 de cada 80 calamares brillantes que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:nautilus_pet",
+   "nombre": "Nautilus Pet",
+   "que_hace": "Pasiva: funciona sola mientras esté en tu barra rápida. Respiras bajo el agua. Come pez globo: cada uno dura 5 min.",
+   "como_conseguir": "1 de cada 50 nautilos que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:magma_cube_pet",
+   "nombre": "Magma Cube Pet",
+   "que_hace": "Pasiva: funciona sola mientras esté en tu barra rápida. Te da Resistencia al fuego y te mueves más rápido en la lava. Come bloques de magma: cada uno dura 4 min.",
+   "como_conseguir": "1 de cada 50 cubos de magma que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:wither_pet",
+   "nombre": "Wither Pet",
+   "que_hace": "Pasiva: funciona sola mientras esté en tu barra rápida. Tus golpes le ponen Wither (5 s) a lo que pegues y eres inmune al veneno y al wither. Come Chunk of Coal: cada uno dura 5 min.",
+   "como_conseguir": "La suelta SIEMPRE el Wither (el jefe) al morir.",
+   "receta": null
+  },
+  {
+   "id": "ip:bed_pet",
+   "nombre": "Bed Pet",
+   "que_hace": "Activa: tenla en la mano y úsala (botón \"Activate\" / clic derecho). Se salta la noche para TODO el server (solo en el mundo normal y solo de noche). Cada uso cuesta 1 pluma. Espera de 3 s.",
+   "como_conseguir": "1 de cada 15 cofres de aldea (pueblos nuevos).",
+   "receta": null
+  },
+  {
+   "id": "ip:camel_pet",
+   "nombre": "Camel Pet",
+   "que_hace": "Activa: tenla en la mano y úsala (botón \"Activate\" / clic derecho). Te avienta como un dash hacia donde miras (con caída lenta para aterrizar). 4 dashes por cada cactus. Espera de 1.5 s.",
+   "como_conseguir": "1 de cada 30 camellos que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:creaking_pet",
+   "nombre": "Creaking Pet",
+   "que_hace": "Activa: tenla en la mano y úsala (botón \"Activate\" / clic derecho). Por 3 s casi no te pueden hacer daño y te regeneras, pero no te puedes mover. Cada uso cuesta 1 bloque de resina. Espera de 3 s.",
+   "como_conseguir": "1 de cada 10 creakings (al matarlo o al romper su corazón).",
+   "receta": null
+  },
+  {
+   "id": "ip:creeper_pet",
+   "nombre": "Creeper Pet",
+   "que_hace": "Activa: tenla en la mano y úsala (botón \"Activate\" / clic derecho). Hace una explosión como de TNT donde estás parado (a ti no te lastima). Cada uso cuesta 1 pólvora. Espera de 3 s.",
+   "como_conseguir": "1 de cada 100 creepers que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:enderman_pet",
+   "nombre": "Enderman Pet",
+   "que_hace": "Activa: tenla en la mano y úsala (botón \"Activate\" / clic derecho). Te teletransporta al bloque que estás viendo (hasta 77 bloques). Cada uso cuesta 1 Chunk of Obsidian. Espera de 3 s.",
+   "como_conseguir": "1 de cada 66 endermans que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:ghast_pet",
+   "nombre": "Ghast Pet",
+   "que_hace": "Activa: tenla en la mano y úsala (botón \"Activate\" / clic derecho). Lanzas una bola de fuego hacia donde miras (6 de daño, explota y prende fuego). 2 disparos por cada carga ígnea. Espera de 2 s.",
+   "como_conseguir": "1 de cada 50 ghasts que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:nightmare_pet",
+   "nombre": "Nightmare Pet",
+   "que_hace": "Activa: tenla en la mano y úsala (botón \"Activate\" / clic derecho). Te da Fuerza II por 7 s, pero también Oscuridad. Cada uso cuesta 1 cadena de hierro. Espera de 5 s.",
+   "como_conseguir": "1 de cada 15 cofres de ciudad antigua (en lo profundo, donde vive el warden).",
+   "receta": null
+  },
+  {
+   "id": "ip:vex_pet",
+   "nombre": "Vex Pet",
+   "que_hace": "Activa: tenla en la mano y úsala (botón \"Activate\" / clic derecho). Te vuelve espectador por 5 segundos: vuelas y atraviesas paredes; luego regresas a tu modo normal donde estés. Cada uso cuesta 1 pepita de hierro. Espera de 3 s (+3 s al terminar).",
+   "como_conseguir": "1 de cada 8 vexes que mates (los invoca el evocador en las raids y mansiones).",
+   "receta": null
+  },
+  {
+   "id": "ip:warden_pet",
+   "nombre": "Warden Pet",
+   "que_hace": "Activa: tenla en la mano y úsala (botón \"Activate\" / clic derecho). Sonar: por unos segundos te marca a través de las paredes todos los minerales a 12 bloques a la redonda (carbón, hierro, oro, diamante, escombros antiguos...). Te ciega un instante. Cada uso cuesta 1 diamante.",
+   "como_conseguir": "La suelta SIEMPRE el warden al morir.",
+   "receta": null
+  },
+  {
+   "id": "ip:copper_golem_pet",
+   "nombre": "Copper Golem Pet",
+   "que_hace": "Activa: tenla en la mano y úsala (botón \"Activate\" / clic derecho). Ordena tu inventario (no toca la barra rápida): agrupa por tipo y junta los montones. 4 usos por cada polvo de redstone. Espera de 1 s.",
+   "como_conseguir": "1 de cada 15 gólems de cobre que mates.",
+   "receta": null
+  },
+  {
+   "id": "ip:diamond_shard",
+   "nombre": "Diamond Shard",
+   "que_hace": "Comida del Axolotl Pet. 4 fragmentos en cuadro (2×2) regresan a 1 diamante.",
+   "como_conseguir": "Mesa: 1 diamante solo = 4 fragmentos.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "A"
+    ],
+    "clave": {
+     "A": "minecraft:diamond"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ip:diamond_shard",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "ip:obsidian_chunk",
+   "nombre": "Chunk of Obsidian",
+   "que_hace": "Comida del Enderman Pet (1 por teletransporte). 4 trozos en cuadro (2×2) regresan a 1 obsidiana.",
+   "como_conseguir": "Mesa: 1 obsidiana sola = 4 trozos.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "A"
+    ],
+    "clave": {
+     "A": "minecraft:obsidian"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ip:obsidian_chunk",
+     "cantidad": 4
+    }
+   }
+  },
+  {
+   "id": "ip:coal_chunk",
+   "nombre": "Chunk of Coal",
+   "que_hace": "Comida del Wither Pet. 4 trozos en cuadro (2×2) regresan a 1 carbón.",
+   "como_conseguir": "Mesa: 1 carbón solo = 1 trozo (¡solo uno!).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "A"
+    ],
+    "clave": {
+     "A": "minecraft:coal"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "ip:coal_chunk",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "mecanicas": [
+  "Las mascotas solo funcionan en la barra rápida (los 9 espacios de abajo). En el inventario grande o en un cofre no hacen nada. Puedes traer varias a la vez, cada una en su espacio.",
+  "Energía = la barrita de durabilidad. Las pasivas gastan 1 por segundo mientras estén en la barra, aunque no estés haciendo nada (menos Breeze y Axolotl, que solo gastan mientras flotas o mientras te curan).",
+  "Cuando la energía llega a 0, la mascota se come 1 de su comida de tu inventario y se llena. Si no hay comida, deja de funcionar (no se rompe ni se pierde) y las activas te dicen \"No energy!\".",
+  "Las activas gastan TODA su energía en un uso, así que cada uso = 1 comida. Excepciones: Camel y Copper Golem dan 4 usos por comida y Ghast da 2.",
+  "La comida de las pasivas puede estar en cualquier lado del inventario; la de las activas tiene que estar en la barra o en las 2 filas de arriba del inventario.",
+  "Solo sueltan mascota los mobs que mates TÚ (si se mueren solos, no). Probabilidades: Gallina 1/100, Creeper 1/100, Araña 1/111, Calamar 1/75, Blaze 1/75, Calamar brillante 1/80, Slime 1/66, Enderman 1/66, Ghast 1/50, Nautilo 1/50, Cubo de magma 1/50, Ajolote 1/30, Camello 1/30, Breeze 1/25, Gólem de cobre 1/15, Creaking 1/10, Vex 1/8, Warden y Wither siempre.",
+  "En cofres: Bed Pet en 1 de cada 15 cofres de aldea; Nightmare Pet en 1 de cada 15 cofres de ciudad antigua. Solo en cofres que nadie haya abierto (terreno nuevo).",
+  "Cada activa tiene un tiempo de espera entre usos (de 1 a 5 segundos)."
+ ],
+ "tips": [
+  "Combo buzo: Squid + Glow Squid + Nautilus en la barra = nadas rápido, ves en lo oscuro y no te ahogas.",
+  "Slime + Chicken: brincas altísimo y caes lento, sin daño de caída.",
+  "El Warden Pet es el detector de diamantes definitivo, pero cada uso cuesta 1 diamante: úsalo en zonas buenas (cerca del fondo del mundo).",
+  "Convierte 1 diamante en 4 Diamond Shards para el Axolotl y 1 obsidiana en 4 Chunks of Obsidian para el Enderman.",
+  "NO conviertas carbón a Chunk of Coal de más: 1 carbón da solo 1 trozo, pero para regresar necesitas 4.",
+  "Quita de la barra las pasivas que no estés usando: si no, se comen su comida igual.",
+  "Breeze Pet: agáchate en el aire para salir de un hoyo o subir un acantilado.",
+  "Copper Golem Pet: ordena todo tu inventario de un toque sin mover tu barra."
+ ],
+ "ojo": [
+  "Bed Pet salta la noche para TODOS y avisa a todo el server (\"Sleeping through this night\"). Pregunta antes, a lo mejor alguien está cazando de noche.",
+  "Creeper Pet hace una explosión tipo TNT que rompe bloques. Ghast Pet lanza bolas de fuego que explotan y prenden fuego (adiós casa de madera). Regla de oro: nunca cerca de bases ajenas.",
+  "Vex Pet: si los 5 segundos se acaban con tu cuerpo dentro de un bloque, te asfixias. Y meterse a bases ajenas atravesando paredes cuenta como grief.",
+  "Enderman Pet también te teletransporta encima de agua o LAVA si eso es lo que estás viendo. Fíjate bien antes de usarlo.",
+  "Wither Pet: tus golpes también le ponen Wither a otros jugadores.",
+  "Slime Pet en la barra mientras construyes: cada brinco es de varios bloques y te puedes pegar en el techo.",
+  "Las pasivas gastan comida todo el tiempo que estén en la barra, uses o no su poder."
+ ],
+ "conteo": "21 mascotas (11 pasivas y 10 activas) y 3 materiales para alimentarlas (Diamond Shard, Chunk of Obsidian, Chunk of Coal)."
+}

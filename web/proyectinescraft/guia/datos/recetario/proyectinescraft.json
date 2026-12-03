@@ -1,0 +1,1 @@
+{"items":{"zenicraft:llavero_camas":{"n":"Llavero de camas","i":0},"zenicraft:lucky_block":{"n":"Lucky Block","i":1},"zenicraft:regreso":{"n":"Volver a donde moriste","i":2}},"recetas":[{"t":"mesa","p":["OOO","ODO","OOO"],"k":{"O":"minecraft:gold_ingot","D":"minecraft:dropper"},"o":["zenicraft:lucky_block",1]}]}

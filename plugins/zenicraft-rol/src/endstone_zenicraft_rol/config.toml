@@ -1,0 +1,56 @@
+# Ajustes del plugin de rol. Viven en git: el plugin lee ESTE archivo (empaquetado en la wheel).
+# Las canciones NO van aquí: van en config/rocola.toml.
+
+[rocola]
+precio = 20            # Pines por canción (pasa por cobrar() del plugin de economía)
+# Quién la oye: los que estén a esta distancia del tocadiscos cuando empieza. Debe ser igual a
+# DISTANCIA de scripts/rocola.py (ahí se le dice a Bedrock hasta dónde se oye).
+rango = 40
+
+[bodas]
+anillo = 100           # Pines: lo paga quien propone, y solo si le dicen que SÍ
+divorcio = 200         # Pines: lo paga quien se divorcia
+ir_con_pareja = 10     # Pines por viaje
+espera_minutos = 5     # entre un viaje y otro
+# "se casó con X" debajo del nombre (score_tag de Endstone). Si llegara a tronar el server, poner false.
+bajo_el_nombre = true
+
+[memes]
+# Sonidos del addon Meme Soundboard (semana 1) en momentos del survival. Antes de que abra el addon
+# simplemente no suenan. Se oyen alrededor del jugador: los que estén cerca también se ríen.
+# probabilidad: 1.0 = siempre · 0.33 = 1 de cada 3 · 0 = apagado. Varios sonidos = uno al azar.
+espera_segundos = 20   # máximo un meme cada 20 s por jugador (morir y las bodas no esperan)
+distancia = 24         # bloques alrededor del jugador en los que se oye
+
+[memes.morir]
+probabilidad = 1.0
+sonidos = ["flappy.sadtrumpetmeme", "flappy.gtavdeathsound", "flappy.wahwahwah", "flappy.fahhh"]
+
+[memes.morir_caida]      # en vez de los de `morir`, si fue por caída
+probabilidad = 1.0
+sonidos = ["flappy.ahhhhhhsound"]
+
+[memes.morir_explosion]  # en vez de los de `morir`, si fue un creeper o TNT
+probabilidad = 1.0
+sonidos = ["flappy.tntexplosionsoundeffect", "flappy.ohmygodawwhellnawsoundeffect"]
+
+[memes.diamante]         # romper mena de diamante
+probabilidad = 0.33
+sonidos = ["flappy.victorysoundeffect", "flappy.ohmygodmeme", "flappy.vineboom"]
+
+[memes.asco]             # comer algo asqueroso
+probabilidad = 0.33
+comidas = ["minecraft:rotten_flesh", "minecraft:spider_eye", "minecraft:poisonous_potato", "minecraft:pufferfish"]
+sonidos = ["flappy.disgustingsoundeffect"]
+
+[memes.nether]           # entrar al Nether
+probabilidad = 0.33
+sonidos = ["flappy.hellnawsound", "flappy.whattheheeell"]
+
+[memes.boda]             # lo oye TODO el server
+probabilidad = 1.0
+sonidos = ["flappy.audienceclapping"]
+
+[memes.rechazo]          # lo oye TODO el server
+probabilidad = 1.0
+sonidos = ["flappy.sadtrumpetmeme"]

@@ -1,0 +1,951 @@
+{
+ "temporada": {
+  "numero": 1,
+  "nombre": "Temporada 1",
+  "inicio": "2026-11-02",
+  "zona": "America/Mexico_City",
+  "cambio_de_semana": "lunes 05:00",
+  "semana_minima": 1
+ },
+ "semanas": [
+  {
+   "n": 1,
+   "nombre": "Asentamiento",
+   "color": "#8be38b",
+   "resumen": "minería en masa, mochilas, waystones, elevadores, muebles, bloques, cocina, mascotas, clasificadores, familias, celulares y memes",
+   "anuncio": "Llegaste. Arma tu casa, tala de un golpe, mina vetas completas y cocina algo rico.",
+   "borde": 1000,
+   "borde_nether": 500,
+   "addons": [
+    {
+     "slug": "capytator",
+     "nombre": "Capytator"
+    },
+    {
+     "slug": "simple-waystone",
+     "nombre": "Simple Waystone"
+    },
+    {
+     "slug": "bony162backpacks",
+     "nombre": "BONY162's Backpacks"
+    },
+    {
+     "slug": "open-blocks-elevators",
+     "nombre": "OpenBlocks Elevator"
+    },
+    {
+     "slug": "fabulous-furnished",
+     "nombre": "Fabulous Furniture"
+    },
+    {
+     "slug": "architectual-blocks",
+     "nombre": "Architectual Blocks"
+    },
+    {
+     "slug": "kaleidoscope-cookery-unofficial",
+     "nombre": "Kaleidoscope Cookery"
+    },
+    {
+     "slug": "item-pets",
+     "nombre": "Item Pets"
+    },
+    {
+     "slug": "hartlogistics",
+     "nombre": "Hart Logistics"
+    },
+    {
+     "slug": "phoenixfamily",
+     "nombre": "Phoenix Family"
+    },
+    {
+     "slug": "real-vanilla-sit",
+     "nombre": "Real Vanilla Sit"
+    },
+    {
+     "slug": "mobile-phones",
+     "nombre": "Mobile Phones"
+    },
+    {
+     "slug": "meme-soundboard",
+     "nombre": "Meme Soundboard"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "nombre": "Exploración",
+   "color": "#6ee7ee",
+   "resumen": "estructuras nuevas, aldeas en cuevas, minas, taladros y (de extra) máquinas y almacenamiento digital",
+   "anuncio": "Aparecieron estructuras nuevas, pero solo en terreno NUEVO: hay que ir lejos.",
+   "borde": 1500,
+   "borde_nether": 750,
+   "addons": [
+    {
+     "slug": "trek-structures",
+     "nombre": "Trek Structures"
+    },
+    {
+     "slug": "underground-expansion",
+     "nombre": "Underground Expansion"
+    },
+    {
+     "slug": "advanced-drills",
+     "nombre": "Advanced Drills"
+    },
+    {
+     "slug": "utilitycraft",
+     "nombre": "UtilityCraft"
+    },
+    {
+     "slug": "utilitycraft-digital-storage",
+     "nombre": "UtilityCraft: Digital Storage"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "nombre": "Bosses",
+   "color": "#ff7a7a",
+   "resumen": "mazmorras con bosses, 4 bosses legendarios y las noches de boss",
+   "anuncio": "Despertaron los bosses. Miércoles y sábado: noche de boss, entre todos.",
+   "borde": 2000,
+   "borde_nether": 1000,
+   "addons": [
+    {
+     "slug": "bosses-of-mass-destruction-unofficial-port",
+     "nombre": "Bosses of Mass Destruction (BOMD)"
+    },
+    {
+     "slug": "alylicas-dungeons-addon-2-2",
+     "nombre": "Alylica's Dungeons"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "nombre": "La invasión",
+   "color": "#e0413f",
+   "resumen": "invasiones, meteoritos, luna de sangre, armas orbitales y el evento final",
+   "anuncio": "Algo viene del cielo. Prepárense para la invasión del sábado.",
+   "borde": 2000,
+   "borde_nether": 1000,
+   "addons": [
+    {
+     "slug": "invasion-code-red-addon",
+     "nombre": "Invasion Code Red"
+    },
+    {
+     "slug": "more-events-remastered",
+     "nombre": "More Events Remastered"
+    },
+    {
+     "slug": "orbital-railgun",
+     "nombre": "Orbital Railgun"
+    },
+    {
+     "slug": "orbital-arsenal",
+     "nombre": "Orbital Arsenal"
+    }
+   ]
+  }
+ ],
+ "eventos": [
+  {
+   "id": "concurso-primera-casa",
+   "tipo": "concurso",
+   "semana": 1,
+   "tema": "Tu primera casa",
+   "votacion": [
+    "sábado",
+    "domingo"
+   ],
+   "resultados": "domingo 22:00",
+   "premios": [
+    500,
+    300,
+    150
+   ]
+  },
+  {
+   "id": "lluvia-lucky",
+   "tipo": "lluvia_lucky",
+   "semana": 1,
+   "cuando": [
+    "miércoles 20:30",
+    "sábado 20:30"
+   ],
+   "cantidad": 2
+  },
+  {
+   "id": "noche-de-boss",
+   "tipo": "noche_boss",
+   "semana": 3,
+   "cuando": [
+    "miércoles 21:00",
+    "sábado 21:00"
+   ],
+   "premio": 300
+  },
+  {
+   "id": "invasion-final",
+   "tipo": "invasion",
+   "semana": 4,
+   "cuando": [
+    "miércoles 21:00",
+    "sábado 21:00"
+   ],
+   "premio": 500
+  },
+  {
+   "id": "concurso-final",
+   "tipo": "concurso",
+   "semana": 4,
+   "tema": "Tu base, terminada",
+   "votacion": [
+    "sábado",
+    "domingo"
+   ],
+   "resultados": "domingo 22:00",
+   "premios": [
+    1000,
+    600,
+    300
+   ]
+  }
+ ],
+ "misiones": {
+  "server": [
+   {
+    "semana": 1,
+    "texto": "Entre todos: pongan 10,000 bloques",
+    "pista": "Construyan lo que sea: casas, caminos, granjas. Todo suma.",
+    "premio": 300
+   },
+   {
+    "semana": 2,
+    "texto": "Entre todos: recorran 50,000 bloques",
+    "pista": "Salgan a explorar lejos; cada quien suma lo que camina.",
+    "premio": 300
+   },
+   {
+    "semana": 3,
+    "texto": "Entre todos: derroten 3 bosses",
+    "pista": "Los bosses de mazmorra y los de BOMD cuentan. Vayan en equipo.",
+    "premio": 500
+   },
+   {
+    "semana": 4,
+    "texto": "Entre todos: acaben con 300 invasores",
+    "pista": "Las invasiones de Code Red sueltan hordas; peguen todos.",
+    "premio": 500
+   }
+  ],
+  "diarias": {
+   "casual": [
+    {
+     "texto": "Come 3 platillos de la cocina",
+     "premio": 50,
+     "desde": 1
+    },
+    {
+     "texto": "Duerme en una cama",
+     "premio": 30,
+     "desde": 1
+    },
+    {
+     "texto": "Camina 1,000 bloques",
+     "premio": 50,
+     "desde": 1
+    }
+   ],
+   "minero": [
+    {
+     "texto": "Mina 10 minerales (una veta completa cuenta 1)",
+     "premio": 60,
+     "desde": 1
+    },
+    {
+     "texto": "Acaba con 15 monstruos",
+     "premio": 60,
+     "desde": 1
+    },
+    {
+     "texto": "Acaba con 10 mobs de mazmorra",
+     "premio": 120,
+     "desde": 3
+    }
+   ],
+   "constructor": [
+    {
+     "texto": "Pon 300 bloques",
+     "premio": 50,
+     "desde": 1
+    },
+    {
+     "texto": "Pon 10 muebles",
+     "premio": 50,
+     "desde": 1
+    },
+    {
+     "texto": "Pon 64 bloques de la cortadora (Architectual Blocks)",
+     "premio": 50,
+     "desde": 1
+    }
+   ]
+  }
+ },
+ "economia": {
+  "moneda": "Pines",
+  "saldo_inicial": 100,
+  "bono_diario": 50,
+  "tienda": [
+   {
+    "nombre": "Útiles",
+    "semana": 0,
+    "items": [
+     {
+      "id": "minecraft:torch",
+      "nombre": "Antorchas ×16",
+      "precio": 10,
+      "cantidad": 16,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:bread",
+      "nombre": "Pan ×8",
+      "precio": 15,
+      "cantidad": 8,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:white_bed",
+      "nombre": "Cama",
+      "precio": 25,
+      "cantidad": 1,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:bucket",
+      "nombre": "Cubeta",
+      "precio": 15,
+      "cantidad": 1,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:cobblestone",
+      "nombre": "Piedra ×64",
+      "precio": 10,
+      "cantidad": 64,
+      "semana": 0
+     },
+     {
+      "id": "zenicraft:llavero_camas",
+      "nombre": "Llavero de viaje (a tus camas o con un amigo)",
+      "precio": 300,
+      "cantidad": 1,
+      "semana": 0
+     }
+    ]
+   },
+   {
+    "nombre": "Materiales",
+    "semana": 0,
+    "items": [
+     {
+      "id": "minecraft:coal",
+      "nombre": "Carbón ×16",
+      "precio": 20,
+      "cantidad": 16,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:iron_ingot",
+      "nombre": "Lingote de hierro",
+      "precio": 20,
+      "cantidad": 1,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:gold_ingot",
+      "nombre": "Lingote de oro",
+      "precio": 25,
+      "cantidad": 1,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:oak_log",
+      "nombre": "Troncos de roble ×16",
+      "precio": 20,
+      "cantidad": 16,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:experience_bottle",
+      "nombre": "Botellas de experiencia ×16",
+      "precio": 200,
+      "cantidad": 16,
+      "semana": 0
+     }
+    ]
+   },
+   {
+    "nombre": "Lucky Blocks",
+    "semana": 0,
+    "items": [
+     {
+      "id": "zenicraft:lucky_block",
+      "nombre": "Lucky Block",
+      "precio": 150,
+      "cantidad": 1,
+      "semana": 0
+     },
+     {
+      "id": "zenicraft:lucky_block",
+      "nombre": "Lucky Block ×5",
+      "precio": 700,
+      "cantidad": 5,
+      "semana": 0
+     }
+    ]
+   },
+   {
+    "nombre": "Poder (caro, se gasta)",
+    "semana": 0,
+    "items": [
+     {
+      "id": "minecraft:diamond",
+      "nombre": "Diamante",
+      "precio": 180,
+      "cantidad": 1,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:diamond_block",
+      "nombre": "Bloque de diamante",
+      "precio": 1600,
+      "cantidad": 1,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:netherite_ingot",
+      "nombre": "Lingote de netherita",
+      "precio": 2800,
+      "cantidad": 1,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:enchanted_golden_apple",
+      "nombre": "Manzana dorada encantada",
+      "precio": 1200,
+      "cantidad": 1,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:totem_of_undying",
+      "nombre": "Tótem de la inmortalidad",
+      "precio": 700,
+      "cantidad": 1,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:elytra",
+      "nombre": "Élitra (alas)",
+      "precio": 4500,
+      "cantidad": 1,
+      "semana": 0
+     },
+     {
+      "id": "minecraft:anvil",
+      "nombre": "Yunque",
+      "precio": 150,
+      "cantidad": 1,
+      "semana": 0
+     }
+    ]
+   },
+   {
+    "nombre": "Muebles (sem. 1)",
+    "semana": 1,
+    "items": [
+     {
+      "id": "ff:fridge_white",
+      "nombre": "Refrigerador blanco",
+      "precio": 150,
+      "cantidad": 1,
+      "semana": 1
+     },
+     {
+      "id": "ff:feldspar_lamp",
+      "nombre": "Lámpara",
+      "precio": 40,
+      "cantidad": 1,
+      "semana": 1
+     },
+     {
+      "id": "ff:bathroom_sink",
+      "nombre": "Lavabo",
+      "precio": 60,
+      "cantidad": 1,
+      "semana": 1
+     }
+    ]
+   },
+   {
+    "nombre": "Cocina (sem. 1)",
+    "semana": 1,
+    "items": [
+     {
+      "id": "kaleidoscope_cookery:braised_beef_with_potatoes",
+      "nombre": "Res con papas",
+      "precio": 30,
+      "cantidad": 1,
+      "semana": 1
+     },
+     {
+      "id": "kaleidoscope_cookery:beef_meatball_soup",
+      "nombre": "Sopa de albóndigas",
+      "precio": 25,
+      "cantidad": 1,
+      "semana": 1
+     },
+     {
+      "id": "kaleidoscope_cookery:diamond_kitchen_knife",
+      "nombre": "Cuchillo de diamante",
+      "precio": 120,
+      "cantidad": 1,
+      "semana": 1
+     }
+    ]
+   },
+   {
+    "nombre": "Herramientas (sem. 1)",
+    "semana": 1,
+    "items": [
+     {
+      "id": "capy:diamond_hammer",
+      "nombre": "Martillo de diamante (3x3)",
+      "precio": 800,
+      "cantidad": 1,
+      "semana": 1
+     },
+     {
+      "id": "capy:netherite_hammer",
+      "nombre": "Martillo de netherita (3x3)",
+      "precio": 2800,
+      "cantidad": 1,
+      "semana": 1
+     }
+    ]
+   },
+   {
+    "nombre": "Armas legendarias (sem. 3)",
+    "semana": 3,
+    "items": [
+     {
+      "id": "dungeons:broadsword",
+      "nombre": "Mandoble",
+      "precio": 1500,
+      "cantidad": 1,
+      "semana": 3
+     },
+     {
+      "id": "dungeons:alylicleaver",
+      "nombre": "Guadaña Alylica",
+      "precio": 2000,
+      "cantidad": 1,
+      "semana": 3
+     },
+     {
+      "id": "dungeons:bonehead_hammer",
+      "nombre": "Martillo cabeza de hueso",
+      "precio": 1800,
+      "cantidad": 1,
+      "semana": 3
+     },
+     {
+      "id": "dungeons:battlestaff_of_terror",
+      "nombre": "Bastón del terror",
+      "precio": 2500,
+      "cantidad": 1,
+      "semana": 3
+     },
+     {
+      "id": "dungeons:ancient_bow",
+      "nombre": "Arco ancestral",
+      "precio": 1200,
+      "cantidad": 1,
+      "semana": 3
+     },
+     {
+      "id": "dungeons:auto_crossbow",
+      "nombre": "Ballesta automática",
+      "precio": 1600,
+      "cantidad": 1,
+      "semana": 3
+     },
+     {
+      "id": "dungeons:bow_of_lost_souls",
+      "nombre": "Arco de las almas perdidas",
+      "precio": 2200,
+      "cantidad": 1,
+      "semana": 3
+     }
+    ]
+   },
+   {
+    "nombre": "Armaduras (sem. 3)",
+    "semana": 3,
+    "items": [
+     {
+      "id": "dungeons:battle_helmet",
+      "nombre": "Casco de batalla",
+      "precio": 800,
+      "cantidad": 1,
+      "semana": 3
+     },
+     {
+      "id": "dungeons:battle_chestplate",
+      "nombre": "Peto de batalla",
+      "precio": 1500,
+      "cantidad": 1,
+      "semana": 3
+     },
+     {
+      "id": "dungeons:battle_leggings",
+      "nombre": "Pantalón de batalla",
+      "precio": 1200,
+      "cantidad": 1,
+      "semana": 3
+     },
+     {
+      "id": "dungeons:battle_boots",
+      "nombre": "Botas de batalla",
+      "precio": 800,
+      "cantidad": 1,
+      "semana": 3
+     }
+    ]
+   },
+   {
+    "nombre": "Artefactos (sem. 3)",
+    "semana": 3,
+    "items": [
+     {
+      "id": "dungeons:corrupted_beacon",
+      "nombre": "Faro corrupto",
+      "precio": 3000,
+      "cantidad": 1,
+      "semana": 3
+     },
+     {
+      "id": "dungeons:boots_of_swiftness",
+      "nombre": "Botas de velocidad",
+      "precio": 1000,
+      "cantidad": 1,
+      "semana": 3
+     },
+     {
+      "id": "dungeons:flaming_quiver",
+      "nombre": "Carcaj llameante",
+      "precio": 1200,
+      "cantidad": 1,
+      "semana": 3
+     }
+    ]
+   },
+   {
+    "nombre": "Armas orbitales (sem. 4)",
+    "semana": 4,
+    "items": [
+     {
+      "id": "oa:uplink_remote",
+      "nombre": "Control de ataque orbital",
+      "precio": 8000,
+      "cantidad": 1,
+      "semana": 4
+     },
+     {
+      "id": "leo:orbital_railgun",
+      "nombre": "Cañón orbital (railgun)",
+      "precio": 10000,
+      "cantidad": 1,
+      "semana": 4
+     }
+    ]
+   }
+  ]
+ },
+ "servidor": {
+  "nombre": "ProyectinesCraft",
+  "dns": "<BEDROCKCONNECT_DNS_1>",
+  "dns2": "<BEDROCKCONNECT_DNS_2>",
+  "dns_ps": "<BEDROCKCONNECT_DNS_1>",
+  "bot": "<BOT_GAMERTAG>",
+  "ip": "<SERVER_IP>",
+  "puerto": 19132
+ },
+ "muerte": {
+  "precio": 50,
+  "inmune_segundos": 5,
+  "orilla_max": 48
+ },
+ "camas": {
+  "maximo": 3,
+  "precio": 5,
+  "llavero_espera_segundos": 120,
+  "llavero_sin_dano_segundos": 10
+ },
+ "vender": [
+  {
+   "id": "minecraft:diamond",
+   "nombre": "Diamante",
+   "precio": 35
+  },
+  {
+   "id": "minecraft:emerald",
+   "nombre": "Esmeralda",
+   "precio": 10
+  },
+  {
+   "id": "minecraft:gold_ingot",
+   "nombre": "Lingote de oro",
+   "precio": 6
+  },
+  {
+   "id": "minecraft:iron_ingot",
+   "nombre": "Lingote de hierro",
+   "precio": 3
+  },
+  {
+   "id": "minecraft:copper_ingot",
+   "nombre": "Lingote de cobre",
+   "precio": 2
+  },
+  {
+   "id": "minecraft:coal",
+   "nombre": "Carbón",
+   "precio": 1
+  },
+  {
+   "id": "minecraft:lapis_lazuli",
+   "nombre": "Lapislázuli",
+   "precio": 2
+  },
+  {
+   "id": "minecraft:redstone",
+   "nombre": "Redstone",
+   "precio": 1
+  },
+  {
+   "id": "minecraft:netherite_scrap",
+   "nombre": "Fragmento de netherita",
+   "precio": 100
+  },
+  {
+   "id": "minecraft:ender_pearl",
+   "nombre": "Perla de ender",
+   "precio": 5
+  },
+  {
+   "id": "minecraft:blaze_rod",
+   "nombre": "Vara de blaze",
+   "precio": 6
+  },
+  {
+   "id": "minecraft:gunpowder",
+   "nombre": "Pólvora",
+   "precio": 3
+  },
+  {
+   "id": "minecraft:slime_ball",
+   "nombre": "Bola de slime",
+   "precio": 2
+  },
+  {
+   "id": "minecraft:string",
+   "nombre": "Hilo",
+   "precio": 1
+  },
+  {
+   "id": "minecraft:leather",
+   "nombre": "Cuero",
+   "precio": 1
+  },
+  {
+   "id": "minecraft:bone",
+   "nombre": "Hueso",
+   "precio": 1
+  }
+ ],
+ "brujula": [
+  {
+   "texto": "§2§lSurvival\n§r§8a tu cama o donde lo dejaste",
+   "icono": "minecraft:grass_block",
+   "clave": "Survival"
+  },
+  {
+   "texto": "§6§lTienda\n§r§8comprar y vender con Pines",
+   "icono": "minecraft:gold_ingot",
+   "clave": "Tienda"
+  },
+  {
+   "texto": "§a§lMisiones\n§r§8gana Pines e items",
+   "icono": "minecraft:written_book",
+   "clave": "Misiones"
+  },
+  {
+   "texto": "§5§l⚔ Noche de boss\n§r§8ir a la arena (si hay)",
+   "icono": "minecraft:netherite_sword",
+   "clave": "Noche de boss"
+  },
+  {
+   "texto": "§d§lBodas\n§r§8casarte o ir con tu pareja",
+   "icono": "minecraft:gold_nugget",
+   "clave": "Bodas"
+  },
+  {
+   "texto": "§5§lMinijuegos\n§r§8parkour, sumo, TNT run, lucky wars",
+   "icono": "minecraft:diamond_sword",
+   "clave": "Minijuegos"
+  },
+  {
+   "texto": "§6§lBuzón de ideas\n§r§8¿qué le agregamos?",
+   "icono": "minecraft:writable_book",
+   "clave": "Buzón de ideas"
+  },
+  {
+   "texto": "§e§lGuía\n§r§8todo lo que hay",
+   "icono": "minecraft:book",
+   "clave": "Guía"
+  }
+ ],
+ "minijuegos": {
+  "juegos": [
+   {
+    "id": "parkour",
+    "nombre": "§a§lParkour",
+    "descripcion": "Llega a la meta lo más rápido que puedas. 3 checkpoints; si te caes, vuelves al último.",
+    "min": 1,
+    "max": 1,
+    "premio": 40,
+    "premio_record": 100,
+    "minutos": null
+   },
+   {
+    "id": "sumo",
+    "nombre": "§6§lSumo",
+    "descripcion": "1 contra 1 en una plataforma: tira a tu rival. Gana el primero en llevarse 2 rondas.",
+    "min": 2,
+    "max": 2,
+    "premio": 60,
+    "premio_record": null,
+    "minutos": null
+   },
+   {
+    "id": "tntrun",
+    "nombre": "§c§lTNT Run",
+    "descripcion": "El piso desaparece donde pisas. Hay 3 pisos. Gana el último que quede arriba.",
+    "min": 2,
+    "max": 8,
+    "premio": 50,
+    "premio_record": null,
+    "minutos": null
+   },
+   {
+    "id": "guerra",
+    "nombre": "§e§lLucky Block Wars",
+    "descripcion": "Cada quien en su isla con lucky blocks. Ármate, haz puentes y elimina a los demás.",
+    "min": 2,
+    "max": 8,
+    "premio": 100,
+    "premio_record": null,
+    "minutos": 8
+   }
+  ],
+  "por_dia": 3
+ },
+ "rol": {
+  "rocola": {
+   "precio": 20,
+   "rango": 40
+  },
+  "bodas": {
+   "anillo": 100,
+   "divorcio": 200,
+   "ir_con_pareja": 10,
+   "espera_minutos": 5,
+   "bajo_el_nombre": true
+  },
+  "memes": {
+   "espera_segundos": 20,
+   "distancia": 24,
+   "morir": {
+    "probabilidad": 1.0,
+    "sonidos": [
+     "flappy.sadtrumpetmeme",
+     "flappy.gtavdeathsound",
+     "flappy.wahwahwah",
+     "flappy.fahhh"
+    ]
+   },
+   "morir_caida": {
+    "probabilidad": 1.0,
+    "sonidos": [
+     "flappy.ahhhhhhsound"
+    ]
+   },
+   "morir_explosion": {
+    "probabilidad": 1.0,
+    "sonidos": [
+     "flappy.tntexplosionsoundeffect",
+     "flappy.ohmygodawwhellnawsoundeffect"
+    ]
+   },
+   "diamante": {
+    "probabilidad": 0.33,
+    "sonidos": [
+     "flappy.victorysoundeffect",
+     "flappy.ohmygodmeme",
+     "flappy.vineboom"
+    ]
+   },
+   "asco": {
+    "probabilidad": 0.33,
+    "comidas": [
+     "minecraft:rotten_flesh",
+     "minecraft:spider_eye",
+     "minecraft:poisonous_potato",
+     "minecraft:pufferfish"
+    ],
+    "sonidos": [
+     "flappy.disgustingsoundeffect"
+    ]
+   },
+   "nether": {
+    "probabilidad": 0.33,
+    "sonidos": [
+     "flappy.hellnawsound",
+     "flappy.whattheheeell"
+    ]
+   },
+   "boda": {
+    "probabilidad": 1.0,
+    "sonidos": [
+     "flappy.audienceclapping"
+    ]
+   },
+   "rechazo": {
+    "probabilidad": 1.0,
+    "sonidos": [
+     "flappy.sadtrumpetmeme"
+    ]
+   }
+  },
+  "canciones": []
+ },
+ "boss": {
+  "min_jugadores": 3,
+  "minutos_reunion": 4,
+  "minutos_limite": 15
+ }
+}

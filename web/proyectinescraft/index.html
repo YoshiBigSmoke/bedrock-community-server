@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#140f22">
+<title>ProyectinesCraft</title>
+<meta name="description" content="Nuestro server de Minecraft Bedrock: el mapa del mundo, la guía de todos los addons y qué se abre cada semana.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ProyectinesCraft · Temporada 1">
+<meta property="og:description" content="El mapa del mundo, la guía de todos los addons y qué se abre cada semana.">
+<meta property="og:image" content="https://proyectinescraft.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://proyectinescraft.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<!-- se piden desde el principio, en paralelo (antes esperaban a que cargara todo lo demás) -->
+<link rel="preload" href="fuentes/mplus-rounded-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="datos/temporada.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+<style>
+  .contenedor { max-width: 760px; margin-inline: auto; display: grid; gap: 56px; padding-inline: 16px; }
+  section { display: grid; gap: 18px; }
+
+  /* ---------- portada ---------- */
+  .portada { position: relative; padding-block: 48px 8px; display: grid; gap: 18px; overflow: hidden; }
+  #petalos { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .portada > *:not(canvas) { position: relative; }
+  .portada h1 {
+    font-size: clamp(2.6rem, 11vw, 4.8rem); line-height: 0.95; letter-spacing: -0.01em;
+    background: linear-gradient(180deg, var(--texto) 30%, var(--sakura) 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .portada .lema { font-size: 1.15rem; max-width: 32ch; }
+  .estado {
+    display: inline-flex; align-items: center; gap: 10px; justify-self: start; flex-wrap: wrap;
+    padding: 8px 14px; border-radius: 999px; background: var(--superficie); border: 1px solid var(--borde);
+    font-weight: 800;
+  }
+  .estado .punto { width: 10px; height: 10px; background: var(--verde); animation: latido 1.6s ease-in-out infinite; }
+  .estado .que { color: var(--suave); font-weight: 400; }
+  .como-entrar { justify-self: start; font-weight: 800; font-size: 0.92rem; color: var(--cian); text-decoration: none; }
+
+  /* ---------- las dos puertas: mapa y guía ---------- */
+  .puertas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  @media (max-width: 560px) { .puertas { grid-template-columns: 1fr; } }
+  .puerta {
+    position: relative; display: grid; align-content: end; gap: 6px; min-height: 210px; padding: 18px;
+    border-radius: 10px; overflow: hidden; text-decoration: none; color: var(--texto);
+    border: 1px solid var(--borde); background: var(--superficie);
+    transition: transform .15s, border-color .15s;
+  }
+  .puerta:hover { transform: translateY(-3px); border-color: var(--sakura); }
+  .puerta .fondo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+  .puerta.mapa .fondo { opacity: .85; }
+  .puerta::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,15,34,0) 30%, rgba(20,15,34,.92) 100%); }
+  .puerta > :not(.fondo) { position: relative; z-index: 1; }
+  .puerta strong { font-family: var(--display); font-weight: 400; font-size: 1.6rem; line-height: 1.1; }
+  .puerta .que { color: var(--suave); font-size: 0.95rem; }
+  .puerta .ir { font-family: var(--pixel); font-size: 0.75rem; color: var(--sakura); }
+  .puerta.guia { background: radial-gradient(120% 100% at 100% 0%, #3b2357 0%, var(--superficie) 60%); }
+  .libro { position: absolute; right: 14px; top: 10px; font-size: 5.5rem; line-height: 1; filter: drop-shadow(0 10px 18px rgba(224,86,155,.4)); }
+  .sin-mapa { position: absolute; inset: 0; display: grid; place-items: start end; padding: 10px 14px; font-size: 5.5rem; line-height: 1;
+    background: repeating-linear-gradient(45deg, #241a3a 0 12px, #1f1733 12px 24px); }
+
+  /* ---------- esta semana ---------- */
+  .ahora { display: grid; gap: 14px; padding: 18px; border-radius: 10px; border: 2px solid var(--acento, var(--sakura));
+    background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,0)), var(--superficie); }
+  .ahora h2 { color: var(--acento, var(--sakura)); }
+  .siguiente { display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: var(--radio); background: var(--superficie-2); }
+  .siguiente .cuenta { font-family: var(--pixel); font-size: 1.7rem; line-height: 1; color: var(--noche); background: var(--oro);
+    min-width: 54px; height: 54px; border-radius: 6px; display: grid; place-items: center; flex: none; }
+
+  /* ---------- semanas ---------- */
+  .semanas { display: grid; gap: 12px; }
+  .semana { display: grid; grid-template-columns: 56px 1fr; gap: 14px; padding: 16px; background: var(--superficie);
+    border: 1px solid var(--borde); border-radius: var(--radio); }
+  .semana.actual { border-color: var(--acento); box-shadow: 0 0 0 1px var(--acento) inset; }
+  .semana .n { font-family: var(--pixel); font-size: 1.6rem; color: var(--noche); background: var(--acento);
+    display: grid; place-items: center; height: 56px; border-radius: 4px; }
+  .semana.futura .n { opacity: .55; }
+  .semana .cabeza { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-bottom: 2px; }
+  .semana .borde { font-family: var(--pixel); font-size: 0.7rem; color: var(--tenue); margin-top: 8px; }
+
+  /* ---------- isla ---------- */
+  .isla { display: grid; grid-template-columns: minmax(0, 220px) 1fr; gap: 20px; align-items: center; }
+  .isla img { width: 100%; aspect-ratio: 103 / 101; image-rendering: pixelated;
+    filter: drop-shadow(0 18px 24px rgba(224, 86, 155, 0.35)); animation: flotar 6s ease-in-out infinite; }
+  @keyframes flotar { 50% { transform: translateY(-8px); } }
+  .lista-corta { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .lista-corta li { display: grid; grid-template-columns: 14px 1fr; gap: 10px; align-items: baseline; }
+  .lista-corta li::before { content: ""; width: 10px; height: 10px; background: var(--sakura); transform: translateY(1px); }
+  @media (max-width: 520px) { .isla { grid-template-columns: 1fr; justify-items: center; } .isla img { max-width: 200px; } }
+
+  /* ---------- sistemas y eventos ---------- */
+  .filas { display: grid; gap: 1px; background: var(--borde); border: 1px solid var(--borde); border-radius: var(--radio); overflow: hidden; }
+  .fila { background: var(--superficie); padding: 14px 16px; display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; }
+  .fila b { font-weight: 800; }
+  .fila .suave { font-size: 0.9rem; }
+  .fila .cuando { font-family: var(--pixel); font-size: 0.7rem; color: var(--oro); text-align: right; }
+  .chip.mas { color: var(--sakura); border-color: var(--sakura); }
+  .fila .cuando .c2 { display: block; }
+
+  /* ---------- en el cel: lo importante primero, sin paredes de texto ---------- */
+  @media (max-width: 699px) {
+    .contenedor { gap: 34px; }
+    .portada { padding-top: 22px; gap: 12px; order: 1; }
+    .portada h1 { font-size: 2.9rem; }
+    .portada .lema { font-size: 1rem; }
+    .s-ahora { order: 2; } .s-puertas { order: 3; } .s-semanas { order: 4; }
+    .s-eventos { order: 5; } .s-sistemas { order: 6; } .s-isla { order: 7; }
+    section { gap: 12px; }
+    h2 { font-size: 1.45rem; }
+    .ahora { padding: 14px; gap: 10px; }
+    .siguiente { padding: 10px 12px; }
+    .siguiente .cuenta { min-width: 46px; height: 46px; font-size: 1.4rem; }
+    .siguiente .suave { display: none; }
+    /* mapa y guía, lado a lado y chiquitas */
+    .puertas { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .puerta { min-height: 150px; padding: 12px; gap: 2px; }
+    .puerta strong { font-size: 1.05rem; }
+    .puerta .que { display: none; }
+    .libro { font-size: 3.4rem; right: 8px; top: 6px; }
+    .sin-mapa { font-size: 3.4rem; padding: 6px 8px; }
+    /* las semanas: carrusel que se desliza con el dedo */
+    .semanas { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin-inline: -16px;
+      padding: 2px 16px 8px; scrollbar-width: none; }
+    .semanas::-webkit-scrollbar { display: none; }
+    .semana { flex: 0 0 84%; scroll-snap-align: center; grid-template-columns: 42px 1fr; gap: 10px; padding: 14px; }
+    .semana .n { height: 42px; font-size: 1.3rem; }
+    .deslizar { display: block !important; }
+    .fila { grid-template-columns: 1fr; gap: 4px; padding: 12px 14px; }
+    .fila .cuando { text-align: left; order: -1; }
+    .fila .cuando .c2 { display: inline; }
+    .fila .cuando .c2::before { content: " · "; }
+    .isla { grid-template-columns: 90px 1fr; gap: 14px; justify-items: start; }
+    .isla img { max-width: 90px; }
+    .isla h2 { font-size: 1.1rem; }
+    .lista-corta { gap: 6px; font-size: 0.92rem; }
+  }
+  .deslizar { display: none; font-size: 0.8rem; color: var(--tenue); text-align: center; }
+</style>
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="./"><img src="favicon.png" alt=""><span>ProyectinesCraft</span></a>
+  <nav><a href="./" aria-current="page">Inicio</a><a href="mapa/">Mapa</a><a href="guia/">Guía</a></nav>
+</header>
+
+<div class="contenedor">
+  <header class="portada">
+    <canvas id="petalos" aria-hidden="true"></canvas>
+    <span class="etiqueta">Minecraft Bedrock · Temporada 1</span>
+    <h1>Proyectines<br>Craft</h1>
+    <p class="lema">Nuestro server. Cada lunes se abre algo nuevo.</p>
+    <div class="estado" id="estado" hidden><span class="punto"></span><span id="estado-texto"></span><span class="que" id="estado-que"></span></div>
+    <a class="como-entrar" href="guia/#b-entrar">📲 ¿Cómo entro? Cel, PC, Xbox, PlayStation y Switch →</a>
+  </header>
+
+  <section aria-label="Mapa y guía" class="s-puertas">
+    <div class="puertas">
+      <a class="puerta mapa" href="mapa/">
+        <img class="fondo" id="vista" alt="" src="mapa/datos/vista.webp" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'sin-mapa fondo',textContent:'🗺️'}))">
+        <span class="etiqueta">Explora</span>
+        <strong>El mapa del mundo</strong>
+        <span class="que">Todo el mundo visto desde arriba, con aldeas, mazmorras, bosses y cofres sin abrir.</span>
+        <span class="ir">Abrir el mapa →</span>
+      </a>
+      <a class="puerta guia" href="guia/">
+        <span class="libro" aria-hidden="true">📖</span>
+        <span class="etiqueta">Aprende</span>
+        <strong>La guía</strong>
+        <span class="que">Qué hace cada addon, recetas, bosses y trucos. Y lo básico del server.</span>
+        <span class="ir">Abrir la guía →</span>
+      </a>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-ahora" id="sec-ahora" class="s-ahora" hidden>
+    <span class="etiqueta">Esta semana</span>
+    <div class="ahora" id="ahora"></div>
+  </section>
+
+  <section aria-labelledby="t-semanas" class="s-semanas">
+    <span class="etiqueta">Cada lunes se abre algo nuevo</span>
+    <h2 id="t-semanas">La temporada</h2>
+    <div class="semanas" id="semanas"></div>
+    <p class="deslizar">← desliza para ver las 4 →</p>
+  </section>
+
+  <section aria-labelledby="t-eventos" class="s-eventos">
+    <span class="etiqueta">En vivo, entre todos</span>
+    <h2 id="t-eventos">Eventos</h2>
+    <div class="filas" id="eventos"></div>
+    <p class="suave">Hora del centro de México. Todo es opcional: si solo quieres echar desmadre con los camaradas, adelante.</p>
+  </section>
+
+  <section aria-labelledby="t-spawn" class="s-isla">
+    <span class="etiqueta">El spawn</span>
+    <div class="isla">
+      <img alt="La isla japonesa del spawn vista desde arriba" src="isla.png" width="103" height="101">
+      <div style="display:grid; gap:14px;">
+        <h2 id="t-spawn">Una isla japonesa flotando en el cielo</h2>
+        <ul class="lista-corta">
+          <li>Indestructible: aquí no se rompe nada ni hay peleas</li>
+          <li>La brújula te lleva a todos lados; el libro es la guía</li>
+          <li>Saltas al pozo de la pagoda y caes en tu mundo</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-sistemas" class="s-sistemas">
+    <span class="etiqueta">Lo que el server hace solo</span>
+    <h2 id="t-sistemas">Siempre hay algo que hacer</h2>
+    <div class="filas" id="sistemas"></div>
+    <a class="boton secundario" href="guia/#b-como-funciona" style="justify-self:start">Cómo funciona todo →</a>
+  </section>
+</div>
+
+<nav class="tabs" aria-label="Secciones">
+  <a href="./" aria-current="page"><span class="ico" aria-hidden="true">🏠</span>Inicio</a>
+  <a href="mapa/"><span class="ico" aria-hidden="true">🗺️</span>Mapa</a>
+  <a href="guia/"><span class="ico" aria-hidden="true">📖</span>Guía</a>
+</nav>
+
+<footer class="pie">
+  <span class="etiqueta">Cel · PC · Xbox · PlayStation</span>
+  <p>Spawn basado en el build de Danchik1949 (Planet Minecraft). Los addons son de sus autores (créditos en la guía).</p>
+</footer>
+
+<script src="comun.js"></script>
+<script>
+(async () => {
+  const { el } = ZC;
+  const t = await ZC.temporada();
+  // En el cel una semana trae hasta 13 addons: mostramos unos cuantos y "+N" lleva a la guía
+  const cel = window.matchMedia("(max-width: 699px)").matches;
+  const chipsDe = (addons, max) => {
+    const ver = cel ? addons.slice(0, max) : addons;
+    const lista = ver.map((a) => el("a", { class: "chip", href: `guia/#${a.slug}` }, a.nombre));
+    if (ver.length < addons.length) lista.push(el("a", { class: "chip mas", href: "guia/" }, `+${addons.length - ver.length} más`));
+    return lista;
+  };
+  const actual = ZC.semanaActual(t);
+  const total = t.semanas.length;
+
+  // ---------- el estado de arriba ----------
+  const estado = document.getElementById("estado");
+  if (actual === 0) {
+    document.getElementById("estado-texto").textContent = "Semana 0 · Preparación";
+    document.getElementById("estado-que").textContent = "La semana 1 abre el " + ZC.bonita(ZC.abreSemana(t, 1));
+  } else {
+    const s = t.semanas[actual - 1];
+    document.getElementById("estado-texto").textContent = `Semana ${actual} · ${s.nombre}`;
+    document.getElementById("estado-que").textContent = actual < total ? "abierta" : "la última";
+    estado.querySelector(".punto").style.background = s.color;
+  }
+  estado.hidden = false;
+
+  // ---------- esta semana ----------
+  const ahora = document.getElementById("ahora");
+  if (actual >= 1) {
+    const s = t.semanas[actual - 1];
+    ahora.style.setProperty("--acento", s.color);
+    ahora.append(
+      el("h2", { id: "t-ahora" }, s.nombre),
+      el("p", {}, s.anuncio),
+      el("div", { class: "chips" }, chipsDe(s.addons, 6)),
+    );
+  } else {
+    ahora.append(el("h2", { id: "t-ahora" }, "Preparación"),
+      el("p", {}, "Ya puedes entrar: Minecraft normal, sin addons. Explora, junta material y escoge dónde vivir."));
+  }
+  if (actual < total) {
+    const sig = t.semanas[actual];
+    const faltan = ZC.diasPara(t, actual + 1);
+    ahora.append(el("div", { class: "siguiente" },
+      el("span", { class: "cuenta" }, String(faltan)),
+      el("div", {}, el("b", {}, `${faltan === 1 ? "día" : "días"} para la semana ${actual + 1}: ${sig.nombre}`),
+        el("div", { class: "suave" }, `Abre el ${ZC.bonita(ZC.abreSemana(t, actual + 1))} a las 5:00 y trae ${sig.resumen}.`))));
+  }
+  document.getElementById("sec-ahora").hidden = false;
+
+  // ---------- las semanas ----------
+  const caja = document.getElementById("semanas");
+  for (const s of t.semanas) {
+    const abierta = s.n <= actual;
+    const clase = "semana" + (s.n === actual ? " actual" : "") + (abierta ? "" : " futura");
+    caja.append(el("article", { class: clase, style: { "--acento": s.color } },
+      el("div", { class: "n" }, String(s.n)),
+      el("div", {},
+        el("div", { class: "cabeza" }, el("h3", {}, s.nombre),
+          abierta ? el("span", { class: "insignia abierta" }, el("span", { class: "punto" }), "abierta")
+                  : el("span", { class: "insignia pronto" }, ZC.cuandoAbre(t, s.n))),
+        el("p", { class: "suave" }, s.anuncio),
+        el("div", { class: "chips", style: { marginTop: "8px" } }, chipsDe(s.addons, 5)),
+        el("div", { class: "borde" }, `Mundo de -${s.borde} a ${s.borde} · Nether ±${s.borde_nether}`))));
+  }
+
+  // (scrollLeft y no scrollIntoView: ese también movería la página hacia abajo)
+  if (cel && actual > 1) caja.scrollLeft = caja.children[actual - 1].offsetLeft - 16;
+
+  // ---------- eventos ----------
+  const ev = document.getElementById("eventos");
+  for (const e of t.eventos) {
+    const { nombre, que } = ZC.evento(e, t.economia.moneda);
+    const cuando = e.cuando ? e.cuando.join(" y ") : `resultados ${e.resultados}`;
+    ev.append(el("div", { class: "fila" },
+      el("div", {}, el("b", {}, nombre), el("br"), el("span", { class: "suave" }, que)),
+      el("span", { class: "cuando" }, `semana ${e.semana}`, el("span", { class: "c2" }, cuando))));
+  }
+
+  // ---------- sistemas ----------
+  const eco = t.economia, m = t.muerte || {};
+  const filas = [
+    [`${eco.moneda} y tienda`, `Empiezas con ${eco.saldo_inicial} y cada día que entras te caen ${eco.bono_diario}. Se gastan en la tienda de la brújula.`, "diario"],
+    ["Misiones", "Tres diarias (casual, minero y constructor) y una del server por semana, entre todos.", "diario"],
+    ["Volver a donde moriste", `Al reaparecer te llega una estrella. Tócala y te lleva a tus cosas por ${m.precio ?? 50} ${eco.moneda}.`, "al morir"],
+    ["El borde del mundo", "El mapa es un cuadrado que crece con las semanas, para que todos andemos cerca.", "crece"],
+  ];
+  const sis = document.getElementById("sistemas");
+  for (const [a, b, c] of filas) sis.append(el("div", { class: "fila" }, el("div", {}, el("b", {}, a), el("br"), el("span", { class: "suave" }, b)), el("span", { class: "cuando" }, c)));
+})();
+
+// ---------- pétalos de sakura (pixelados) ----------
+(() => {
+  const reducir = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const canvas = document.getElementById("petalos");
+  const ctx = canvas.getContext("2d");
+  const colores = ["#ff86bf", "#ffb3d6", "#e0569b"];
+  let petalos = [], w = 0, h = 0;
+  const medir = () => {
+    const r = canvas.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = r.width; h = r.height; canvas.width = w * dpr; canvas.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  };
+  const nuevo = (arriba) => ({
+    x: Math.random() * w, y: arriba ? -10 : Math.random() * h,
+    t: 3 + Math.floor(Math.random() * 3), vy: 0.25 + Math.random() * 0.45, vx: -0.2 + Math.random() * 0.5,
+    fase: Math.random() * Math.PI * 2, c: colores[Math.floor(Math.random() * colores.length)],
+  });
+  const dibujar = () => {
+    ctx.clearRect(0, 0, w, h);
+    for (const p of petalos) { ctx.fillStyle = p.c; ctx.globalAlpha = 0.85; ctx.fillRect(Math.round(p.x), Math.round(p.y), p.t, p.t); }
+  };
+  medir();
+  // En el cel, menos pétalos; y la animación se pausa cuando la portada ya no se ve (ahorra batería)
+  petalos = Array.from({ length: window.matchMedia("(max-width: 699px)").matches ? 12 : 22 }, () => nuevo(false));
+  dibujar();
+  window.addEventListener("resize", () => { medir(); dibujar(); });
+  if (!reducir) {
+    let visible = true, andando = false;
+    const paso = () => {
+      if (!visible) { andando = false; return; }
+      for (const p of petalos) {
+        p.fase += 0.02; p.y += p.vy; p.x += p.vx + Math.sin(p.fase) * 0.35;
+        if (p.y > h + 10 || p.x < -10 || p.x > w + 10) Object.assign(p, nuevo(true));
+      }
+      dibujar(); requestAnimationFrame(paso);
+    };
+    const arrancar = () => { if (!andando) { andando = true; requestAnimationFrame(paso); } };
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible) arrancar(); }).observe(canvas);
+    arrancar();
+  }
+})();
+</script>
+</body>
+</html>

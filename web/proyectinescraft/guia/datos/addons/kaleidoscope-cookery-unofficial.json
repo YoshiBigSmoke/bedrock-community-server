@@ -1,0 +1,1378 @@
+{
+ "slug": "kaleidoscope-cookery-unofficial",
+ "nombre": "Kaleidoscope Cookery",
+ "autor": "Kaleidoscope Official Production Team (mod original de Java); port a Bedrock por Loyallay",
+ "categoria": "cocina",
+ "lema": "Wok, olla, vaporera y más de 100 platillos con efectos",
+ "resumen": "Convierte tu casa en una cocina de verdad: wok, olla, vaporera, tabla de cortar, molino y tetera, más cultivos nuevos (tomate, chile, lechuga, arroz y té). Cocinas comida que llena mucho más que la vanilla y algunos platillos dan efectos útiles como Prisa minera, Resistencia al fuego, Respiración acuática o Velocidad por varios minutos. Muchos platillos se pueden poner en la mesa para que todos coman de ahí.",
+ "empezar": [
+  "La 'Guidebook' (la guía del addon, en español) no te la regalan en este server: craftéala con 1 Libro + 1 Arroz Semilla (también sirve una semilla de tomate, chile o lechuga, o una Arroz Panicle).",
+  "Haz una 'Cocina' (es la estufa): 8 de roca (cobblestone) alrededor de 1 fogata. Ponla bajo techo y préndela con encendedor (flint and steel) o carga ígnea. No gasta combustible: una vez prendida se queda así.",
+  "Craftea la 'Olla' (2 ladrillos + 5 lingotes de hierro) y ponla ENCIMA de la estufa prendida (también sirve encima de una fogata, fuego, lava, bloque de magma o un horno prendido).",
+  "Primer platillo fácil: a la olla dale clic con una cubeta de agua, luego con 1 hongo café o rojo. En 15 segundos está lista; sírvela dándole clic con una MACETA vacía: 'Brown/Red Hongo Pot Sopa' llena 18 de hambre.",
+  "Consigue semillas: ponte el 'Sombrero de paja' (4 trigo + 1 hilo) y rompe pasto: suelta semillas de tomate, chile, lechuga, té y arroz silvestre. El arroz silvestre también crece solo en el agua bajita de selvas, pantanos y manglares.",
+  "Haz el 'Wok' (7 lingotes de hierro), una 'Espátula de cocina' y consigue 'Aceite' (moliendo semillas en la Piedra de molino o matando cerdos con un cuchillo de cocina). Con el wok haces los guisados más llenadores, como 'Picante Pollo' (pollo crudo + chile) que llena 20.",
+  "Busca las cocinas abandonadas (casitas con estufa y 2 cofres) en planicies, desierto, sabana, taiga y nieve: traen semillas, aceite, cuchillo, sombrero y Páginas de receta."
+ ],
+ "grupos": [
+  {
+   "nombre": "Estaciones de cocina",
+   "cuantos": 9,
+   "ejemplos": [
+    "Wok",
+    "Olla",
+    "Cocina",
+    "Tabla de cortar",
+    "Vaporera",
+    "Tetera",
+    "Piedra de molino",
+    "Shawarma Spit",
+    "Tapa de olla"
+   ],
+   "como_conseguir": "Todas en la mesa de crafteo normal con hierro, ladrillo, cobre, bambú o roca. Wok, Olla, Vaporera y Tetera necesitan calor directamente abajo."
+  },
+  {
+   "nombre": "Herramientas y equipo",
+   "cuantos": 12,
+   "ejemplos": [
+    "Iron Cuchillo de cocina",
+    "Espátula de cocina",
+    "Sickle",
+    "Sombrero de paja",
+    "Sombrero de paja florido",
+    "Farmer's Overalls",
+    "Farmer's Work Pants",
+    "Farmer's Boots"
+   ],
+   "como_conseguir": "Mesa de crafteo (cuchillos de hierro/oro/diamante, espátula, hoz, sombreros, ropa de granjero). El cuchillo de netherita se mejora en la mesa de herrería. El cuchillo de hierro y el sombrero también salen en los cofres de las cocinas."
+  },
+  {
+   "nombre": "Cultivos y semillas",
+   "cuantos": 6,
+   "ejemplos": [
+    "Tomate Semilla",
+    "Chile Semilla",
+    "Lechuga Semilla",
+    "Wild Arroz Semilla",
+    "Arroz Semilla",
+    "Semilla de té"
+   ],
+   "como_conseguir": "Rompiendo pasto con el Sombrero de paja puesto, en los cofres y huertos de las cocinas abandonadas, y el arroz silvestre crece solo en agua bajita de selva, pantano y manglar. Cada fruto se puede craftear de vuelta a su semilla."
+  },
+  {
+   "nombre": "Ingredientes procesados",
+   "cuantos": 16,
+   "ejemplos": [
+    "Aceite",
+    "Flour",
+    "Crudo Dough",
+    "Crudo Fideos",
+    "Stuffed Dough",
+    "Crudo Carneball",
+    "Sashimi",
+    "Crudo Cerdo Belly",
+    "Crudo Cordero Chops",
+    "Crudo Cow Offal",
+    "Crudo Carne Cuts"
+   ],
+   "como_conseguir": "Piedra de molino (harina, arroz, aceite), tabla de cortar con cuchillo (cortes de carne, sashimi, fideos) y mesa de crafteo (masa, albóndigas, masa rellena)."
+  },
+  {
+   "nombre": "Platillos del Wok",
+   "cuantos": 46,
+   "ejemplos": [
+    "Picante Pollo",
+    "Estofado Ternera",
+    "Agridulce Cerdo",
+    "Scramble Huevo with Tomatees",
+    "Crystal Cordero Chop",
+    "Blaze Cordero Chop",
+    "Dongpo Cerdo",
+    "Candied Papas",
+    "Huevo Frito Arroz"
+   ],
+   "como_conseguir": "Wok sobre calor + aceite + ingredientes + voltear con espátula/pala. 10 segundos por tanda. También fríe carne y pescado vanilla de 9 en 9."
+  },
+  {
+   "nombre": "Platillos de Olla (sopas, fideos y arroz)",
+   "cuantos": 30,
+   "ejemplos": [
+    "Cocido Arroz",
+    "Ternera Fideos",
+    "Brown Hongo Pot Sopa",
+    "Seafood Miso Sopa",
+    "Wild Hongo Rabbit Sopa",
+    "Carmesí Fungus Pot Sopa",
+    "Dumpling",
+    "Cocido Zongzi"
+   ],
+   "como_conseguir": "Olla sobre calor + cubeta de agua (algunos de lava o leche) + ingredientes. 15 segundos. Se sirve con tazón, maceta o mano vacía según el platillo. 12 recetas ya las sabes; 18 se descubren (Páginas de receta, cocinando o recogiendo ciertos ingredientes)."
+  },
+  {
+   "nombre": "Vaporera y horno",
+   "cuantos": 5,
+   "ejemplos": [
+    "Baozi",
+    "Mantou",
+    "Qingtuan",
+    "Bambú Tube Arroz",
+    "Samsa"
+   ],
+   "como_conseguir": "Vaporera tapada sobre calor (15 segundos). La Samsa sale de meter Stuffed Dough al horno, ahumador o fogata."
+  },
+  {
+   "nombre": "Platillos de mesa de crafteo",
+   "cuantos": 15,
+   "ejemplos": [
+    "Golden Salad",
+    "Estofado Ternera on Arroz",
+    "Agridulce Cerdo on Arroz",
+    "Cold Roasted Carne",
+    "Desert Style Sashimi",
+    "Manzana Bandeja",
+    "Plato de Baozi"
+   ],
+   "como_conseguir": "Mesa de crafteo: tazones de arroz (arroz cocido + guisado del wok), platones de fruta, sashimis de bioma y la ensalada dorada."
+  },
+  {
+   "nombre": "Tés",
+   "cuantos": 10,
+   "ejemplos": [
+    "Biluochun",
+    "Tieguanyin",
+    "Ding Oolong Tea",
+    "Sakura Fubuki",
+    "Té con mantequilla",
+    "Flower Té",
+    "Té misterioso",
+    "Té con leche en olla de barro"
+   ],
+   "como_conseguir": "Hojas de té secas + un ingrediente = saquito; saquito + agua en la Tetera da 4 tazas. Son casi decorativos (1 de hambre); el 'Té con leche en olla de barro' (olla con leche + saquito) quita los efectos malos."
+  },
+  {
+   "nombre": "Muebles de cocina",
+   "cuantos": 36,
+   "ejemplos": [
+    "Roble Mesa",
+    "Roble Silla",
+    "Roble Taburete de cocinero",
+    "Abeto Mesa",
+    "Cerezo Silla",
+    "Bambú Taburete de cocinero"
+   ],
+   "como_conseguir": "Mesa, silla y taburete en 12 maderas (incluye bambú, carmesí, distorsionada y roble pálido). Mesa = 3 losas + 2 vallas; silla = 3 vallas + 3 losas; taburete = 5 tablones. En las sillas y taburetes te sientas tocándolos."
+  },
+  {
+   "nombre": "Decoración y almacenamiento",
+   "cuantos": 14,
+   "ejemplos": [
+    "Cesta de fruta",
+    "Estantes de cocina",
+    "Bote de basura",
+    "Espantapájaros",
+    "Fardo de paja",
+    "Ristra de chiles",
+    "Hongos ensartados",
+    "Farolillo rojo",
+    "Estandarte de té",
+    "Mesa de los Ocho Inmortales",
+    "Banco largo",
+    "Bandeja de bambú",
+    "Lata de aceite",
+    "Tarro de grasa"
+   ],
+   "como_conseguir": "Todo en mesa de crafteo. La cesta guarda 8 cosas, los estantes cuelgan 2 herramientas, el bote de basura guarda las últimas 3 pilas que tiraste."
+  },
+  {
+   "nombre": "Páginas de receta",
+   "cuantos": 18,
+   "ejemplos": [
+    "Recipe Page Beef Noodle",
+    "Recipe Page Borscht",
+    "Recipe Page Zongzi"
+   ],
+   "como_conseguir": "Solo en los cofres de las cocinas abandonadas (1 seguro y 50% de una segunda por cocina). Clic una vez para aprender la receta de olla y ganar 5 de XP."
+  }
+ ],
+ "items": [
+  {
+   "id": "kaleidoscope_cookery:guidebook",
+   "nombre": "Guidebook",
+   "que_hace": "Libro con toda la info del addon en español: estaciones, tiempos, recetas, nutrición de cada comida y tu progreso de recetas de olla. Desde aquí también puedes activar 'Requerir agacharse para colocar comida'.",
+   "como_conseguir": "Craftéalo (en este server no lo regalan al entrar).",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:book",
+     "kaleidoscope_cookery:rice"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:guidebook",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:iron_kitchen_knife",
+   "nombre": "Iron Cuchillo de cocina",
+   "que_hace": "Corta ingredientes en la Tabla de cortar. Si matas un cerdo (o piglin, hoglin) con cualquier cuchillo de cocina suelta Aceite. Se encanta como espada.",
+   "como_conseguir": "Mesa de crafteo; también sale en los cofres de las cocinas. Hay versión de oro, diamante (misma receta) y netherita (herrería).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "MM",
+     "MS"
+    ],
+    "clave": {
+     "M": "minecraft:iron_ingot",
+     "S": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:iron_kitchen_knife",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:netherite_kitchen_knife",
+   "nombre": "Netherite Cuchillo de cocina",
+   "que_hace": "El cuchillo de cocina más duro.",
+   "como_conseguir": "Mesa de herrería: plantilla de mejora de netherita + Diamond Cuchillo de cocina + lingote de netherita.",
+   "receta": {
+    "tipo": "herreria",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:netherite_upgrade_smithing_template",
+     "kaleidoscope_cookery:diamond_kitchen_knife",
+     "minecraft:netherite_ingot"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:netherite_kitchen_knife",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:kitchen_shovel",
+   "nombre": "Espátula de cocina",
+   "que_hace": "Voltea la comida en el Wok (cualquier pala vanilla también sirve). Además saca 1 de aceite del Tarro de grasa y lo pasa al Wok, y apaga la estufa.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "I  ",
+     " N ",
+     "  S"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "N": "minecraft:iron_nugget",
+     "S": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:kitchen_shovel",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:sickle",
+   "nombre": "Sickle",
+   "que_hace": "Hoz: rompe un cultivo maduro y cosecha y replanta todos los cultivos maduros iguales en un área de 5x2x5. Sirve con trigo, zanahoria, papa, betabel, verruga del Nether y los cultivos del addon. Se repara con pedernal.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AAB",
+     " CA",
+     "C  "
+    ],
+    "clave": {
+     "A": "minecraft:flint",
+     "B": "minecraft:string",
+     "C": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:sickle",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:straw_hat",
+   "nombre": "Sombrero de paja",
+   "que_hace": "Póntelo en la cabeza y rompe pasto: a veces suelta semillas de tomate, chile, lechuga, té o arroz silvestre (y poquito betabel, calabaza o sandía). Fortuna en la herramienta da más.",
+   "como_conseguir": "Mesa de crafteo; también en los cofres de las cocinas. La versión florida lleva además 4 amapolas y 4 dientes de león alrededor.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " W ",
+     " S ",
+     "WWW"
+    ],
+    "clave": {
+     "W": "minecraft:wheat",
+     "S": "minecraft:string"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:straw_hat",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:oil",
+   "nombre": "Aceite",
+   "que_hace": "Lo necesita el Wok para cocinar (1 por tanda). 9 aceites hacen un Bloque de aceite.",
+   "como_conseguir": "Piedra de molino: cualquier semilla (¡hasta las de trigo!) da 1 aceite. También al matar cerdos/piglins/hoglins con cuchillo de cocina y en los cofres de las cocinas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "1 semilla (trigo, betabel, calabaza, sandía, tomate, chile, lechuga, té, arroz) en la Piedra de molino"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:oil",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:flour",
+   "nombre": "Flour",
+   "que_hace": "Harina. Base para masa, sopa de bolitas de masa y más.",
+   "como_conseguir": "Piedra de molino: 1 trigo = 1 harina.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:wheat en la Piedra de molino"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:flour",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:raw_dough",
+   "nombre": "Crudo Dough",
+   "que_hace": "Masa cruda: para fideos, Mantou, masa rellena y la hamburguesa.",
+   "como_conseguir": "Mesa de crafteo: harina + cubeta de agua (hasta 8 harinas alrededor de la cubeta = 8 masas, te regresa la cubeta). O tira la harina al agua y se vuelve masa.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " F ",
+     " W "
+    ],
+    "clave": {
+     "F": "kaleidoscope_cookery:flour",
+     "W": "minecraft:water_bucket"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:raw_dough",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:raw_noodles",
+   "nombre": "Crudo Fideos",
+   "que_hace": "Fideos crudos para las sopas de fideos de la olla.",
+   "como_conseguir": "Masa cruda en la Tabla de cortar (4 cortes con cuchillo), o mantén presionado 'usar' con la masa en la mano 1.5 segundos.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:raw_dough",
+     "Tabla de cortar + cuchillo"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:raw_noodles",
+     "cantidad": 3
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:stuffed_dough_food",
+   "nombre": "Stuffed Dough",
+   "que_hace": "Masa rellena: de aquí salen Baozi (vaporera), Samsa (horno), Dumpling (olla con agua), Shengjian Mantou (olla con lava) y Carne Pie (wok).",
+   "como_conseguir": "Mesa de crafteo: masa cruda + 1 carne cruda (res, cerdo, pollo, cordero, conejo o los cortes del addon) + 1 verdura (zanahoria, papa, betabel, lechuga, tomate o chile).",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:raw_dough",
+     "minecraft:beef",
+     "minecraft:carrot"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:stuffed_dough_food",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:raw_meatball",
+   "nombre": "Crudo Carneball",
+   "que_hace": "Albóndiga cruda: para sopas de albóndiga o freír en el wok.",
+   "como_conseguir": "Mesa de crafteo: 2 carnes crudas iguales (res, cerdo, pollo, cordero o conejo) + 1 zanahoria = 3 albóndigas.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:beef",
+     "minecraft:beef",
+     "minecraft:carrot"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:raw_meatball",
+     "cantidad": 3
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:tomato_seed",
+   "nombre": "Tomate Semilla",
+   "que_hace": "Se planta en tierra arada. El tomate maduro se cosecha tocándolo (da 1-3 tomates) y la mata vuelve a crecer.",
+   "como_conseguir": "Sombrero de paja + pasto, cofres y huertos de cocinas abandonadas, o crafteando 1 Tomate.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:tomato"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:tomato_seed",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:chili_seed",
+   "nombre": "Chile Semilla",
+   "que_hace": "Se planta en tierra arada; da Red Chile y a veces Green Chile (20%). Se cosecha tocándola y vuelve a crecer.",
+   "como_conseguir": "Sombrero de paja + pasto, cofres de cocinas, o crafteando 1 chile.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:red_chili"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:chili_seed",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:lettuce_seed",
+   "nombre": "Lechuga Semilla",
+   "que_hace": "Se planta en tierra arada; da Lechuga y a veces una oruga (Caterpillar).",
+   "como_conseguir": "Sombrero de paja + pasto, cofres de cocinas, o crafteando 1 Lechuga.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:lettuce"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:lettuce_seed",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:wild_rice",
+   "nombre": "Wild Arroz Semilla",
+   "que_hace": "Se planta en agua bajita (1 bloque) sobre tierra, arena, arcilla, grava o lodo, con 2 bloques libres arriba. Da Arroz Panicle.",
+   "como_conseguir": "Rompe el arroz silvestre que crece solo en el agua de selvas, pantanos y manglares; sombrero de paja + pasto; cofres de cocinas.",
+   "receta": null
+  },
+  {
+   "id": "kaleidoscope_cookery:rice",
+   "nombre": "Arroz Semilla",
+   "que_hace": "Arroz: se planta igual que el silvestre y es el ingrediente del Cocido Arroz.",
+   "como_conseguir": "Piedra de molino: 1 Arroz Panicle = 3 arroz. Un Fardo de paja se descraftea en 9 panículas.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:rice_panicle",
+     "Piedra de molino"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:rice",
+     "cantidad": 3
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:tea_seed",
+   "nombre": "Semilla de té",
+   "que_hace": "Se planta en pasto/tierra; la mata madura da Hojas de té frescas y vuelve a crecer.",
+   "como_conseguir": "Rompiendo pasto con el Sombrero de paja; también crafteando 1 hoja de té fresca.",
+   "receta": null
+  },
+  {
+   "id": "kaleidoscope_cookery:recipe_page_beef_noodle",
+   "nombre": "Recipe Page (18 tipos)",
+   "que_hace": "Clic una vez: aprendes esa receta de olla (+5 XP). Si ya la sabías, igual se gasta y da 2 XP.",
+   "como_conseguir": "Solo en los cofres de las cocinas abandonadas.",
+   "receta": null
+  },
+  {
+   "id": "kaleidoscope_cookery:cooked_rice",
+   "nombre": "Cocido Arroz",
+   "que_hace": "Llena 6. Base de los tazones de arroz (14 de hambre).",
+   "como_conseguir": "Olla con agua + arroz (5 s por cada arroz, hasta 9 de una vez). Sírvelo con tazón.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:water_bucket",
+     "kaleidoscope_cookery:rice"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:cooked_rice",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:beef_noodle",
+   "nombre": "Ternera Fideos",
+   "que_hace": "Llena 14. De las comidas más fáciles y llenadoras.",
+   "como_conseguir": "Olla con agua + Crudo Fideos + res cruda (o Crudo Cow Offal). Sírvelo con tazón.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:water_bucket",
+     "kaleidoscope_cookery:raw_noodles",
+     "minecraft:beef"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:beef_noodle",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:brown_mushroom_pot_soup",
+   "nombre": "Brown Hongo Pot Sopa",
+   "que_hace": "Llena 18 con solo 1 hongo. También existe la de hongo rojo ('Red Hongo Pot Sopa'). Se puede poner como bloque.",
+   "como_conseguir": "Olla con agua + 1 hongo café. Sírvela con una MACETA (la maceta vuelve al comerla). La sabes desde el inicio.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:water_bucket",
+     "minecraft:brown_mushroom"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:brown_mushroom_pot_soup",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:spicy_chicken",
+   "nombre": "Picante Pollo",
+   "que_hace": "Llena 20. Se puede poner en la mesa y comer a mordidas (4 mordidas).",
+   "como_conseguir": "Wok: pollo crudo + Red/Green Chile (+ aceite y voltear). Sírvelo con tazón.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:oil",
+     "minecraft:chicken",
+     "kaleidoscope_cookery:red_chili"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:spicy_chicken",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:golden_salad",
+   "nombre": "Golden Salad",
+   "que_hace": "Llena 20 y da Resistencia por 100 s + Regeneración por 10 s. Ideal antes de pelear.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:golden_apple",
+     "minecraft:golden_apple",
+     "minecraft:golden_carrot",
+     "minecraft:golden_carrot",
+     "minecraft:glistering_melon_slice",
+     "minecraft:glistering_melon_slice",
+     "minecraft:bowl"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:golden_salad",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:crystal_lamb_chop",
+   "nombre": "Crystal Cordero Chop",
+   "que_hace": "Llena 13 y da Prisa minera II por 5 minutos. El favorito de los mineros.",
+   "como_conseguir": "Wok: cordero crudo + 1 fragmento de amatista. Sírvelo con tazón.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:oil",
+     "minecraft:mutton",
+     "minecraft:amethyst_shard"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:crystal_lamb_chop",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:samsa",
+   "nombre": "Samsa",
+   "que_hace": "Llena 8 y da Prisa minera II por 100 s.",
+   "como_conseguir": "Mete Stuffed Dough al horno, ahumador o fogata (también en el Shawarma Spit).",
+   "receta": {
+    "tipo": "horno",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:stuffed_dough_food"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:samsa",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:seafood_miso_soup",
+   "nombre": "Seafood Miso Sopa",
+   "que_hace": "Llena 6 y da Respiración acuática por 8 minutos.",
+   "como_conseguir": "Olla con agua + lechuga + bacalao, salmón o sashimi (o usa una cubeta con pez como base + lechuga). Receta por descubrir.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:water_bucket",
+     "kaleidoscope_cookery:lettuce",
+     "minecraft:cod"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:seafood_miso_soup",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:wild_mushroom_rabbit_soup",
+   "nombre": "Wild Hongo Rabbit Sopa",
+   "que_hace": "Llena 6 y da Velocidad por 8 minutos.",
+   "como_conseguir": "Olla con agua + conejo crudo + hongo (café o rojo). Receta por descubrir.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:water_bucket",
+     "minecraft:rabbit",
+     "minecraft:brown_mushroom"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:wild_mushroom_rabbit_soup",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:crimson_fungus_pot_soup",
+   "nombre": "Carmesí Fungus Pot Sopa",
+   "que_hace": "Llena 18 y da Resistencia al fuego por 2 minutos. La de hongo distorsionado hace lo mismo.",
+   "como_conseguir": "Olla con agua + 1 hongo carmesí (o distorsionado). Sírvela con maceta.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:water_bucket",
+     "minecraft:crimson_fungus"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:crimson_fungus_pot_soup",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:blaze_lamb_chop",
+   "nombre": "Blaze Cordero Chop",
+   "que_hace": "Llena 13 y da Resistencia al fuego por 80 s.",
+   "como_conseguir": "Wok: cordero crudo + polvo de blaze.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:oil",
+     "minecraft:mutton",
+     "minecraft:blaze_powder"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:blaze_lamb_chop",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:numbing_spicy_chicken",
+   "nombre": "Numbing Picante Pollo",
+   "que_hace": "Llena 13 y da Resistencia al fuego por 2 minutos.",
+   "como_conseguir": "Olla con LAVA + pollo crudo + chile.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:lava_bucket",
+     "minecraft:chicken",
+     "kaleidoscope_cookery:red_chili"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:numbing_spicy_chicken",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:baozi",
+   "nombre": "Baozi",
+   "que_hace": "Llena 8 y da Absorción por 80 s. Agachado + usar lo LANZA en vez de comerlo.",
+   "como_conseguir": "Vaporera: Stuffed Dough.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:stuffed_dough_food",
+     "Vaporera"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:baozi",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:zongzi",
+   "nombre": "Cocido Zongzi",
+   "que_hace": "Llena 8 y da Regeneración por 20 s.",
+   "como_conseguir": "Crudo Zongzi (arroz + nenúfar) en la olla con agua; se saca con la mano vacía.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:water_bucket",
+     "kaleidoscope_cookery:raw_zongzi"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:zongzi",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:braised_beef_rice_bowl",
+   "nombre": "Estofado Ternera on Arroz",
+   "que_hace": "Llena 14. Igual funcionan los otros tazones de arroz (Agridulce Cerdo on Arroz, Scramble Huevo with Tomatees on Arroz, etc.).",
+   "como_conseguir": "Mesa de crafteo: Cocido Arroz + Estofado Ternera (te regresa un tazón).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "AB"
+    ],
+    "clave": {
+     "A": "kaleidoscope_cookery:cooked_rice",
+     "B": "kaleidoscope_cookery:braised_beef"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:braised_beef_rice_bowl",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:clay_pot_milk_tea",
+   "nombre": "Té con leche en olla de barro",
+   "que_hace": "Quita los efectos malos (veneno, náusea, lentitud, debilidad, wither, oscuridad...) pero te DEJA los buenos. Mejor que la leche.",
+   "como_conseguir": "Olla con cubeta de LECHE + cualquier saquito de té; se sirve con maceta.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:milk_bucket",
+     "kaleidoscope_cookery:tieguanyin_tea_bag"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:clay_pot_milk_tea",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:dongpo_pork",
+   "nombre": "Dongpo Cerdo",
+   "que_hace": "Llena 20, se pone en la mesa para compartir.",
+   "como_conseguir": "Wok: chuleta de cerdo cruda + bambú.",
+   "receta": {
+    "tipo": "otro",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "kaleidoscope_cookery:oil",
+     "minecraft:porkchop",
+     "minecraft:bamboo"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:dongpo_pork",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "bloques": [
+  {
+   "id": "kaleidoscope_cookery:stove",
+   "nombre": "Cocina",
+   "que_hace": "Es la ESTUFA. Prendida da calor a lo que pongas encima. No gasta combustible. Se apaga con una pala/espátula, con cubeta de agua, con agua encima o si le llueve.",
+   "como_conseguir": "Mesa de crafteo (con fogata normal o de almas).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "###",
+     "#F#",
+     "###"
+    ],
+    "clave": {
+     "#": "minecraft:cobblestone",
+     "F": "minecraft:campfire"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:stove",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:pot",
+   "nombre": "Wok",
+   "que_hace": "Sartén para freír y guisar: aceite + hasta 9 ingredientes + voltear con espátula. 10 s por tanda.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "III",
+     "III",
+     " I "
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:pot",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:stockpot",
+   "nombre": "Olla",
+   "que_hace": "Para sopas, fideos, arroz, dumplings y tés con leche. Base de agua, lava o leche + hasta 9 ingredientes. 15 s.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "B B",
+     "I I",
+     "III"
+    ],
+    "clave": {
+     "B": "minecraft:brick",
+     "I": "minecraft:iron_ingot"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:stockpot",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:chopping_board",
+   "nombre": "Tabla de cortar",
+   "que_hace": "Pon carne, pescado o masa y córtala con el cuchillo: 1 carne = 3 cortes (pollo y conejo dan además 1 hueso), 1 pescado crudo = 3 Sashimi, 1 masa = 3 fideos.",
+   "como_conseguir": "Mesa de crafteo: 2 placas de presión de madera iguales (cualquier madera).",
+   "receta": {
+    "tipo": "sin_forma",
+    "patron": null,
+    "clave": null,
+    "ingredientes": [
+     "minecraft:wooden_pressure_plate",
+     "minecraft:wooden_pressure_plate"
+    ],
+    "resultado": {
+     "id": "kaleidoscope_cookery:chopping_board",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:steamer",
+   "nombre": "Vaporera",
+   "que_hace": "Cuece al vapor hasta 8 cosas (Baozi, Mantou, Qingtuan, arroz en bambú). Necesita calor abajo y estar tapada. Se apilan hasta 4 pisos sobre un solo fuego.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "TTT",
+     "BBB"
+    ],
+    "clave": {
+     "T": "minecraft:bamboo_trapdoor",
+     "B": "minecraft:bamboo_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:steamer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:teapot",
+   "nombre": "Tetera",
+   "que_hace": "Prepara 4 tazas de té con agua (o leche) + un saquito, sobre calor.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " I ",
+     "IBI",
+     "III"
+    ],
+    "clave": {
+     "I": "minecraft:copper_ingot",
+     "B": "minecraft:bucket"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:teapot",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:millstone",
+   "nombre": "Piedra de molino",
+   "que_hace": "Molino de 3x3 que mueve un animal: harina, arroz, aceite, tintes, piedras pulidas e incluso multiplica minerales.",
+   "como_conseguir": "Mesa de crafteo (la valla puede ser de cualquier madera).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " F ",
+     "SG ",
+     "TTT"
+    ],
+    "clave": {
+     "F": "minecraft:oak_fence",
+     "S": "minecraft:stick",
+     "G": "minecraft:grindstone",
+     "T": "minecraft:smooth_stone"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:millstone",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:shawarma_spit",
+   "nombre": "Shawarma Spit",
+   "que_hace": "Asador giratorio: cuece hasta 8 carnes por lado (30 s) mientras tenga señal de redstone. Quema si te pegas a él.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ICI",
+     "ICI"
+    ],
+    "clave": {
+     "I": "minecraft:chain",
+     "C": "minecraft:campfire"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:shawarma_spit",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:oil_pot",
+   "nombre": "Lata de aceite",
+   "que_hace": "Guarda hasta 256 de aceite y no lo pierde al romperla.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "P ",
+     "BS"
+    ],
+    "clave": {
+     "P": "minecraft:heavy_weighted_pressure_plate",
+     "B": "minecraft:bucket",
+     "S": "minecraft:stick"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:oil_pot",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:enamel_basin",
+   "nombre": "Tarro de grasa",
+   "que_hace": "Guarda hasta 32 de aceite; con la espátula sacas 1 y lo pasas al Wok.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "O",
+     "I",
+     "B"
+    ],
+    "clave": {
+     "O": "minecraft:stone_button",
+     "I": "minecraft:heavy_weighted_pressure_plate",
+     "B": "minecraft:bucket"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:enamel_basin",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:table_oak",
+   "nombre": "Roble Mesa (12 maderas)",
+   "que_hace": "Mesas que se unen solas; encima pones hasta 3 platos o comida. Con alfombra le pones mantel.",
+   "como_conseguir": "Mesa de crafteo con losas y vallas de la misma madera.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "SSS",
+     "F F"
+    ],
+    "clave": {
+     "S": "minecraft:oak_slab",
+     "F": "minecraft:oak_fence"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:table_oak",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:chair_oak",
+   "nombre": "Roble Silla (12 maderas)",
+   "que_hace": "Tócala para sentarte; agáchate para pararte.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "F  ",
+     "SSS",
+     "F F"
+    ],
+    "clave": {
+     "F": "minecraft:oak_fence",
+     "S": "minecraft:oak_slab"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:chair_oak",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:cook_stool_oak",
+   "nombre": "Roble Taburete de cocinero (12 maderas)",
+   "que_hace": "Banquito para sentarse.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "###",
+     "# #"
+    ],
+    "clave": {
+     "#": "minecraft:oak_planks"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:cook_stool_oak",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:fruit_basket",
+   "nombre": "Cesta de fruta",
+   "que_hace": "Guarda 8 cosas a la vista (comida, ingredientes). Mano vacía para sacar.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " S ",
+     "PCP",
+     "PPP"
+    ],
+    "clave": {
+     "S": "minecraft:stick",
+     "P": "minecraft:oak_planks",
+     "C": "minecraft:chest"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:fruit_basket",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:kitchenware_racks",
+   "nombre": "Estantes de cocina",
+   "que_hace": "Cuelga 2 herramientas o cuchillos en la pared (guarda encantamientos y nombre).",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "SSS",
+     "INI"
+    ],
+    "clave": {
+     "S": "minecraft:stick",
+     "I": "minecraft:iron_ingot",
+     "N": "minecraft:iron_nugget"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:kitchenware_racks",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:trash_can",
+   "nombre": "Bote de basura",
+   "que_hace": "Tira pilas de cosas; guarda las últimas 3 (agachado + mano vacía recupera la más reciente). La cuarta borra para siempre la más vieja.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "III",
+     "ICI",
+     "III"
+    ],
+    "clave": {
+     "I": "minecraft:iron_ingot",
+     "C": "minecraft:composter"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:trash_can",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:scarecrow",
+   "nombre": "Espantapájaros",
+   "que_hace": "Decoración para tu huerto: le puedes poner una herramienta, un farol y una cabeza.",
+   "como_conseguir": "Mesa de crafteo.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " H ",
+     "SPS",
+     " B "
+    ],
+    "clave": {
+     "H": "kaleidoscope_cookery:straw_hat",
+     "S": "minecraft:stick",
+     "P": "minecraft:pumpkin",
+     "B": "kaleidoscope_cookery:straw_block"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:scarecrow",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "kaleidoscope_cookery:straw_block",
+   "nombre": "Fardo de paja",
+   "que_hace": "Bloque decorativo de paja; se regresa a 9 panículas de arroz.",
+   "como_conseguir": "Mesa de crafteo: 9 Arroz Panicle.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "RRR",
+     "RRR",
+     "RRR"
+    ],
+    "clave": {
+     "R": "kaleidoscope_cookery:rice_panicle"
+    },
+    "ingredientes": null,
+    "resultado": {
+     "id": "kaleidoscope_cookery:straw_block",
+     "cantidad": 1
+    }
+   }
+  }
+ ],
+ "estructuras": [
+  {
+   "id": "kaleidoscope_cookery:plains_kitchen_feature",
+   "nombre": "Cocina de planicie",
+   "donde": "Overworld: planicies, planicies de girasoles y praderas (meadow)",
+   "que_tiene": "Casita de roca y roble con estufa (Cocina), fogata, huerto con 6 matas de tomate, cofre de cocina y cofre escondido",
+   "rareza": "Rara: ~1 de cada 300 chunks del bioma (27/8000 por chunk). Solo en terreno nuevo."
+  },
+  {
+   "id": "kaleidoscope_cookery:desert_kitchen_feature",
+   "nombre": "Cocina del desierto",
+   "donde": "Overworld: desierto",
+   "que_tiene": "Casita de arenisca con estufa, fogata, cofre de cocina y cofre escondido",
+   "rareza": "Rara: ~1 de cada 300 chunks de desierto. Solo en terreno nuevo."
+  },
+  {
+   "id": "kaleidoscope_cookery:savanna_kitchen_feature",
+   "nombre": "Cocina de sabana",
+   "donde": "Overworld: sabanas",
+   "que_tiene": "Casita de acacia con estufa, fogata, huerto con 12 matas de tomate y 2 cofres",
+   "rareza": "Rara: ~1 de cada 300 chunks de sabana. Solo en terreno nuevo."
+  },
+  {
+   "id": "kaleidoscope_cookery:taiga_kitchen_feature",
+   "nombre": "Cocina de taiga",
+   "donde": "Overworld: taiga y taiga gigante",
+   "que_tiene": "Casita de abeto y roca con estufa, fogata, huerto con 9 matas de tomate y 2 cofres",
+   "rareza": "Rara: ~1 de cada 300 chunks de taiga. Solo en terreno nuevo."
+  },
+  {
+   "id": "kaleidoscope_cookery:snowy_kitchen_feature",
+   "nombre": "Cocina nevada",
+   "donde": "Overworld: llanuras nevadas, biomas congelados, taiga nevada y laderas nevadas",
+   "que_tiene": "Cabaña de abeto con estufa, fogata, 9 ristras de chiles colgando y 2 cofres",
+   "rareza": "Rara: ~1 de cada 300 chunks del bioma. Solo en terreno nuevo."
+  },
+  {
+   "id": "kaleidoscope_cookery:wild_rice_feature_rules",
+   "nombre": "Arrozales silvestres",
+   "donde": "Overworld: agua bajita de selvas, pantanos y manglares",
+   "que_tiene": "Matas de arroz silvestre (kaleidoscope_cookery:wild_rice) en el agua",
+   "rareza": "Común en esos biomas (sobre todo selva y manglar). Solo en terreno nuevo."
+  }
+ ],
+ "mecanicas": [
+  "CALOR: Wok, Olla, Vaporera y Tetera solo cocinan si el bloque JUSTO abajo es calor activo: Cocina (estufa) prendida, fogata o fogata de almas prendida, fuego, lava, bloque de magma u horno/ahumador/alto horno funcionando.",
+  "WOK paso a paso: (1) ponlo sobre calor; (2) dale clic con Aceite (o con la espátula aceitada); el aceite solo dura 60 s si el wok sigue vacío; (3) agrega hasta 9 ingredientes, uno por clic: cada uno reinicia el tiempo de 10 s; (4) después del ÚLTIMO ingrediente dale UN clic con la Espátula de cocina o cualquier pala para voltear; (5) cuando termine, sírvelo con un tazón (o con la mano vacía si no lleva tazón).",
+  "Si no volteas la tanda (tienes 3 s extra después de los 10 s) o dejas la comida lista más de 20 s sobre el fuego, se QUEMA y se vuelve carbón vegetal; sácalo con la mano vacía.",
+  "Si en el wok juntas ingredientes que no forman receta, sale 'Suspicious Stir-Fry' (llena poco y da un efecto al azar, bueno o malo). Para sacar el último ingrediente agregado, dale clic con la mano vacía.",
+  "Para más porciones en el wok, repite el juego completo de ingredientes (máx. 9 cosas): 2 pollos + 2 chiles = 2 Picante Pollo, y sirves un tazón por porción. Carne o pescado vanilla solo (hasta 9) se fríe tal cual.",
+  "OLLA paso a paso: (1) sobre calor; (2) clic con cubeta de agua (algunas recetas usan lava o leche, y hay sopas de pescado que usan la cubeta con el pez); te regresa la cubeta; (3) agrega hasta 9 ingredientes; (4) en 15 s está lista (el arroz tarda 5 s por cada arroz); (5) sírvela con tazón, con maceta (las 'Pot Sopa' y el té con leche) o con la mano vacía (Dumpling, Zongzi, Shengjian Mantou). Si le quitas el calor se reinicia el tiempo.",
+  "En la olla casi siempre basta 1 de cada ingrediente: por ejemplo 1 fideo + 1 res = Ternera Fideos. Repetir ingredientes no da más platos (excepto arroz, dumplings, zongzi y shengjian, que dan uno por cada uno). Si la mezcla no es receta sale Estofado sospechoso (vanilla).",
+  "Las recetas de olla 'bloqueadas' SÍ se pueden cocinar; bloqueada solo significa que la Guía no te enseña los ingredientes. Se desbloquean con Páginas de receta, cocinándolas, al recoger salmón/hongo café/cordero/pez globo/hongos del Nether o al matar ovejas, cabras, conejos o salmones. Cada receta nueva da 5 XP.",
+  "TABLA DE CORTAR: dale clic con la carne/pescado/masa, luego 4 clics con el cuchillo y un 5º clic para que suelte el resultado (3 piezas). Agachado + clic recupera lo que pusiste.",
+  "VAPORERA: sobre calor (sirve sobre una fogata), mete la comida (un clic llena todos los huecos) y TÁPALA: cuando está llena (8) agáchate y dale clic, o pon otra vaporera encima. Solo cocina tapada. 15 s. Mano vacía saca todo. Hasta 4 pisos encima de un fuego.",
+  "PIEDRA DE MOLINO: ocupa 3x3. Mete hasta 8 cosas y en los siguientes 30 s debe haber un animal adulto parado sobre el molino: vaca, oveja, cabra, champiñaca, o caballo/burro/mula/llama DOMESTICADOS. El animal se queda dando vueltas; cada tanda tarda 5 s y sale por el frente. Agachado + mano vacía suelta al animal.",
+  "TETERA: sobre calor, cubeta de agua, un saquito de té (8 hojas de té secas alrededor de: semillas de trigo, concha de nautilo, aceite, aliento de dragón, pétalos rosas o pepita de hierro) o flores grandes (lila, rosal, peonía) para Flower Té. Al terminar se ROMPE la tetera para llevártela llena y servir en Tazas de té vacías (1 maceta = 1 taza) puestas en el suelo.",
+  "HOJAS DE TÉ: las frescas se secan en horno, fogata, wok o en la Bandeja de bambú (si llueve se vuelven a mojar).",
+  "COMIDA COLOCABLE: muchos platillos grandes ('Comida colocable') se ponen como bloque en la mesa y todos le dan mordidas (de 1 a 6 mordidas según el plato, casi siempre 3 o 4); al terminar suelta el tazón o maceta.",
+  "CULTIVOS: tomate, chile y lechuga en tierra arada; té en pasto/tierra; arroz en agua bajita. Necesitan luz 9+. El polvo de hueso ayuda. Tomate, chile y té se cosechan tocándolos y vuelven a crecer.",
+  "La oruga (Caterpillar) que sale de la lechuga hace crecer al instante a un pollito si se la das; comerla da Náusea; frita en el wok es 'Frito Caterpillar' (llena 12)."
+ ],
+ "tips": [
+  "Lo más barato y llenador: 'Brown/Red Hongo Pot Sopa' (olla + agua + 1 hongo, servida en maceta) llena 18. Y la de hongo carmesí o distorsionado además da Resistencia al fuego 2 min.",
+  "Para minar: 'Crystal Cordero Chop' (wok: cordero + amatista) = Prisa minera II por 5 minutos. La 'Samsa' (masa rellena al horno) da Prisa II por 100 s.",
+  "Para el agua: 'Seafood Miso Sopa' = Respiración acuática 8 min. Para correr: 'Wild Hongo Rabbit Sopa' = Velocidad 8 min.",
+  "Para el Nether: 'Carmesí/Distorsionado Fungus Pot Sopa' o 'Numbing Picante Pollo' = Resistencia al fuego 2 min.",
+  "Antes de un boss: 'Golden Salad' (Resistencia 100 s + Regeneración) y el 'Té con leche en olla de barro' te quita veneno, wither, náusea y lentitud sin quitarte los efectos buenos.",
+  "El aceite sale fácil: las semillas de TRIGO en la Piedra de molino dan 1 aceite cada una. Una vaca parada sobre el molino basta, no hay que domesticarla.",
+  "La estufa no gasta nada: prende una vez y úsala para siempre (pero bajo techo, la lluvia la apaga).",
+  "La Piedra de molino también muele minerales sacados con Toque de seda: mena de hierro = 3 hierro crudo, de cobre = 5, de oro = 3, de diamante = 2 diamantes, de lapislázuli o redstone = 7. Y lana = 3 hilos, hueso = 5 polvo de hueso.",
+  "La Hoz cosecha y replanta un área entera de un golpe: ahorra muchísimo tiempo con el trigo y las papas.",
+  "Pon el plato grande en la mesa del comedor y que todos coman de ahí: cada quien le da sus mordidas.",
+  "Activa en la Guía > Configuración la opción 'Requerir agacharse para colocar comida' para no poner platos sin querer cuando tocas un bloque.",
+  "Los tazones de arroz (arroz cocido + guisado del wok en la mesa de crafteo) llenan 14 y te regresan un tazón."
+ ],
+ "ojo": [
+  "Los chiles crudos lastiman al comerlos (rojo 2 de daño, verde 1). La oruga da Náusea, el 'Té misterioso' te deja ciego 15 s y el 'Suspicious Stir-Fry' puede darte Fatiga minera o Náusea.",
+  "En el wok, si no volteas con la espátula o no sacas la comida a tiempo, se quema y solo te queda carbón.",
+  "Si quitas el calor de la olla a medio cocinar, el tiempo empieza de cero.",
+  "Muchos platillos se colocan como bloque al tocar un bloque con ellos en la mano. Si no quieres eso, actívale 'Requerir agacharse para colocar comida' en la Guía.",
+  "La estufa se apaga con lluvia o agua encima: ponla bajo techo.",
+  "Las cocinas abandonadas y el arroz silvestre solo aparecen en terreno que se genera DESPUÉS de que se activó el addon (semana 1). Lo que ya se exploró en la semana 0 no los tiene: hay que ir a zonas nuevas.",
+  "La cocina solo avanza si hay alguien cerca (el server no simula chunks vacíos): no te vayas lejos mientras se cocina.",
+  "La traducción al español del addon está a medias: muchos nombres salen mezclados ('Picante Pollo', 'Ternera Fideos', 'Sickle', 'Flour'). Esta guía usa los nombres tal como salen en el juego.",
+  "La Hoz solo sirve con cultivos, no corta pasto ni flores."
+ ],
+ "conteo": "Unos 148 items y 130 bloques: 9 estaciones de cocina, 104 comidas en la enciclopedia (46 recetas de wok, 30 de olla, 4 de vaporera, ~15 de mesa de crafteo, 10 tés), 6 cultivos, 36 muebles (mesa, silla y taburete en 12 maderas), 14 decoraciones/almacenamiento, 18 Páginas de receta, 5 cocinas abandonadas que se generan en el mundo y arroz silvestre. 898 archivos de receta (unos 240 de crafteo y 659 de estaciones). Sin mobs."
+}

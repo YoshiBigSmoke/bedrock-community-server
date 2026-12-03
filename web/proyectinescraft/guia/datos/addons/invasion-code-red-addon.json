@@ -1,0 +1,840 @@
+{
+ "slug": "invasion-code-red-addon",
+ "nombre": "Invasion Code Red",
+ "categoria": "eventos",
+ "lema": "Los asaltos de aldea ahora traen bosses. Y los zombis, refuerzos.",
+ "resumen": "Mete más de 20 bosses y minibosses (Revenger, Gashslit, Spite Wing, Rampager, Mother Of All Creepers...) que llegan en los asaltos de aldea, más un 'Undead Raid' de 4 oleadas zombi que empiezas tú con un huevo. De noche salen zombis raros (vacas, ovejas y gallinas zombi, Unusual Creeper/Spider) y los bosses sueltan monedas para fabricar armaduras y espadas muy chetas.",
+ "empezar": [
+  "Desde que se abre (semana 4) ya cambia la noche: salen más zombis y variantes raras (Zombie Cow, Zombie Sheep, Unusual Creeper que explota como creeper cargado). Ve armado.",
+  "Para pelear contra bosses consigue una Botella Ominosa: la suelta el capitán illager (el del estandarte) y casi todos los bosses de este addon.",
+  "Tómate la botella y entra a una aldea: empieza un asalto (raid) normal de Minecraft. Aguanta las oleadas.",
+  "Cuando en el asalto llega un Evocador, el addon casi siempre (78%) mete además un boss al azar con illagers élite. Peleen en equipo.",
+  "Antes de ir: lleva lingotes de cobre (son la llave para pegarle al Revenger), pociones de daño, comida dorada y armadura buena. Pelea lejos de tu casa: muchos rompen bloques.",
+  "Junta las Power Red Coin y las botellas ominosas que sueltan los bosses: con las botellas repites el asalto y con las monedas fabricas armadura Cursed y espadas legendarias.",
+  "Asalto zombi: si un zombi del addon te suelta 'Spawn Undead Raid Staff', ponlo en un lugar abierto y defiende el báculo unos 7 minutos. Si aguanta, te quedas con el Undead Power Staff."
+ ],
+ "mobs": [
+  {
+   "id": "zom:revengerman",
+   "nombre": "Revenger (y sus formas Orbiter, Enforcer, Antagonist, Humiliator)",
+   "es_boss": true,
+   "donde": "Asaltos de aldea en el Overworld (o con huevo).",
+   "que_hace": "Súper Illager INMUNE a espadazos, flechas y explosiones: solo le entra magia (pociones de daño), wither, espinas y daño sónico. Truco: con un lingote de cobre en la mano úsalo sobre él (clic derecho / mantener presionado en cel; se gasta el lingote): queda aturdido ~4 s, le da wither y ahí sí recibe golpes. Pisotones que explotan (potencia 7, más que TNT), puñetazos con onda. Orbiter (590): lento pero con fuerza y resistencia. Enforcer (770): rápido, se teletransporta e invoca Enforcer Enders al bajar a 600, 420 y 180. Antagonist (570): invoca vexes. Humiliator (720): vuela y dispara. Al morir hace una animación de derrota.",
+   "vida": 690,
+   "suelta": "20-64 esmeraldas, 3 Power Red Coin, 1 Botella Ominosa, 1 'Call For Help' (invoca a Redeemed Man, un aliado) y 2 libros.",
+   "como_aparece": "Asalto de aldea (raid): cuando el asalto mete un Evocador (o, con el subpack 'chaos', un Ravager), el addon tira un dado e invoca un boss al azar con illagers élite. Cuando sale Revenger, cada una de sus 5 formas tiene 20%."
+  },
+  {
+   "id": "zom:gashslit",
+   "nombre": "Gashslit The Emperor",
+   "es_boss": true,
+   "donde": "Asaltos de aldea en el Overworld (o con huevo).",
+   "que_hace": "Espadachín con dashes y cortes en área (19 a 70 de daño), cortes a distancia, se teletransporta con perlas de ender, se cubre con escudo e invoca 4 Cursed Dragons (hasta 8, viven 39 s). Se hace más fuerte a 520, 300 y 150 de vida; a 300 entra en fase 2 (resistencia III por 2 min y ataques nuevos); casi muerto (10) aguanta todo y se acelera 15 s. Rompe bloques al chocar (piedra, tierra, pasto, tablas, obsidiana...).",
+   "vida": 680,
+   "suelta": "8-12 manzanas doradas encantadas, 2 Rose Diamond Sword, 3 Botellas Ominosas y 3 Power Red Coin.",
+   "como_aparece": "Asalto de aldea (raid): cuando el asalto mete un Evocador (o, con el subpack 'chaos', un Ravager), el addon tira un dado e invoca un boss al azar con illagers élite. Es de los más probables (9%)."
+  },
+  {
+   "id": "zom:spitewing",
+   "nombre": "Spite Wing / Darkest Wing",
+   "es_boss": true,
+   "donde": "Asaltos de aldea en el Overworld (o con huevo).",
+   "que_hace": "Spite Wing (460): vuela, tira flechas, invoca Large Vex, llama rayos (pueden prender fuego) y se cura. Darkest Wing (1200, su forma despierta): agujeros negros que explotan (rompen bloques), rayos del vacío, aura de wither y debilidad en 25 bloques, explosiones y pone su música de boss a TODO el server. Los dos rompen bloques al chocar.",
+   "vida": 460,
+   "suelta": "Spite Wing: 4-7 tótems de inmortalidad, Spiteful Sword, Botella Ominosa, 2 Power Red Coin y 5-7 fragmentos de amatista. Darkest Wing: 3 Enchanted Fruit, 3 Botellas Ominosas, 5 Power Red Coin, Void Spiteful Sword y 1 Power Void Coin.",
+   "como_aparece": "Asalto de aldea (raid): cuando el asalto mete un Evocador (o, con el subpack 'chaos', un Ravager), el addon tira un dado e invoca un boss al azar con illagers élite. Darkest Wing sale si usas un Dark Power Totem sobre Spite Wing (o directo en los subpacks hard_raid/chaos)."
+  },
+  {
+   "id": "zom:brawler",
+   "nombre": "Ravager Hunter (se convierte en Stonecutter Man)",
+   "es_boss": true,
+   "donde": "Asaltos de aldea en el Overworld.",
+   "que_hace": "Illager con arco y golpes (7). Llega con un Elite Evoker y con Cuccita. Cuando 'lo matas' no muere: se transforma en Stonecutter Man (fase 2).",
+   "vida": 230,
+   "suelta": "Nada propio: lo bueno lo suelta Stonecutter Man.",
+   "como_aparece": "Asalto de aldea (raid): cuando el asalto mete un Evocador (o, con el subpack 'chaos', un Ravager), el addon tira un dado e invoca un boss al azar con illagers élite."
+  },
+  {
+   "id": "zom:stonecutterman",
+   "nombre": "Stonecutter Man",
+   "es_boss": true,
+   "donde": "Sale de un Ravager Hunter derrotado (o con huevo).",
+   "que_hace": "Cuerpo a cuerpo muy pegador (19 a 38), saltos que empujan, embestidas y ráfagas de golpes. En ciertos momentos se cura con regeneración muy fuerte. Rompe bloques al chocar (piedra, cultivos, hojas, calabazas, puertas de madera...).",
+   "vida": 490,
+   "suelta": "Stone Cutter Sword, 1 cortapiedra, 3 Power Red Coin, 1 Botella Ominosa y 1 libro.",
+   "como_aparece": "Fase 2 del Ravager Hunter."
+  },
+  {
+   "id": "zom:purpurguy",
+   "nombre": "Illiam Afton (barra: Illiam The Necromancer)",
+   "es_boss": true,
+   "donde": "Asaltos de aldea en el Overworld (o con huevo).",
+   "que_hace": "Nigromante que invoca animatrónicos embrujados (Fredderick, Fredderica, Chico, Bunnyboo, Foxirina, Wolfie, Endo Golem...) y los 'hipnotiza' para que te ataquen. Escudo con explosiones moradas (potencia 2, rompen bloques) y daño sónico en 5.5 bloques.",
+   "vida": 515,
+   "suelta": "Golem Wrench, 1 Enchanted Fruit, 1 Botella Ominosa, 2 Power Red Coin y 2 libros.",
+   "como_aparece": "Asalto de aldea (raid): cuando el asalto mete un Evocador (o, con el subpack 'chaos', un Ravager), el addon tira un dado e invoca un boss al azar con illagers élite."
+  },
+  {
+   "id": "zom:illager_096",
+   "nombre": "Illager 096 (barra: White Terror)",
+   "es_boss": true,
+   "donde": "Asaltos de aldea en el Overworld (o con huevo).",
+   "que_hace": "Inmune al fuego y le quita daño a cada golpe (-4 cuerpo a cuerpo, -9 flechas, -13 explosiones): usa tu arma más fuerte. Grita: debilidad, oscuridad, 8 de daño sónico en ~9 bloques y sacude la cámara de TODOS. Invoca Illager Hounds y salta pegando 23. Rompe MUCHÍSIMOS bloques al chocar, hasta bloques de hierro, oro, diamante y obsidiana.",
+   "vida": 730,
+   "suelta": "2 Botellas Ominosas (el resto de su tabla usa ids que no existen).",
+   "como_aparece": "Asalto de aldea (raid): cuando el asalto mete un Evocador (o, con el subpack 'chaos', un Ravager), el addon tira un dado e invoca un boss al azar con illagers élite."
+  },
+  {
+   "id": "zom:ninja",
+   "nombre": "Red Star",
+   "es_boss": true,
+   "donde": "Asaltos de aldea en el Overworld (o con huevo).",
+   "que_hace": "Ninja: shurikens, patadas, muro de energía, esquiva. A 250 de vida empieza a sacar clones; a 55 se transforma (forma de 3 colas) y se cura. Su ataque Redsengan carga y explota (potencia 6, rompe bloques).",
+   "vida": 430,
+   "suelta": "20-64 esmeraldas, 1 Botella Ominosa, 2 Power Red Coin y 2 libros.",
+   "como_aparece": "Asalto de aldea (raid): cuando el asalto mete un Evocador (o, con el subpack 'chaos', un Ravager), el addon tira un dado e invoca un boss al azar con illagers élite."
+  },
+  {
+   "id": "zom:giant_shogun",
+   "nombre": "Rampager",
+   "es_boss": true,
+   "donde": "Asaltos de aldea en el Overworld (o con huevo).",
+   "que_hace": "Gigante: embestidas, saltos y pisotones con onda, te agarra y te 'ahorca' (te sube encima de él), y tira flechas al cargar. No le hace daño la caída, resiste golpes (-6) pero el fuego le duele el doble. Rompe bloques al chocar.",
+   "vida": 699,
+   "suelta": "20-64 esmeraldas, 1 Botella Ominosa, 2 Power Red Coin y 2 libros.",
+   "como_aparece": "Asalto de aldea (raid): cuando el asalto mete un Evocador (o, con el subpack 'chaos', un Ravager), el addon tira un dado e invoca un boss al azar con illagers élite."
+  },
+  {
+   "id": "zom:voidxndgiant_shogun",
+   "nombre": "Rampaging Void",
+   "es_boss": true,
+   "donde": "Solo con huevo o comando (no sale en asaltos).",
+   "que_hace": "Versión morada y más bestia del Rampager: pisotones de 60 a 80 de daño.",
+   "vida": 999,
+   "suelta": "Lo mismo que el Rampager.",
+   "como_aparece": "Solo /summon o huevo de creativo."
+  },
+  {
+   "id": "zom:xnd_samurai_illager",
+   "nombre": "Samurai Illager / Successor",
+   "es_boss": true,
+   "donde": "Asaltos de aldea en el Overworld (o con huevo).",
+   "que_hace": "Samurái: proyectiles de viento, cortes, dashes con teletransporte (el más fuerte pega 99), te levanta con levitación e invoca illagers élite. Successor es su forma despierta (690 de vida, barra de boss).",
+   "vida": 180,
+   "suelta": "Samurai Illager: Botella Ominosa y Samurai Chestplate. Successor: 8-12 manzanas doradas encantadas, Botella Ominosa, armadura completa Legendary Leaf Wood (4 piezas), 3 Power Red Coin y 1 Power Void Coin.",
+   "como_aparece": "Asalto de aldea (raid): cuando el asalto mete un Evocador (o, con el subpack 'chaos', un Ravager), el addon tira un dado e invoca un boss al azar con illagers élite. Successor sale si usas un Dark Power Totem sobre él (no se gasta) o directo en hard_raid/chaos."
+  },
+  {
+   "id": "zom:war_veteran",
+   "nombre": "War Veteran",
+   "es_boss": true,
+   "donde": "Asaltos de aldea en el Overworld.",
+   "que_hace": "Minijefe: dispara agujeros negros que explotan (rompen bloques), salta y llega con illagers élite.",
+   "vida": 180,
+   "suelta": "1 Botella Ominosa y 4 manzanas doradas.",
+   "como_aparece": "Asalto de aldea (raid): cuando el asalto mete un Evocador (o, con el subpack 'chaos', un Ravager), el addon tira un dado e invoca un boss al azar con illagers élite. Es de los más probables (8.8%)."
+  },
+  {
+   "id": "zom:mothercreeper",
+   "nombre": "Mother Of All Creepers",
+   "es_boss": true,
+   "donde": "Asaltos de aldea en el Overworld (o con huevo).",
+   "que_hace": "Inmune a explosiones; si le cae un rayo se carga y se pone peor. Invoca creepers, husks y Unusual/Giga Creepers, hace líneas de explosiones en cruz de hasta 10 bloques (rompen bloques), marca el 'suelo caliente' antes de explotar y te jala. Con 23 de vida o menos se puede domesticar con una manzana dorada encantada (40% por intento).",
+   "vida": 450,
+   "suelta": "2 Power Red Coin, 25-30 pólvora, 2-3 Botellas Ominosas y discos de música.",
+   "como_aparece": "Asalto de aldea (raid): cuando el asalto mete un Evocador (o, con el subpack 'chaos', un Ravager), el addon tira un dado e invoca un boss al azar con illagers élite. Con un Dark Power Totem se convierte en Twisted Mother."
+  },
+  {
+   "id": "zom:twistedmothercreeper",
+   "nombre": "Twisted Mother Of All Creepers",
+   "es_boss": true,
+   "donde": "Sale de la Mother Of All Creepers (o directo en hard_raid/chaos).",
+   "que_hace": "La Mother despierta: más vida y explosiones más fuertes (golpes de 20).",
+   "vida": 890,
+   "suelta": "2 Power Red Coin, 64 pólvora, 1 Power Void Coin, 2-3 Botellas Ominosas y discos de música.",
+   "como_aparece": "Usando un Dark Power Totem sobre la Mother Of All Creepers."
+  },
+  {
+   "id": "zom:firewall",
+   "nombre": "Fire Wall",
+   "es_boss": true,
+   "donde": "Solo con huevo o comando en la configuración normal.",
+   "que_hace": "Tipo blaze gigante: vuela, tira bolas de fuego que explotan (rompen bloques), invoca blazes y usa un escudo; cuando se lo rompes queda aturdido.",
+   "vida": 600,
+   "suelta": "Fire Crown (casco con protección 10), 1 Power Red Coin y 16 varas de blaze.",
+   "como_aparece": "Solo /summon o huevo (la regla del Nether que trae el subpack 'chaos' está mal escrita)."
+  },
+  {
+   "id": "zom:xndraidundead_staff",
+   "nombre": "Undead Necromancer Staff (barra: Undead Raid)",
+   "es_boss": false,
+   "donde": "Donde tú pongas el huevo 'Spawn Undead Raid Staff'.",
+   "que_hace": "No ataca: es el báculo que tienes que DEFENDER durante el Undead Raid (~7 min, 4 oleadas). Oscurece el cielo y se regenera poco a poco.",
+   "vida": 500,
+   "suelta": "Si aguanta: el Undead Power Staff. Si muere: nada ('Staff Lost!').",
+   "como_aparece": "Con el huevo, que sueltan los zombis del addon (1.9%, +10% por nivel de Saqueo) o el cofre ominoso de las Trial Chambers."
+  },
+  {
+   "id": "zom:elitexnd_vindicator",
+   "nombre": "Elite Vindicator",
+   "es_boss": false,
+   "donde": "Acompaña a los bosses en los asaltos.",
+   "que_hace": "Vindicador con hacha de diamante; a veces trae una Illager Cow.",
+   "vida": 90,
+   "suelta": "1 Botella Ominosa, 4 manzanas doradas y lo de un vindicador.",
+   "como_aparece": "Lo invocan los bosses al llegar."
+  },
+  {
+   "id": "zom:elitexnd_pillager",
+   "nombre": "Elite Pillager",
+   "es_boss": false,
+   "donde": "Acompaña a los bosses en los asaltos.",
+   "que_hace": "Saqueador con ballesta, más aguantador.",
+   "vida": 104,
+   "suelta": "1 Botella Ominosa, 4 manzanas doradas y lo de un saqueador.",
+   "como_aparece": "Lo invocan los bosses al llegar."
+  },
+  {
+   "id": "zom:xndelite_evocation_illager",
+   "nombre": "Elite Evoker",
+   "es_boss": false,
+   "donde": "Acompaña a los bosses en los asaltos.",
+   "que_hace": "Evocador de colmillos o curandero. Con 10 de vida o menos lo puedes domesticar dándole un tótem de inmortalidad (30%): domado te cura.",
+   "vida": 124,
+   "suelta": "1 Botella Ominosa y 4 manzanas doradas.",
+   "como_aparece": "Lo invocan casi todos los bosses."
+  },
+  {
+   "id": "zom:cuccita",
+   "nombre": "Cuccita",
+   "es_boss": false,
+   "donde": "Llega con el Ravager Hunter.",
+   "que_hace": "Illager peleador (golpes de 8). Se puede domesticar con lingote de hierro (20%) y domada sube a 230 de vida.",
+   "vida": 100,
+   "suelta": "Lo de una bruja.",
+   "como_aparece": "La invoca el Ravager Hunter."
+  },
+  {
+   "id": "zom:hound_illager",
+   "nombre": "Illager Hound",
+   "es_boss": false,
+   "donde": "Cerca de Illager 096.",
+   "que_hace": "Perro illager que muerde (6).",
+   "vida": 30,
+   "suelta": "Lo de una bruja.",
+   "como_aparece": "Los llama Illager 096 cuando grita."
+  },
+  {
+   "id": "zom:gashslitdragon",
+   "nombre": "Cursed Dragon",
+   "es_boss": false,
+   "donde": "Alrededor de Gashslit.",
+   "que_hace": "Dragoncito que dispara; muere de un golpe (5 de vida) y desaparece a los 39 s.",
+   "vida": 5,
+   "suelta": "Nada.",
+   "como_aparece": "Los invoca Gashslit de 4 en 4."
+  },
+  {
+   "id": "zom:vexlarge",
+   "nombre": "Large Vex / Dark Large Vex",
+   "es_boss": false,
+   "donde": "Alrededor de Spite Wing / Darkest Wing.",
+   "que_hace": "Vex grandes que atraviesan paredes. El oscuro (de Darkest Wing) tiene 70 de vida y pega 12.",
+   "vida": 30,
+   "suelta": "Nada.",
+   "como_aparece": "Los invoca Spite Wing (y Darkest Wing la versión oscura)."
+  },
+  {
+   "id": "zom:enforcer_enderman",
+   "nombre": "Enforcer Ender",
+   "es_boss": false,
+   "donde": "Alrededor del Revenger forma Enforcer.",
+   "que_hace": "Enderman más fuerte (pega 9).",
+   "vida": 57,
+   "suelta": "Lo de un enderman.",
+   "como_aparece": "Los invoca el Enforcer al bajar a 600, 420 y 180 de vida."
+  },
+  {
+   "id": "zom:fredderick",
+   "nombre": "Animatrónicos (Fredderick, Fredderica, Chico, Bunnyboo, Foxirina, Wolfie...)",
+   "es_boss": false,
+   "donde": "Alrededor de Illiam Afton.",
+   "que_hace": "Golems animatrónicos embrujados (25 a 100 de vida, golpes de 10 a 27); varios explotan (potencia 2). Si los haces tú (Endo Golem + Golem Wrench) son aliados, salvo que Illiam los hipnotice.",
+   "vida": 50,
+   "suelta": "1-3 huesos, 1-3 Mechanism Parts y a veces hierro.",
+   "como_aparece": "Los invoca Illiam Afton."
+  },
+  {
+   "id": "zom:xndvanillazombie",
+   "nombre": "Raider Zombie",
+   "es_boss": false,
+   "donde": "De noche en el Overworld y en el Undead Raid.",
+   "que_hace": "Zombi del addon (también versión jinete y bebé).",
+   "vida": 20,
+   "suelta": "0-2 carne podrida; 2.5% hierro, Broken Undead Shard, zanahoria o papa; 1.9% el huevo del Undead Raid (+10% por nivel de Saqueo).",
+   "como_aparece": "Spawn nocturno y oleadas del Undead Raid."
+  },
+  {
+   "id": "zom:zombiecow",
+   "nombre": "Zombie Cow / Zombie Sheep / Zombie Chicken / Zombie Alex",
+   "es_boss": false,
+   "donde": "De noche en el Overworld (praderas, llanuras, junglas, cerezos...) y en el Undead Raid.",
+   "que_hace": "Animales zombi y Alex zombi que te persiguen como zombis. Zombie Cow 30 de vida, Sheep 16, Alex 12, Chicken 6.",
+   "vida": 30,
+   "suelta": "Igual que el Raider Zombie (incluida la chance del huevo del Undead Raid).",
+   "como_aparece": "Spawn nocturno y oleadas del Undead Raid."
+  },
+  {
+   "id": "zom:xndzombiebat",
+   "nombre": "Zombat",
+   "es_boss": false,
+   "donde": "Cuevas oscuras y Undead Raid.",
+   "que_hace": "Murciélago zombi que sí ataca.",
+   "vida": 13,
+   "suelta": "Lo de una bruja.",
+   "como_aparece": "Spawn en cuevas sin luz (grupos de hasta 8)."
+  },
+  {
+   "id": "zom:xndskeleton",
+   "nombre": "Raider Skeleton / Raider Parched / Raider Zoglin",
+   "es_boss": false,
+   "donde": "Oleadas 3 y 4 del Undead Raid.",
+   "que_hace": "Esqueletos arqueros (20 y 16 de vida) y un zoglin (40).",
+   "vida": 20,
+   "suelta": "Lo de un esqueleto / zoglin.",
+   "como_aparece": "Solo en el Undead Raid."
+  },
+  {
+   "id": "zom:xndunusualzombie",
+   "nombre": "Unusual Zombie",
+   "es_boss": false,
+   "donde": "De noche en el Overworld (raro) y en la oleada final del Undead Raid.",
+   "que_hace": "Zombi grande (60-89 de vida) que hace dashes de 10 a 17 de daño y rompe bloques al chocar (tierra, pasto, tablas, piedra, obsidiana...).",
+   "vida": 89,
+   "suelta": "Igual que el Raider Zombie.",
+   "como_aparece": "Spawn nocturno poco común y Undead Raid."
+  },
+  {
+   "id": "zom:xndunusualspider",
+   "nombre": "Unusual Spider",
+   "es_boss": false,
+   "donde": "De noche y en cuevas profundas (debajo de Y 20).",
+   "que_hace": "Araña grande (60-120 de vida) que lanza telarañas pegajosas y muerde 12. Se puede domesticar (10%) con ojo de araña fermentado, panal, cubeta de ajolote o huevo de tortuga.",
+   "vida": 120,
+   "suelta": "Lo de un gato (cuerda).",
+   "como_aparece": "Spawn nocturno/cuevas, poco común."
+  },
+  {
+   "id": "zom:xndunusualcreeper",
+   "nombre": "Unusual Creeper / Unusual Giga Creeper",
+   "es_boss": false,
+   "donde": "De noche y en cuevas profundas.",
+   "que_hace": "Creepers del addon que explotan con potencia 6 (el doble que uno normal, como creeper cargado) y rompen bloques. El Giga (90-150 de vida) además dispara.",
+   "vida": 50,
+   "suelta": "Pólvora (lo de un creeper).",
+   "como_aparece": "Spawn nocturno/cuevas, poco común; también los invoca la Mother Of All Creepers."
+  },
+  {
+   "id": "zom:xndcave_cyclops",
+   "nombre": "Cave Cyclops",
+   "es_boss": false,
+   "donde": "Cuevas sin nada de luz.",
+   "que_hace": "Cíclope que pega 7.",
+   "vida": 28,
+   "suelta": "Cuero (lo de un caballo).",
+   "como_aparece": "Spawn subterráneo en oscuridad total (ver dudas: su filtro de altura está al revés)."
+  },
+  {
+   "id": "zom:piglin_hunt",
+   "nombre": "Piglin cazador / Piglin de esporas",
+   "es_boss": false,
+   "donde": "Nether (con los piglins normales).",
+   "que_hace": "Variantes de piglin con lanza de hueso o espada warped.",
+   "vida": 16,
+   "suelta": "Lo de un piglin; a veces su arma.",
+   "como_aparece": "Reemplazan a ~13% de los piglins que aparecen."
+  },
+  {
+   "id": "zom:xndtwigsticks",
+   "nombre": "Twig Stick / Carrotling",
+   "es_boss": false,
+   "donde": "Bosques, bosques de flores y llanuras, de día y de noche.",
+   "que_hace": "Plantitas caminantes que atacan a jugadores y no-muertos (pegan 3-4).",
+   "vida": 16,
+   "suelta": "Palos, manzanas, retoños, zanahorias o papas.",
+   "como_aparece": "Spawn natural en superficie."
+  },
+  {
+   "id": "zom:redeemedman",
+   "nombre": "Redeemed Man (aliado)",
+   "es_boss": false,
+   "donde": "Donde uses el item 'Call For Help'.",
+   "que_hace": "Revenger bueno: 600 de vida y pelea contra monstruos, illagers y vexes cerca de donde lo llamaste. Solo puede haber uno: si llamas otro, el anterior se va.",
+   "vida": 600,
+   "suelta": "Otro 'Call For Help'.",
+   "como_aparece": "Item 'Call For Help' (lo suelta el Revenger)."
+  },
+  {
+   "id": "zom:first_of_oak_golem_xnd",
+   "nombre": "First of Oak (aliado)",
+   "es_boss": false,
+   "donde": "Donde lo coloques.",
+   "que_hace": "Golem de roble de 600 de vida que ataca monstruos (menos creepers) e illagers con semillas y golpes. Dale semillas de trigo para domarlo (100%) y que te siga.",
+   "vida": 600,
+   "suelta": "Nada.",
+   "como_aparece": "Se fabrica (ver items)."
+  },
+  {
+   "id": "zom:peatato",
+   "nombre": "Plantas torreta (Peatato, Cleave Carrot, Crusade Carrot, Regen Rose)",
+   "es_boss": false,
+   "donde": "Donde plantes el tallo.",
+   "que_hace": "Estilo Plantas vs Zombis: el tallo crece y se vuelve torreta que dispara a no-muertos, monstruos e illagers. Regen Rose además cura a jugadores, mascotas y aldeanos en ~6 bloques y daña monstruos.",
+   "vida": 30,
+   "suelta": "Nada útil.",
+   "como_aparece": "Se fabrican (ver items)."
+  }
+ ],
+ "items": [
+  {
+   "id": "zom:codered_coin",
+   "nombre": "Power Red Coin",
+   "que_hace": "Moneda para fabricar la armadura Cursed, el Dark Power Totem y las espadas legendarias.",
+   "como_conseguir": "La sueltan casi todos los bosses (1 a 5 por boss).",
+   "receta": null
+  },
+  {
+   "id": "zom:codered_voidcoin",
+   "nombre": "Power Void Coin",
+   "que_hace": "Moneda rara para las 2 espadas más fuertes.",
+   "como_conseguir": "Darkest Wing, Successor y Twisted Mother Of All Creepers (1 cada uno).",
+   "receta": null
+  },
+  {
+   "id": "zom:enchanted_fruit",
+   "nombre": "Enchanted Fruit",
+   "que_hace": "Material para el Dark Power Totem, el First of Oak y la Vex Wing Scarlet Thorn Sword.",
+   "como_conseguir": "Illiam Afton (1) y Darkest Wing (3).",
+   "receta": null
+  },
+  {
+   "id": "zom:xnddark_totem",
+   "nombre": "Dark Power Totem",
+   "que_hace": "'Despierta' a un boss si lo usas sobre él: Spite Wing pasa a Darkest Wing, Samurai Illager a Successor (no se gasta), Mother Of All Creepers a Twisted Mother y el Revenger a su versión potenciada (800 de vida y fuerza III, pero pierde la inmunidad). Más difícil, mejor botín.",
+   "como_conseguir": "Se fabrica.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " N ",
+     "NIN",
+     " N "
+    ],
+    "clave": {
+     "N": "zom:codered_coin",
+     "I": "zom:enchanted_fruit"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "zom:xnddark_totem",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "zom:gashslit_weapon",
+   "nombre": "Rose Diamond Sword",
+   "que_hace": "Espada de 9 de daño y 7000 de durabilidad; en cada golpe invoca un Familiar Red Dragon que pelea de tu lado.",
+   "como_conseguir": "Gashslit suelta 2.",
+   "receta": null
+  },
+  {
+   "id": "zom:legendary_ironsword",
+   "nombre": "Spiteful Sword",
+   "que_hace": "Espada de 8 de daño y 2000 de durabilidad; en cada golpe invoca un Large Vex aliado.",
+   "como_conseguir": "Spite Wing.",
+   "receta": null
+  },
+  {
+   "id": "zom:darkestwing_voidsword",
+   "nombre": "Void Spiteful Sword",
+   "que_hace": "Espada de 17 de daño y 5000 de durabilidad; al pegar invoca un Dark Large Vex aliado y un rayo del vacío.",
+   "como_conseguir": "Darkest Wing.",
+   "receta": null
+  },
+  {
+   "id": "zom:cuccita",
+   "nombre": "Stone Cutter Sword",
+   "que_hace": "Espada de 8 de daño; cada golpe te da 2 s de regeneración.",
+   "como_conseguir": "Stonecutter Man.",
+   "receta": null
+  },
+  {
+   "id": "zom:xndsucy_samurai_sword",
+   "nombre": "Legendary Successor Samurai",
+   "que_hace": "Espada de 17 de daño y 5000 de durabilidad. Al pegar haces un dash con 3 cortes de 39 en 3.5 bloques; con clic derecho (cada 0.5 s) haces otro dash de 13+24+13. OJO: le pega a TODO lo que esté cerca, también a tus amigos y mascotas.",
+   "como_conseguir": "Se fabrica.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " X ",
+     "DID",
+     " X "
+    ],
+    "clave": {
+     "X": "zom:codered_coin",
+     "D": "zom:gashslit_weapon",
+     "I": "zom:codered_voidcoin"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "zom:xndsucy_samurai_sword",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "zom:vex_wing_chainsaw_susanoo_sword",
+   "nombre": "Vex Wing Scarlet Thorn Sword",
+   "que_hace": "La espada más fuerte: 24 de daño y 4000 de durabilidad; al pegar te cura un poco e invoca un dragón, una Purplant y un Large Vex aliados.",
+   "como_conseguir": "Se fabrica.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "NXN",
+     "DIH",
+     "NXV"
+    ],
+    "clave": {
+     "N": "zom:codered_coin",
+     "X": "zom:gashslit_weapon",
+     "D": "zom:legendary_ironsword",
+     "I": "zom:enchanted_fruit",
+     "H": "zom:cuccita",
+     "V": "zom:codered_voidcoin"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "zom:vex_wing_chainsaw_susanoo_sword",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "zom:xndraidundead_staff_spawn_egg",
+   "nombre": "Spawn Undead Raid Staff",
+   "que_hace": "Huevo que empieza el Undead Raid donde lo pongas (se usa como cualquier huevo, también en survival).",
+   "como_conseguir": "Lo sueltan los zombis del addon (Raider Zombie, Zombie Cow/Sheep/Chicken/Alex, Unusual Zombie): 1.9% si los matas tú, +10% por cada nivel de Saqueo (con Saqueo III ~32%). También puede salir en el cofre ominoso de las Trial Chambers.",
+   "receta": null
+  },
+  {
+   "id": "zom:xndraidundead_staff",
+   "nombre": "Undead Power Staff",
+   "que_hace": "Báculo de 7 de daño; al pegar suelta un rayo verde. Con clic derecho (cada 2.2 s) invoca un zombi aliado a cambio de medio corazón tuyo, o tira un rayo verde.",
+   "como_conseguir": "Premio por ganar el Undead Raid.",
+   "receta": null
+  },
+  {
+   "id": "zom:gashslit_head_armor",
+   "nombre": "Armadura Cursed (Cursed Helmet / chestplate / Skirt / Boots)",
+   "que_hace": "Mejor que la netherite: protección 12 casco, 16 peto, 8 pantalón y 8 botas (la netherite da 3/8/6/3). Durabilidad 1200-1400.",
+   "como_conseguir": "Se fabrica mejorando cada pieza de netherite con Power Red Coin: el casco lleva 4 monedas; peto, pantalón y botas llevan 2.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " N ",
+     "NIN",
+     " N "
+    ],
+    "clave": {
+     "N": "zom:codered_coin",
+     "I": "minecraft:netherite_helmet"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "zom:gashslit_head_armor",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "zom:gashslit_chestplate",
+   "nombre": "Cursed chestplate",
+   "que_hace": "Peto con protección 16.",
+   "como_conseguir": "Se fabrica (mismo patrón para Cursed Skirt con pantalón de netherite y Cursed Boots con botas de netherite).",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "   ",
+     "NIN",
+     "   "
+    ],
+    "clave": {
+     "N": "zom:codered_coin",
+     "I": "minecraft:netherite_chestplate"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "zom:gashslit_chestplate",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "zom:successor_chestplate",
+   "nombre": "Armadura Legendary Leaf Wood",
+   "que_hace": "La mejor armadura del addon: protección 14 casco, 18 peto, 10 pantalón y 10 botas.",
+   "como_conseguir": "El Successor suelta las 4 piezas.",
+   "receta": null
+  },
+  {
+   "id": "zom:firewall_armor",
+   "nombre": "Fire Crown",
+   "que_hace": "Casco con protección 10 y 1400 de durabilidad.",
+   "como_conseguir": "Fire Wall.",
+   "receta": null
+  },
+  {
+   "id": "zom:xndsamurai_chestplate",
+   "nombre": "Samurai Chestplate",
+   "que_hace": "Peto con protección 8 (340 de durabilidad).",
+   "como_conseguir": "Samurai Illager.",
+   "receta": null
+  },
+  {
+   "id": "zom:wither_armor_rare",
+   "nombre": "Pure Netherite Helmet / Pure Netherite Hero Helmet",
+   "que_hace": "Cascos con protección 7 y 15.",
+   "como_conseguir": "Algunos esqueletos wither del Nether aparecen con ellos puestos (y con espada de piedra negra); a veces los sueltan.",
+   "receta": null
+  },
+  {
+   "id": "zom:redeemedman_spawn_item",
+   "nombre": "Call For Help",
+   "que_hace": "Invoca a Redeemed Man, un Revenger aliado de 600 de vida que pelea contra monstruos e illagers.",
+   "como_conseguir": "Lo suelta el Revenger.",
+   "receta": null
+  },
+  {
+   "id": "zom:dagger",
+   "nombre": "Golem Wrench",
+   "que_hace": "Arma de 6 de daño. Úsala sobre un Endo Golem para convertirlo en un animatrónico aliado al azar.",
+   "como_conseguir": "Illiam Afton.",
+   "receta": null
+  },
+  {
+   "id": "zom:mechanism_parts",
+   "nombre": "Mechanism Parts",
+   "que_hace": "Material para el Endo Golem.",
+   "como_conseguir": "Lo sueltan los animatrónicos (1-3) y los Endo Golem (hasta 20). Su receta está rota (pide un item que no existe).",
+   "receta": null
+  },
+  {
+   "id": "zom:xnd_endo_skeleton_placer",
+   "nombre": "endo golem",
+   "que_hace": "Coloca un Endo Golem (esqueleto de animatrónico). Con una Golem Wrench lo conviertes en animatrónico aliado.",
+   "como_conseguir": "Se fabrica.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     "ADA",
+     "DXD",
+     "ADA"
+    ],
+    "clave": {
+     "A": "minecraft:iron_ingot",
+     "D": "zom:mechanism_parts",
+     "X": "minecraft:armor_stand"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "zom:xnd_endo_skeleton_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "zom:first_of_oak_golem_xnd_item",
+   "nombre": "first of oak",
+   "que_hace": "Coloca al First of Oak, golem aliado de 600 de vida que defiende de monstruos e illagers.",
+   "como_conseguir": "Se fabrica.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " N ",
+     "NIN",
+     " N "
+    ],
+    "clave": {
+     "N": "minecraft:oak_log",
+     "I": "zom:enchanted_fruit"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "zom:first_of_oak_golem_xnd_item",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "zom:peatato_placer",
+   "nombre": "Peatato Stem",
+   "que_hace": "Planta un tallo que crece en Peatato, torreta que dispara chícharos a no-muertos y monstruos.",
+   "como_conseguir": "Se fabrica.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " I ",
+     " D ",
+     " X "
+    ],
+    "clave": {
+     "I": "minecraft:potato",
+     "D": "minecraft:moss_block",
+     "X": "minecraft:soul_soil"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "zom:peatato_placer",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "zom:xndcleave_carrot_item",
+   "nombre": "Cleave Carrot Stem",
+   "que_hace": "Planta un tallo que crece en Cleave Carrot, zanahoria peleadora que corta a los enemigos.",
+   "como_conseguir": "Se fabrica.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " I ",
+     " D ",
+     " X "
+    ],
+    "clave": {
+     "I": "minecraft:carrot",
+     "D": "minecraft:pumpkin_seeds",
+     "X": "minecraft:soul_soil"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "zom:xndcleave_carrot_item",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "zom:xndgolden_cc_stem_item",
+   "nombre": "Crusade Carrot",
+   "que_hace": "Planta un tallo que crece en Crusade Carrot, zanahoria dorada más fuerte (67 de vida).",
+   "como_conseguir": "Se fabrica.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " I ",
+     "CDC",
+     " X "
+    ],
+    "clave": {
+     "I": "minecraft:carrot",
+     "C": "minecraft:gold_nugget",
+     "D": "minecraft:pumpkin_seeds",
+     "X": "minecraft:soul_soil"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "zom:xndgolden_cc_stem_item",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "zom:xndregenrose_stem_item",
+   "nombre": "Rose Stem",
+   "que_hace": "Planta un tallo que crece en Regen Rose: cura a jugadores, mascotas y aldeanos cerca y daña monstruos.",
+   "como_conseguir": "Se fabrica.",
+   "receta": {
+    "tipo": "mesa",
+    "patron": [
+     " I ",
+     "CDC",
+     " X "
+    ],
+    "clave": {
+     "I": "minecraft:rose_bush",
+     "C": "minecraft:red_tulip",
+     "D": "minecraft:redstone_block",
+     "X": "minecraft:soul_soil"
+    },
+    "ingredientes": [],
+    "resultado": {
+     "id": "zom:xndregenrose_stem_item",
+     "cantidad": 1
+    }
+   }
+  },
+  {
+   "id": "zom:villager_knife",
+   "nombre": "villager knife / emerald crossbow",
+   "que_hace": "Iban a ser armas de intercambio con Gero, pero NO cargan en el server (formato viejo; el log de BDS lo marca como error).",
+   "como_conseguir": "No se pueden conseguir.",
+   "receta": null
+  }
+ ],
+ "eventos": [
+  {
+   "nombre": "Asalto con bosses (raid)",
+   "cuando": "Es el asalto de aldea normal de Minecraft: tómate una Botella Ominosa (la suelta el capitán illager, el del estandarte) y entra a una aldea. Cuando el asalto saca a un Evocador (en las oleadas altas) o a un Ravager con Evocador encima, el addon invoca un 'generador' invisible que tira un dado.",
+   "que_pasa": "Configuración normal: 22% no pasa nada y 78% aparece UN boss al azar (Gashslit 9%, War Veteran 8.8%, Samurai Illager 8.8%, Mother Of All Creepers 8.1%, Red Star 7.2%, Illiam Afton 7%, Revenger 6.3%, Ravager Hunter 6.3%, Rampager 6.1%, Illager 096 5.4%, Spite Wing 5.4%) con illagers élite. Con más nivel de Mal Presagio hay oleadas extra y más chances.",
+   "recompensa": "El botín del boss (Power Red Coin, botellas ominosas para repetir, armas y armadura) más lo normal del asalto (Héroe de la Aldea)."
+  },
+  {
+   "nombre": "Undead Raid (asalto zombi)",
+   "cuando": "Cuando alguien coloca el huevo 'Spawn Undead Raid Staff'. Aparece el báculo con barra verde 'Undead Raid' y se hace de noche para todo el server.",
+   "que_pasa": "4 oleadas en unos 7 minutos alrededor del báculo: 1) Raider Zombies, Zombie Alex, vacas y gallinas zombi; 2) más zombis, ovejas zombi y Zombats; 3) se suman Raider Skeletons; 4 final) Parched, Zoglin y Unusual Zombies. Cada oleada jala hacia el báculo a todos los zombis/no-muertos que estén cargados en el mundo.",
+   "recompensa": "Si el báculo sobrevive: 'Raid Won!', se hace de día y te deja el Undead Power Staff. Si lo matan: 'Staff Lost!' y sigue de noche."
+  },
+  {
+   "nombre": "Noches de invasión del server (semana 4)",
+   "cuando": "Miércoles y sábado a las 21:00 (hora CDMX) de la semana 4, con avisos a los 30, 10 y 1 minutos (config/temporada.toml, evento 'invasion-final').",
+   "que_pasa": "Evento en vivo del server (lo corre el plugin zenicraft-temporada): oleadas de la invasión entre todos.",
+   "recompensa": "500 Pines para quienes participen (borrador). La misión del server de esa semana es acabar entre todos con 300 invasores ('zom:*') y da un 'oa:uplink_remote' (Orbital Arsenal)."
+  }
+ ],
+ "mecanicas": [
+  "Los bosses NO salen solos por el mapa: llegan en los asaltos de aldea. Para pelear, alguien tiene que provocar un asalto con una Botella Ominosa.",
+  "Casi todos los bosses y los illagers élite sueltan Botellas Ominosas: con eso se puede encadenar asalto tras asalto.",
+  "El Revenger y sus formas son inmunes a golpes, flechas y explosiones hasta que los aturdes usando un lingote de cobre sobre ellos (se gasta). Las pociones de daño, el wither y las espinas sí les hacen daño siempre.",
+  "Dark Power Totem: usado sobre ciertos bosses los 'despierta' en una forma más dura con mejor botín (Darkest Wing, Successor, Twisted Mother, Revenger potenciado).",
+  "Se pueden domar: Mother Of All Creepers (con 23 de vida o menos, manzana dorada encantada, 40%), Elite Evoker (con 10 o menos, tótem de inmortalidad, 30%), Cuccita (lingote de hierro, 20%), Unusual Spider (10%), First of Oak (semillas de trigo, 100%).",
+  "Aliados: Redeemed Man ('Call For Help'), First of Oak, animatrónicos (Endo Golem + Golem Wrench), plantas torreta y las espadas que invocan dragones y vexes al pegar.",
+  "De noche el addon agrega mucho spawn: zombis del addon (Raider Zombie, Zombie Cow/Sheep/Chicken/Alex) y, raros, Unusual Zombie/Spider/Creeper y Giga Creeper; en cuevas, Zombats y Cave Cyclops.",
+  "El addon trae 3 'subpacks' de comportamiento que cambian los bosses de los asaltos: 'Default'; 'power totem mobs spawning' (hard_raid: casi nunca falla y agrega Darkest Wing, Successor y Twisted Mother); 'chaos spawning' (además cada Ravager del asalto también trae boss).",
+  "Las barras de boss se ven de 55 a 120 bloques según el boss (Undead Raid a 120)."
+ ],
+ "tips": [
+  "Lleva varios lingotes de cobre para el Revenger: sin cobre (o pociones de daño) no le haces nada.",
+  "Contra el Rampager usa fuego (Aspecto Ígneo o flechas de fuego): le duele el doble.",
+  "Contra Illager 096 las flechas casi no sirven (-9 por flecha): usa tu mejor espada y en grupo.",
+  "A la Mother Of All Creepers no le hacen nada las explosiones; y si hay tormenta, un rayo la hace más fuerte.",
+  "Provoca los asaltos en una aldea alejada de las casas de todos: los bosses rompen bloques y sus ataques explotan.",
+  "Para conseguir el huevo del Undead Raid, mata zombis del addon con una espada con Saqueo III (~32% por zombi).",
+  "Pon plantas torreta, Regen Roses y un First of Oak alrededor del báculo antes de empezar el Undead Raid.",
+  "La armadura Cursed se hace sobre netherite: guarda tus piezas de netherite y junta monedas (4 para el casco, 2 para cada otra pieza).",
+  "Para ops: todos los bosses se pueden invocar con /summon (zom:gashslit, zom:revengerman, zom:spitewing, zom:illager_096, zom:ninja, zom:giant_shogun, zom:purpurguy, zom:mothercreeper, zom:firewall, zom:xnd_samurai_illager...)."
+ ],
+ "ojo": [
+  "Muchas explosiones del addon rompen bloques (respetan la regla mobGriefing): Revenger y Gero potencia 7 (más que TNT), Unusual/Giga Creeper y Red Star 6, Darkest Wing 4-5, agujeros negros 4, bolas de fuego, Illiam y Mother 2.",
+  "Además rompen bloques solo con chocar: Illager 096 (¡hasta bloques de hierro, oro, diamante y obsidiana!), Gashslit, Spite Wing y Unusual Zombie (tierra, pasto, tablas, piedra, obsidiana), Rampager y Stonecutter Man (piedra, cultivos, hojas, calabazas, puertas).",
+  "Afectan a TODO el server aunque estés lejos: la cámara tiembla a todos con los pisotones/gritos (/camerashake @a), el Undead Raid pone noche o día para todos (/time set) y Darkest Wing y el Undead Raid ponen música para todos (/music).",
+  "El Undead Raid teletransporta a todos los zombis y no-muertos cargados del mundo alrededor del báculo (también los que estaban cerca de otros jugadores).",
+  "Los rayos de Spite Wing pueden prender fuego.",
+  "Las armas con daño en área (Legendary Successor Samurai, Undead Power Staff) le pegan también a tus amigos y mascotas.",
+  "Usar ciertas armas del addon apaga la regla del mundo sendcommandfeedback (y commandblockoutput): los ops dejan de ver la respuesta de sus comandos en el chat hasta que alguien la vuelva a prender.",
+  "Las espadas que invocan aliados lo hacen en CADA golpe: con varios peleando puede haber muchos bichos y lag.",
+  "Sobrescribe cosas vanilla: piglin, esqueleto wither, Happy Ghast, las reglas de aparición de gatos y conejos, y la tabla del cofre ominoso de las Trial Chambers (le agrega el huevo del Undead Raid).",
+  "La misión del server con 'zom:*' también cuenta zombis del addon que salen de noche, plantitas y aliados del addon, no solo invasores de evento.",
+  "Viene con muchos errores de contenido (el log de BDS los marca): algunos items no cargan, 2 recetas están rotas y varios filtros de mobs fallan."
+ ],
+ "conteo": "175 entidades 'zom:' (16 con barra de boss, algunos con varias formas: el Revenger tiene 8; ~45 mobs y aliados; el resto son entidades invisibles de ataques), 4 entidades vanilla sobrescritas, 48 items, 15 recetas (2 rotas), 3 subpacks de comportamiento y 2 de texturas."
+}

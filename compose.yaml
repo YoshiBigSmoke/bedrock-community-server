@@ -1,0 +1,71 @@
+# ProyectinesCraft — servicios del server.
+# El mismo archivo corre en tu PC (pruebas) y en el VPS (producción).
+# En el VPS, el archivo .env tiene COMPOSE_PROFILES=prod y eso prende el broadcaster.
+name: zenicraft
+
+services:
+  survival:
+    # Versión FIJA, nunca "latest": Endstone 0.11.15 = Bedrock 1.26.60 (subida el 28-oct: los clientes ya iban en 1.26.60).
+    # Para actualizar: cambiar el tag, probar en la PC y luego hacer deploy.
+    image: endstone/endstone:0.11.15
+    container_name: zenicraft-survival
+    restart: unless-stopped
+    # Mantiene abierta la consola del server (scripts/zeni.sh consola)
+    stdin_open: true
+    tty: true
+    # OJO apagado: Docker manda la señal de apagar al proceso 1 (el lanzador de Endstone), que no la
+    # atiende: a los 30 s Docker lo MATA sin guardar. El 26-oct se probó `init: true` + `stop_signal:
+    # SIGINT` (tini como proceso 1) y sí apagaba limpio, PERO desde entonces el server tronó (SIGSEGV
+    # en Level::tick) en cada entrada de un jugador al local, y el VPS (sin init) no. Se quitó el
+    # 28-oct mientras se averigua; el apagado limpio queda pendiente (mandar `stop` por la consola).
+    # Tiempo para guardar el mundo antes de que Docker mate el proceso
+    stop_grace_period: 30s
+    # Red del host, sin publicar puertos: desde la 26.60 solo hay NetherNet (TCP 19132 = signaling, UDP
+    # 19132 = juego; ver config/server.properties) y BDS tiene que conocer su IP real para dársela
+    # a los clientes. Con el NAT de Docker les daba la IP interna del contenedor (bug BDS-23108). Y así
+    # ufw SÍ manda sobre estos puertos (los publicados por Docker se lo saltaban): ver setup-vps.sh.
+    network_mode: host
+    # El healthcheck de la imagen hace ping RakNet por UDP, que con NetherNet ya no contesta: este
+    # pregunta al signaling por HTTP (lo mismo que hace el cliente al entrar).
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:19132/v1/join', timeout=4)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 120s
+      retries: 5
+    environment:
+      TZ: America/Mexico_City
+      PUID: ${PUID:-1000}   # dueño de los archivos de data/ en el host
+      PGID: ${PGID:-1000}
+    volumes:
+      # Mundo + plugins + config del server. Es ESTADO: no va en git.
+      # (cómo entran nuestros plugins lo decidimos en la Fase 1)
+      - ./data/survival:/data
+      # Los packs (nuestros + addons) NO se montan: scripts/zeni.sh los copia a
+      # data/survival/{behavior,resource}_packs/zc_* al arrancar (ver scripts/addons.py)
+
+  broadcaster:
+    # MCXboxBroadcast: hace que el server aparezca en la pestaña "Amigos" de Xbox/PS/Switch (sin DNS).
+    # Una cuenta de Microsoft "bot" publica el server como una partida suya; cuando una consola pide
+    # entrar, el bot le reenvía la conexión al signaling NetherNet del server y de ahí la consola se
+    # conecta DIRECTO al server. Se prende con `scripts/zeni.sh amigos` (ver ahí).
+    # Solo publica el tag "latest", así que lo fijamos por digest (huella sha256 inmutable).
+    # Build 162 (29-oct-2026): relay NetherNet (desde la 160) + no pasa candidatos IPv6 (161: las consolas
+    # entran por IPv4).
+    image: ghcr.io/mcxboxbroadcast/standalone@sha256:372ab1c256e980c3e6fe2d593a3ad2391f7fe00f91f5d30ee9c4aba1480e1a0b
+    container_name: zenicraft-broadcaster
+    restart: unless-stopped
+    profiles: ["prod"]      # solo corre donde COMPOSE_PROFILES=prod (el VPS)
+    depends_on: [survival]
+    # Red del host: el relay manda las consolas a 127.0.0.1:19132 (el server, que también usa la red del
+    # host). En la red de Docker ese 127.0.0.1 sería el propio contenedor y nadie entraría. No abre puertos.
+    network_mode: host
+    # 1001 = el usuario "app" de la imagen: el programa vive en /opt/app (permisos 750, solo de él) y con
+    # otro usuario no arranca ("Unable to access jarfile", visto el 29-oct con el build 162). El grupo es
+    # el tuyo: zeni.sh amigos le da permiso de escribir en data/broadcaster/ a ese grupo.
+    user: "1001:${PGID:-1000}"
+    environment:
+      TZ: America/Mexico_City
+    volumes:
+      # config.yml + tokens de la cuenta Microsoft del bot. SECRETOS: no va en git.
+      - ./data/broadcaster:/opt/app/config
